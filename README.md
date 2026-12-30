@@ -73,6 +73,7 @@ print(model.n_rings, tuple(after.shape))
 | [E1 四任务，预选进度环](analysis/mqr_jepa_e1_results.md) | 3,144 / 3,600 | 3,116 / 3,600 | 净少 28 次成功，损失集中在 Reacher |
 | [E1 四任务，末段反馈](analysis/mqr_jepa_kernel_adjoint_results.md) | 3,144 / 3,600 | 3,148 / 3,600 | 净多 4 次，差值区间跨零 |
 | [PushT，两段动作校正](analysis/mqr_jepa_staged_repeat_results.md) | 788 / 900 | 820 / 900 | 使用了额外仿真示范与反传。相同校正的无环对照为 814 / 900 |
+| [PushT，接触路径校正复测](analysis/mqr_jepa_feedback_repeat_results.md) | 788 / 900 | 833 / 900 | 使用额外监督、求导和预测。冻结新增在线读出后同为 833 次，逐回合成败一致 |
 | [PushT，两个无工况标签的仿真开发流](analysis/mqr_jepa_motor_lattice_results.md) | 冻结校正 1,074、1,029 / 1,800 | 动态级联 1,212、1,177 / 1,800 | 同极点的指数滤波给出相同命令，固定三级略高 |
 
 [UR5 录像实验](analysis/mqr_jepa_ur5_horizons_results.md)使用已记录的动作预测末端位移。项目尚无实体机器人自主闭环成绩。现有结果支持继续研究在线校正，尚未证明正交环在所有任务上优于简单记忆，也未证明已经解决表征坍塌。

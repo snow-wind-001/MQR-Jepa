@@ -19,7 +19,7 @@ OUT, CACHE = prior.OUT / "context", prior.CACHE / "context"
 
 
 def paths(scope: str, pilot: bool) -> tuple[Path, Path]:
-    cache = CACHE / ("pilot" if pilot else "native") / scope
+    cache = CACHE / ("pilot2" if pilot else "native") / scope
     return (cache if pilot else OUT / scope), cache
 
 

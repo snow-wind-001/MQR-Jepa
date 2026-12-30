@@ -182,7 +182,7 @@ def audit(args) -> None:
                 archive = run.earlier.view(task, raw, base["starts"])
                 earlier.verify_archive(pre, base, archive, stats, seen, u, model)
                 checks = verify_model(model, pre, stats, seen, u, plans, log)
-                physics = earlier.physical(env, task, archive, base, first, log, plans, stats)
+                physics = earlier.physical(env, archive, base, first, log, plans, stats)
             original = executed(base)
             d = plans["direct"]
             check(d["hits"].tolist() == base["episode_successes"] and

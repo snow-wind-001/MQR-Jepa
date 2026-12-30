@@ -73,6 +73,7 @@ Each row describes a separate comparison. Counts refer to combinations of model 
 | [E1, four tasks, preselected progress ring](analysis/mqr_jepa_e1_results.md) | 3,144 / 3,600 | 3,116 / 3,600 | 28 fewer successes, with losses concentrated in Reacher |
 | [E1, four tasks, late feedback](analysis/mqr_jepa_kernel_adjoint_results.md) | 3,144 / 3,600 | 3,148 / 3,600 | Four more successes. The interval for the difference includes zero |
 | [PushT, two-stage action correction](analysis/mqr_jepa_staged_repeat_results.md) | 788 / 900 | 820 / 900 | Uses additional simulated demonstrations and backpropagation. The matched correction without a ring reached 814 / 900 |
+| [PushT, contact path correction](analysis/mqr_jepa_feedback_repeat_results.md) | 788 / 900 | 833 / 900 | Uses extra supervision, derivatives and prediction calls. Freezing the new online readout left every success and failure unchanged |
 | [PushT, two simulated development streams without regime labels](analysis/mqr_jepa_motor_lattice_results.md) | Frozen correction 1,074 and 1,029 / 1,800 | Dynamic cascade 1,212 and 1,177 / 1,800 | Exponential filters with the same poles issued identical commands. A fixed three-stage model scored slightly higher |
 
 The [UR5 study](analysis/mqr_jepa_ur5_horizons_results.md) predicts end-effector displacement from recorded commands. Physical closed-loop robot control remains untested. The evidence supports further work on online correction. A general advantage over simpler memories and a solution to representation collapse remain open research questions.
