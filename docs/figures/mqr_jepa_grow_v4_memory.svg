@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1540" viewBox="0 0 1920 1540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">MQR-JEPA-Grow   /   环内计算与在线增环</title><desc id="desc">一个环由两路特征融合、写入门、旋转门、重置门及两层循环 Givens 旋转构成。新环经独立回合验证后才可接入共享记忆。</desc>
+<defs>
+<marker id="end-blue" markerUnits="userSpaceOnUse" viewBox="0 0 13 12" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path fill="#175EB4" d="M 0 0 L 13 6 L 0 12 L 3 6 Z"/></marker>
+<marker id="end-teal" markerUnits="userSpaceOnUse" viewBox="0 0 13 12" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path fill="#007664" d="M 0 0 L 13 6 L 0 12 L 3 6 Z"/></marker>
+<marker id="end-orange" markerUnits="userSpaceOnUse" viewBox="0 0 13 12" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path fill="#B05212" d="M 0 0 L 13 6 L 0 12 L 3 6 Z"/></marker>
+<marker id="end-ink" markerUnits="userSpaceOnUse" viewBox="0 0 13 12" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path fill="#112942" d="M 0 0 L 13 6 L 0 12 L 3 6 Z"/></marker>
+<marker id="end-gray" markerUnits="userSpaceOnUse" viewBox="0 0 13 12" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path fill="#5C7185" d="M 0 0 L 13 6 L 0 12 L 3 6 Z"/></marker>
+<marker id="end-violet" markerUnits="userSpaceOnUse" viewBox="0 0 13 12" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path fill="#6743B2" d="M 0 0 L 13 6 L 0 12 L 3 6 Z"/></marker>
+<marker id="end-slate" markerUnits="userSpaceOnUse" viewBox="0 0 13 12" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path fill="#3E536B" d="M 0 0 L 13 6 L 0 12 L 3 6 Z"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="1540" rx="0" fill="#F5F8FB" stroke="none" stroke-width="1.6"/>
+<g id="header">
+<rect x="0" y="0" width="1920" height="148" rx="0" fill="#102942" stroke="none" stroke-width="1.6"/>
+<rect x="56" y="27" width="6" height="92" rx="3" fill="#61DAC6" stroke="none" stroke-width="1.6"/>
+<text x="85" y="68" text-anchor="start" font-size="40" font-weight="700" fill="#FFFFFF" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="1375">MQR-JEPA-Grow   /   环内计算与在线增环</text>
+<text x="86" y="111" text-anchor="start" font-size="21" font-weight="400" fill="#D6E5F4" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="1390">上半图展开一个 16 维事件记忆环；下半图区分源任务训练、在线适配和独立闭环评估。</text>
+<text x="1864" y="57" text-anchor="end" font-size="21" font-weight="700" fill="#75E1CB" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="360">MQR-JEPA / GROW</text>
+<text x="1864" y="106" text-anchor="end" font-size="18" font-weight="400" fill="#D6E5F4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="410">V4   /   EXP 03   /   02 OF 02</text>
+</g>
+<g id="section-01">
+<rect x="56" y="176" width="48" height="34" rx="8" fill="#112942" stroke="none" stroke-width="1.6"/>
+<text x="80" y="201" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="42">01</text>
+<text x="120" y="201" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">单个事件记忆环的递推</text>
+<text x="1864" y="201" text-anchor="end" font-size="19" font-weight="400" fill="#5C7185" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="1000">默认使用 cyclic_givens，写入泄漏系数为 1。仅旋转部分严格保范。</text>
+</g>
+<g id="feature-gates-and-update">
+<g id="unit-1">
+<rect x="56" y="234" width="368" height="192" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="57" y="255" width="6" height="29" rx="3" fill="#175EB4" stroke="none" stroke-width="1.6"/>
+<text x="79" y="278" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="211">特征提取</text>
+<rect x="299" y="250" width="107" height="34" rx="8" fill="#EAF3FF" stroke="none" stroke-width="1.6"/>
+<text x="352.5" y="273.3" text-anchor="middle" font-size="18" font-weight="700" fill="#175EB4" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="99">33 → 20</text>
+<text x="79" y="315" text-anchor="start" font-size="22" font-weight="700" fill="#175EB4" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="325">x = [ z<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan> , sδ<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan> , s‖δ<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan>‖ ]</text>
+<text x="79" y="344" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="325">s 为经 tanh 限幅的可学习标量</text>
+<text x="79" y="373" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="325">f = LN( SiLU(Wg x) ⊙ Wv x )</text>
+<text x="79" y="402" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="325">前一动作不直接输入此分支</text>
+</g>
+<g id="unit-2">
+<rect x="476" y="234" width="389" height="192" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="477" y="255" width="6" height="29" rx="3" fill="#007664" stroke="none" stroke-width="1.6"/>
+<text x="499" y="278" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="231">三组门</text>
+<rect x="739" y="250" width="108" height="34" rx="8" fill="#E2F5F0" stroke="none" stroke-width="1.6"/>
+<text x="793" y="273.3" text-anchor="middle" font-size="18" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="100">36 → 16</text>
+<text x="499" y="315" text-anchor="start" font-size="22" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">拼接 f 与上一状态 h<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ₋₁</tspan></text>
+<text x="499" y="344" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">写入门 w、旋转门 g 各用硬零区</text>
+<text x="499" y="373" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">重置门 r 使用 sigmoid</text>
+<text x="499" y="402" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">每个门都有独立的线性层</text>
+</g>
+<g id="unit-3">
+<rect x="917" y="234" width="414" height="192" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="918" y="255" width="6" height="29" rx="3" fill="#007664" stroke="none" stroke-width="1.6"/>
+<text x="940" y="278" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="260">旋转更新</text>
+<rect x="1209" y="250" width="104" height="34" rx="8" fill="#E2F5F0" stroke="none" stroke-width="1.6"/>
+<text x="1261" y="273.3" text-anchor="middle" font-size="18" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="96">SO(16)</text>
+<text x="940" y="315" text-anchor="start" font-size="21" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">θ = g ⊙ [ β + π tanh(Wθ f) ]</text>
+<text x="940" y="344" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">角度头 20 → 16，β 可学习</text>
+<text x="940" y="373" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">前 8 个角作用在偶配对上</text>
+<text x="940" y="402" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">后 8 个角作用在错位配对上</text>
+</g>
+<g id="unit-4">
+<rect x="1383" y="234" width="481" height="192" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="1384" y="255" width="6" height="29" rx="3" fill="#007664" stroke="none" stroke-width="1.6"/>
+<text x="1406" y="278" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="353">候选内容与状态写入</text>
+<rect x="1768" y="250" width="78" height="34" rx="8" fill="#E2F5F0" stroke="none" stroke-width="1.6"/>
+<text x="1807" y="273.3" text-anchor="middle" font-size="18" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="70">16 维</text>
+<text x="1406" y="315" text-anchor="start" font-size="22" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">v = Q(θ) h<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ₋₁</tspan></text>
+<text x="1406" y="344" text-anchor="start" font-size="21" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">c = tanh( Wc [ f , r ⊙ v ] )</text>
+<text x="1406" y="373" text-anchor="start" font-size="21" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">h<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan> = (1 − w) ⊙ v + w ⊙ c</text>
+<text x="1406" y="402" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">旋转门与写入门全为零时，状态保持原值。</text>
+</g>
+<path d="M424 332 h50" fill="none" stroke="#007664" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-teal)"/>
+<path d="M865 332 h50" fill="none" stroke="#007664" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-teal)"/>
+<path d="M1331 332 h50" fill="none" stroke="#007664" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-teal)"/>
+<path d="M1605 234 V216 H674 V232" fill="none" stroke="#007664" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-teal)" stroke-dasharray="6 6"/>
+</g>
+<g id="givens-planes">
+<rect x="56" y="478" width="809" height="227" rx="15" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.6"/>
+<text x="80" y="517" text-anchor="start" font-size="24" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">循环 Givens 配对</text>
+<text x="838" y="517" text-anchor="end" font-size="18" font-weight="500" fill="#5C7185" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">每层 8 次平面旋转</text>
+<text x="82" y="574" text-anchor="start" font-size="19" font-weight="700" fill="#175EB4" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">第 1 层</text>
+<rect x="180" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M208 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">0</text>
+<text x="237" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">1</text>
+<rect x="262" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M290 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="278" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">2</text>
+<text x="319" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">3</text>
+<rect x="344" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M372 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">4</text>
+<text x="401" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">5</text>
+<rect x="426" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M454 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">6</text>
+<text x="483" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">7</text>
+<rect x="508" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M536 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="524" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">8</text>
+<text x="565" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">9</text>
+<rect x="590" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M618 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="606" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">10</text>
+<text x="647" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">11</text>
+<rect x="672" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M700 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="688" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">12</text>
+<text x="729" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">13</text>
+<rect x="754" y="550" width="73" height="35" rx="13" fill="#EAF3FF" stroke="#175EB4" stroke-width="1.35"/>
+<path d="M782 567 h16" fill="none" stroke="#175EB4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="770" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">14</text>
+<text x="811" y="573" text-anchor="middle" font-size="16" font-weight="700" fill="#175EB4" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">15</text>
+<text x="82" y="629" text-anchor="start" font-size="19" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">第 2 层</text>
+<rect x="180" y="605" width="32" height="35" rx="12" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<text x="196" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">0</text>
+<rect x="221" y="605" width="73" height="35" rx="13" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<path d="M249 622 h16" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="237" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">1</text>
+<text x="278" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">2</text>
+<rect x="303" y="605" width="73" height="35" rx="13" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<path d="M331 622 h16" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="319" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">3</text>
+<text x="360" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">4</text>
+<rect x="385" y="605" width="73" height="35" rx="13" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<path d="M413 622 h16" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="401" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">5</text>
+<text x="442" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">6</text>
+<rect x="467" y="605" width="73" height="35" rx="13" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<path d="M495 622 h16" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="483" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">7</text>
+<text x="524" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">8</text>
+<rect x="549" y="605" width="73" height="35" rx="13" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<path d="M577 622 h16" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">9</text>
+<text x="606" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">10</text>
+<rect x="631" y="605" width="73" height="35" rx="13" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<path d="M659 622 h16" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="647" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">11</text>
+<text x="688" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">12</text>
+<rect x="713" y="605" width="73" height="35" rx="13" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<path d="M741 622 h16" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="729" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">13</text>
+<text x="770" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">14</text>
+<rect x="795" y="605" width="32" height="35" rx="12" fill="#E2F5F0" stroke="#007664" stroke-width="1.35"/>
+<text x="811" y="628" text-anchor="middle" font-size="16" font-weight="700" fill="#007664" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="30">15</text>
+<path d="M196 640 V653 H811 V640" fill="none" stroke="#007664" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="685" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="759">第 2 层的最后一对是 (15, 0)。先偶后奇，交换两层的顺序通常改变结果。</text>
+</g>
+<g id="aggregate">
+<path d="M1623 426 V476" fill="none" stroke="#007664" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-teal)"/>
+<g id="unit-5">
+<rect x="1383" y="478" width="481" height="227" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="1384" y="499" width="6" height="29" rx="3" fill="#007664" stroke="none" stroke-width="1.6"/>
+<text x="1406" y="522" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="336">环读出与门控</text>
+<rect x="1751" y="494" width="95" height="34" rx="8" fill="#E2F5F0" stroke="none" stroke-width="1.6"/>
+<text x="1798.5" y="517.3" text-anchor="middle" font-size="18" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="87">48 → 1</text>
+<text x="1406" y="559" text-anchor="start" font-size="21" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">r<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan> = LayerNorm( h<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan> )</text>
+<text x="1406" y="589" text-anchor="start" font-size="21" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">α<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan> = σ( Wa [ z<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan> , δ<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan> , r<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan> ] )</text>
+<text x="1406" y="619" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">新增环各自使用独立的标量权重。</text>
+<text x="1406" y="649" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">基础环激活时 α<tspan font-family="DejaVu Sans, Arial, sans-serif">₀</tspan> 固定为 1。</text>
+<text x="1406" y="679" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="438">被屏蔽环的读出清零，两条读出路径都断开。</text>
+</g>
+<path d="M1383 588 H1333" fill="none" stroke="#007664" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-teal)"/>
+<g id="unit-6">
+<rect x="917" y="478" width="414" height="227" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="918" y="499" width="6" height="29" rx="3" fill="#007664" stroke="none" stroke-width="1.6"/>
+<text x="940" y="522" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="274">共享记忆与动作</text>
+<rect x="1223" y="494" width="90" height="34" rx="8" fill="#E2F5F0" stroke="none" stroke-width="1.6"/>
+<text x="1268" y="517.3" text-anchor="middle" font-size="18" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="82">m · 16</text>
+<text x="940" y="559" text-anchor="start" font-size="23" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">m<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan> = B<tspan font-family="DejaVu Sans, Arial, sans-serif">₀</tspan>r<tspan font-family="DejaVu Sans, Arial, sans-serif">₀</tspan> + Σ α<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan>B<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan>r<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan></text>
+<text x="940" y="589" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">基础 B<tspan font-family="DejaVu Sans, Arial, sans-serif">₀</tspan> 从单位阵开始学习。</text>
+<text x="940" y="619" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">新增 B<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan> 从零矩阵开始学习。</text>
+<text x="940" y="649" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">预测器和动作头均读取 m<tspan font-family="DejaVu Sans, Arial, sans-serif">ₜ</tspan>。</text>
+<text x="940" y="679" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="371">可选动作残差头还能直接读取 r<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan>。</text>
+</g>
+</g>
+<g id="section-02">
+<rect x="56" y="744" width="48" height="34" rx="8" fill="#112942" stroke="none" stroke-width="1.6"/>
+<text x="80" y="769" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="42">02</text>
+<text x="120" y="769" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">源任务联合训练</text>
+<text x="1864" y="769" text-anchor="end" font-size="19" font-weight="400" fill="#5C7185" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="1000">动作目标使用源示范。局部意图仅用于训练，在线直接策略使用目标意图。</text>
+</g>
+<g id="source-loss">
+<g id="unit-7">
+<rect x="56" y="798" width="530" height="154" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="57" y="819" width="6" height="29" rx="3" fill="#6743B2" stroke="none" stroke-width="1.6"/>
+<text x="79" y="842" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="376">JEPA 预测与门控</text>
+<rect x="464" y="814" width="104" height="34" rx="8" fill="#F1EBFD" stroke="none" stroke-width="1.6"/>
+<text x="516" y="837.3" text-anchor="middle" font-size="18" font-weight="700" fill="#6743B2" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="96">预测 × 1</text>
+<text x="79" y="882" text-anchor="start" font-size="21" font-weight="700" fill="#6743B2" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="487">使用执行动作预测下一步 z</text>
+<text x="79" y="915" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="487">目标端停止梯度，门控稀疏损失权重 0.004。</text>
+</g>
+<g id="unit-8">
+<rect x="614" y="798" width="596" height="154" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="615" y="819" width="6" height="29" rx="3" fill="#175EB4" stroke="none" stroke-width="1.6"/>
+<text x="637" y="842" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="436">SADL 表征约束</text>
+<rect x="1082" y="814" width="110" height="34" rx="8" fill="#EAF3FF" stroke="none" stroke-width="1.6"/>
+<text x="1137" y="837.3" text-anchor="middle" font-size="18" font-weight="700" fill="#175EB4" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="102">默认启用</text>
+<text x="637" y="882" text-anchor="start" font-size="21" font-weight="700" fill="#175EB4" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="553">需求项 × 0.015   ＋   供给项 × 0.010</text>
+<text x="637" y="915" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="553">默认 SIGReg，VICReg 与控制步特征均衡可选。</text>
+</g>
+<g id="unit-9">
+<rect x="1238" y="798" width="626" height="154" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="1239" y="819" width="6" height="29" rx="3" fill="#B05212" stroke="none" stroke-width="1.6"/>
+<text x="1261" y="842" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="467">同一动作头的两类监督</text>
+<rect x="1737" y="814" width="109" height="34" rx="8" fill="#FFF0E2" stroke="none" stroke-width="1.6"/>
+<text x="1791.5" y="837.3" text-anchor="middle" font-size="18" font-weight="700" fill="#B05212" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="101">共享参数</text>
+<text x="1261" y="882" text-anchor="start" font-size="21" font-weight="700" fill="#B05212" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="583">目标意图动作 × 1.8   ＋   局部意图动作 × 0.4</text>
+<text x="1261" y="915" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="583">局部意图来自真实的相邻潜变量差，推理时不使用未来观测。</text>
+</g>
+</g>
+<g id="section-03">
+<rect x="56" y="992" width="48" height="34" rx="8" fill="#112942" stroke="none" stroke-width="1.6"/>
+<text x="80" y="1017" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="42">03</text>
+<text x="120" y="1017" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">严格自监督增环  /  可选路径</text>
+<text x="1864" y="1017" text-anchor="end" font-size="19" font-weight="400" fill="#5C7185" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="1000">每个候选需要 2 ＋ 2 ＋ 2 个不同回合。流结束前缺少新回合时，不能确认准入。</text>
+</g>
+<g id="growth-trial">
+<g id="unit-10">
+<rect x="56" y="1045" width="371" height="198" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="57" y="1066" width="6" height="29" rx="3" fill="#3E536B" stroke="none" stroke-width="1.6"/>
+<text x="79" y="1089" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="245">先复用、再校准</text>
+<rect x="333" y="1061" width="76" height="34" rx="8" fill="#EAF0F6" stroke="none" stroke-width="1.6"/>
+<text x="371" y="1084.3" text-anchor="middle" font-size="18" font-weight="700" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="68">筛选</text>
+<text x="79" y="1126" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="328">排除噪声及不可预测的异常</text>
+<text x="79" y="1156" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="328">尝试唤醒已有槽或校准动力学</text>
+<text x="79" y="1186" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="328">仍有异常且容量足够才试增环</text>
+<text x="79" y="1216" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="328">目标专家标签用量为零</text>
+</g>
+<g id="unit-11">
+<rect x="476" y="1045" width="389" height="198" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="477" y="1066" width="6" height="29" rx="3" fill="#007664" stroke="none" stroke-width="1.6"/>
+<text x="499" y="1089" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="245">拟合候选环</text>
+<rect x="753" y="1061" width="94" height="34" rx="8" fill="#E2F5F0" stroke="none" stroke-width="1.6"/>
+<text x="800" y="1084.3" text-anchor="middle" font-size="18" font-weight="700" fill="#007664" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="86">2 回合</text>
+<text x="499" y="1126" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">冻结基座与已有环</text>
+<text x="499" y="1156" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">更新新环、记忆投影和标量门</text>
+<text x="499" y="1186" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">按 1、3、5 步预测误差训练</text>
+<text x="499" y="1216" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="346">候选不接管真实控制</text>
+</g>
+<g id="unit-12">
+<rect x="914" y="1045" width="442" height="198" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="915" y="1066" width="6" height="29" rx="3" fill="#6743B2" stroke="none" stroke-width="1.6"/>
+<text x="937" y="1089" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="298">留出回合验证</text>
+<rect x="1244" y="1061" width="94" height="34" rx="8" fill="#F1EBFD" stroke="none" stroke-width="1.6"/>
+<text x="1291" y="1084.3" text-anchor="middle" font-size="18" font-weight="700" fill="#6743B2" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="86">2 回合</text>
+<text x="937" y="1126" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="399">禁用、启用、清空与交换候选环历史</text>
+<text x="937" y="1156" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="399">单步各回合改善，平均降幅 ≥ 18%</text>
+<text x="937" y="1186" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="399">3 步、5 步的平均误差各自下降</text>
+<text x="937" y="1216" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="399">两种干预的历史收益均值各 ≥ 1%</text>
+</g>
+<g id="unit-13">
+<rect x="1405" y="1045" width="459" height="198" rx="16" fill="#FFFFFF" stroke="#CDD8E2" stroke-width="1.7"/>
+<rect x="1406" y="1066" width="6" height="29" rx="3" fill="#6743B2" stroke="none" stroke-width="1.6"/>
+<text x="1428" y="1089" text-anchor="start" font-size="25" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="315">未见回合确认</text>
+<rect x="1752" y="1061" width="94" height="34" rx="8" fill="#F1EBFD" stroke="none" stroke-width="1.6"/>
+<text x="1799" y="1084.3" text-anchor="middle" font-size="18" font-weight="700" fill="#6743B2" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="86">2 回合</text>
+<text x="1428" y="1126" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="416">在后续回合复核完全相同的权重</text>
+<text x="1428" y="1156" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="416">再次检查旧锚点、拓扑与净效用</text>
+<text x="1428" y="1186" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="416">初审失败不能被事后结果翻案</text>
+<text x="1428" y="1216" text-anchor="start" font-size="20" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="416">通过则注册新槽，否则保留原模型</text>
+</g>
+<path d="M427 1142 h47" fill="none" stroke="#6743B2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-violet)"/>
+<path d="M865 1142 h47" fill="none" stroke="#6743B2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-violet)"/>
+<path d="M1356 1142 h47" fill="none" stroke="#6743B2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-violet)"/>
+</g>
+<g id="independent-scoring">
+<rect x="56" y="1281" width="1808" height="162" rx="17" fill="#FFF0E2" stroke="#EFD3BB" stroke-width="1.6"/>
+<text x="83" y="1326" text-anchor="start" font-size="25" font-weight="700" fill="#B05212" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">三层证据</text>
+<text x="83" y="1364" text-anchor="start" font-size="20" font-weight="600" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">预测参与准入</text>
+<text x="83" y="1398" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">闭环重放只作评估</text>
+<path d="M318 1305 V1419" fill="none" stroke="#E5C6AC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="352" y="1325" text-anchor="start" font-size="22" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">Ⅰ   预测是否改善</text>
+<text x="352" y="1364" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">在未见回合比较有环与无环误差，</text>
+<text x="352" y="1398" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">检验信息能否跨回合复用。</text>
+<path d="M770 1359 h52" fill="none" stroke="#B05212" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-orange)"/>
+<text x="866" y="1325" text-anchor="start" font-size="22" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">Ⅱ   是否实际改变动作</text>
+<text x="866" y="1364" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">同起点、同槽序列重新闭环运行，</text>
+<text x="866" y="1398" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">先复现原动作，再单独屏蔽候选环。</text>
+<path d="M1271 1359 h52" fill="none" stroke="#B05212" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end-orange)"/>
+<text x="1361" y="1325" text-anchor="start" font-size="22" font-weight="700" fill="#112942" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">Ⅲ   是否改善任务结果</text>
+<text x="1361" y="1364" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">比较无碰撞成功率和终点距离。</text>
+<text x="1361" y="1398" text-anchor="start" font-size="19" font-weight="400" fill="#3E536B" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif">仅有动作变化仍不足以证明控制获益。</text>
+</g>
+<path d="M56 1476 H1864" fill="none" stroke="#CDD8E2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="1514" text-anchor="start" font-size="18" font-weight="500" fill="#5C7185" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" data-max-width="1040">LN 为层归一化，s 为惊喜输入缩放。图中省略线性层偏置。环内重置门 r 与环读出 r<tspan font-family="DejaVu Sans, Arial, sans-serif">ᵢ</tspan> 是不同变量。</text>
+<text x="1864" y="1514" text-anchor="end" font-size="16" font-weight="400" fill="#5C7185" font-family="DejaVu Sans Mono, Consolas, monospace" data-max-width="730">grow_prediction.py   /   grow_admission.py   /   continual_stream_v4.py</text>
+</svg>
