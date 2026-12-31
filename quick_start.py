@@ -135,9 +135,8 @@ def quick_start_example():
     print("="*60)
     
     print("\n下一步:")
-    print("1. 运行完整训练: python train_mobius_cifar100.py --epochs 200")
-    print("2. 查看训练进度: tensorboard --logdir runs/")
-    print("3. 测试模型: python test_mobius_model.py")
+    print("1. 测试 MQR 基础模型  python3 test_mobius_model.py")
+    print("2. 测试 JEPA 记忆与增环  python3 -m unittest test_mqr_jepa_core test_mqr_jepa_grow")
     print("\n更多信息请参考 README.md")
 
 
