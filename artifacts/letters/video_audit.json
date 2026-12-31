@@ -1,0 +1,56 @@
+{
+  "grid": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "25/1",
+        "duration": "60.000000",
+        "nb_frames": "1500"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "60.000000",
+        "nb_frames": "2814"
+      }
+    ],
+    "frames": 1500,
+    "panes": 6525,
+    "mean_pixel_error": 1.4268579165682627,
+    "worst_pane": 1.6129098508648394,
+    "audio_max": 0.7636174559593201,
+    "sha256": "a46f906735c9ba8e41a3aa3e38458101f44692e447dc9a63318664ba2d77b0e4"
+  },
+  "portrait": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "60.000000",
+        "nb_frames": "1500"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "60.000000",
+        "nb_frames": "2814"
+      }
+    ],
+    "frames": 1500,
+    "panes": 6525,
+    "mean_pixel_error": 1.6147062564601942,
+    "worst_pane": 1.8907425944462979,
+    "audio_max": 0.7636174559593201,
+    "sha256": "ec843eee1ab650876008db76c3842635dbd3ee00ecf5ec908e5c9324041ef2ef"
+  }
+}

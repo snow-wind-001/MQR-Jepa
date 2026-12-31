@@ -1,0 +1,22 @@
+{
+  "files": {
+    "sim/__init__.py": "46f6ffa233422cffa2e150e27c4538dac546bc2934f4cd87d9530f5d8a1fcfe5",
+    "sim/jepa.xml": "011308752e45ff42b709c0dc636be677079f72e9ed5b0efbbf06f423a14fe50e",
+    "sim/lod/LICENSE": "247944c63de1573653722ba784f96123da267105b7b48577e0c8826a24b809f6",
+    "sim/lod/base_link.stl": "559f648cc9af0b4a610eb44cf1dda80d1218d5e2b5a04e159204549720dfe9ef",
+    "sim/lod/gripper_base.stl": "974a624fe32518b7e1ba18be90e49d0555037f92c63e179c8c0c1f14444f80b0",
+    "sim/lod/gripper_link1.stl": "8dd401ee36bb13193f60aac151fff98955c6b8ddbc4489c08ba78b0a656f577e",
+    "sim/lod/gripper_link2.stl": "9da1b2a1dc4a36c60f78be519d14756d43189f76dac970506f60365f62a1c45b",
+    "sim/lod/link1.stl": "73d552ec02fccd3def21d15b02776bd8ddd789409ec23aa2ab9c5ac9c3a292a3",
+    "sim/lod/link2.stl": "f2692162d31235eb304f7e3b29bf540da011db05aad10de2a1281624985aca37",
+    "sim/lod/link3.stl": "a4f8871a01520bec2b9ef7cfa08ac72d36a5d69445bf964d69f37e02cd007748",
+    "sim/lod/link4.stl": "3e893d94dd5f3728f096c0074fd36b22301edfdbec05580f7f8adbd9e5d9678e",
+    "sim/lod/link5.stl": "e454b67662fb81c59a51d5fc5cbd1d2a16a07f9b3555bf030cc2fc31db714a75",
+    "sim/lod/link6.stl": "ff693015ff5a66ffe9072455cf760949973dc5747e8ab752ed6b69cdb9322f69",
+    "test/cases.json": "754a7ae0fc2b69be3122a9c095fa5af28dbfa519d2ee13386401875d70f2b775",
+    "test/forces.npz": "87957666f71ab40da47c59321ec564ee23cc281cd381f861e1807bc4b950a27a",
+    "test/initial.npz": "82a5ac98137514163a8ee1aab6fcd3bfccfdefaf038dc373be38f6e46d8a5164"
+  },
+  "repo": "rippuzzle/11M-ACT",
+  "revision": "8533bf30343477ed0408229fa8af19685395bbd8"
+}

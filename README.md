@@ -4,7 +4,17 @@
 
 MQR-JEPA 是一个用 PyTorch 研究机器人记忆与在线适配的项目。它把莫比乌斯量子环（MQR）的正交记忆接入联合嵌入预测架构（JEPA），研究机器人能否用过去的动作和刚收到的观测，改善下一次预测与控制。
 
-仓库提供算法源码、仿真环境、实验脚本、独立核验程序、测试和研究报告。**数据集、预训练权重、训练检查点、逐回合记录和第三方仓库均需另行准备。** 下方快速验证仅使用 CPU 和程序生成的输入。
+仓库提供算法源码、仿真环境、实验脚本、核验程序、研究报告和双臂实验的转角预测权重。数据集、逐回合记录、第三方仓库及上游模型需另行准备。下方快速验证只使用 CPU 和程序生成的输入。
+
+## 双臂抓放演示
+
+[![九组不同初态的双臂抓放仿真](artifacts/letters/media/MQR-JEPA-grid.jpg)](artifacts/letters/media/MQR-JEPA-grid.mp4)
+
+[60 秒横版](artifacts/letters/media/MQR-JEPA-grid.mp4) · [竖版](artifacts/letters/media/MQR-JEPA-portrait.mp4) · [中文字幕](artifacts/letters/media/MQR-JEPA.srt) · [模型权重](artifacts/letters/turn_ring.npz) · [效果数据](artifacts/letters/metrics.json) · [实验说明与复现](analysis/mqr_jepa_letter_demo.md)
+
+两台 PiPER 在 MuJoCo 3.3.7 中交替抓起四个字母，按 J、E、P、A 排列，目标中心距为 89 mm。顶部与双腕 RGB-D 相机提供观测。MQR-JEPA 用抓取前的朝向信息给 545 个手腕转角评分，几何控制器负责夹持、移动与放下。
+
+九组演示全部完成。另测 48 组乱序起点，严格达标 **48/48**，末帧中心距平均绝对误差 **0.410 mm**。清空历史为 0/48，两帧缓存和几何反转也都达到 48/48。该结果表明模型利用了历史，尚未证明正交环优于简单缓存。成绩仅适用于这项仿真任务。
 
 ## 从预测到控制
 
@@ -71,6 +81,8 @@ print(model.n_rings, tuple(after.shape))
 | 实验 | 参照 | 对应方法 | 结论边界 |
 |---|---:|---:|---|
 | [E1 四任务，预选进度环](analysis/mqr_jepa_e1_results.md) | 3,144 / 3,600 | 3,116 / 3,600 | 净少 28 次成功，损失集中在 Reacher |
+| [E1 四任务，视觉标定](analysis/mqr_jepa_marker_panel_results.md) | 3,144 / 3,600 | 3,166 / 3,600 | Mesa 后端，额外标记测量与标定。仅即时校正为 3,167 / 3,600 |
+| [LeWM Reacher，视觉与命令历史](analysis/mqr_jepa_visual_port_results.md) | 409 / 500 | 473 / 500 | 追加起点，额外训练读出。末图加完整命令同为 473，GRU 为 477 |
 | [E1 四任务，末段反馈](analysis/mqr_jepa_kernel_adjoint_results.md) | 3,144 / 3,600 | 3,148 / 3,600 | 净多 4 次，差值区间跨零 |
 | [PushT，两段动作校正](analysis/mqr_jepa_staged_repeat_results.md) | 788 / 900 | 820 / 900 | 使用了额外仿真示范与反传。相同校正的无环对照为 814 / 900 |
 | [PushT，接触路径校正复测](analysis/mqr_jepa_feedback_repeat_results.md) | 788 / 900 | 833 / 900 | 使用额外监督、求导和预测。冻结新增在线读出后同为 833 次，逐回合成败一致 |
@@ -80,7 +92,7 @@ print(model.n_rings, tuple(after.shape))
 
 ## 可选的上游视觉评测
 
-复现 [INTACT-JEPA E1 方案](analysis/mqr_jepa_e1_protocol.md) 时，请另建环境，按[上游说明](https://github.com/zju3dv/INTACT-JEPA)安装依赖。记录中的视觉评测使用 Python 3.10、PyTorch 2.6.0、MuJoCo 3.8.1、NVIDIA GPU 和 EGL。评测入口按物理 GPU 0 的 UUID 绑定设备。请记录渲染后端及权重版本。
+复现 [INTACT-JEPA E1 方案](analysis/mqr_jepa_e1_protocol.md) 时，请另建环境，按[上游说明](https://github.com/zju3dv/INTACT-JEPA)安装依赖。记录中的视觉评测使用 Python 3.10、PyTorch 2.6.0、MuJoCo 3.8.1、NVIDIA GPU 和 EGL。读取 HDF5 录像的脚本还需要 `h5py` 和 `hdf5plugin`。评测入口按物理 GPU 0 的 UUID 绑定设备。请记录渲染后端及权重版本。
 
 ```bash
 git clone https://github.com/zju3dv/INTACT-JEPA.git UsedCode/JEPA/INTACT-JEPA

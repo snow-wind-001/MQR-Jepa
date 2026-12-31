@@ -1,0 +1,376 @@
+{
+  "task": "Dual PiPER RGB-D letter placement in MuJoCo 3.3.7",
+  "checkpoint": {
+    "file": "turn_ring.npz",
+    "sha256": "1abe887a9386dfb066c58b0e65497bb25828a0687337bf02eea1750c5a73768e",
+    "type": "ring",
+    "selection": "Final fixed-step fit used for film and test. No checkpoint search."
+  },
+  "scoring": {
+    "pitch_target_mm": 89,
+    "final_control_frames": 10,
+    "success": "Upstream success on all ten frames with no unsafe flag.",
+    "precise": "Success plus position and pitch errors < 5 mm and absolute yaw < 5 degrees per letter or gap on all ten frames.",
+    "sorted_and_lifted": "Precise, all four bilateral lifts and no sampled arm-arm contact.",
+    "errors": "Means over final frames of all episodes in a panel. Omitted for panels containing unsafe rollouts."
+  },
+  "film": {
+    "episodes": 9,
+    "success": 9,
+    "precise": 9,
+    "sorted_and_lifted": 9,
+    "unsafe": 0,
+    "interarm_frames": 0,
+    "bilateral_lifts": 36,
+    "transfers": 36,
+    "observed_outcomes": 36,
+    "used_both_arms": 9,
+    "mean_active_s": 27.85,
+    "mean_abs_pitch_mm": 0.3869330994399907,
+    "mean_abs_yaw_deg": 0.3198697815223654
+  },
+  "test": {
+    "ring": {
+      "episodes": 48,
+      "success": 48,
+      "precise": 48,
+      "sorted_and_lifted": 48,
+      "unsafe": 0,
+      "interarm_frames": 0,
+      "bilateral_lifts": 192,
+      "transfers": 192,
+      "observed_outcomes": 192,
+      "used_both_arms": 48,
+      "mean_active_s": 27.85,
+      "mean_abs_pitch_mm": 0.4097542878472141,
+      "mean_abs_yaw_deg": 0.2862044457556702
+    },
+    "clear": {
+      "episodes": 48,
+      "success": 0,
+      "precise": 0,
+      "sorted_and_lifted": 0,
+      "unsafe": 0,
+      "interarm_frames": 0,
+      "bilateral_lifts": 192,
+      "transfers": 192,
+      "observed_outcomes": 176,
+      "used_both_arms": 48,
+      "mean_active_s": 27.85,
+      "mean_abs_pitch_mm": 51.32128949949369,
+      "mean_abs_yaw_deg": 32.87862961793409
+    },
+    "no_ring": {
+      "episodes": 48,
+      "success": 0,
+      "precise": 0,
+      "sorted_and_lifted": 0,
+      "unsafe": 0,
+      "interarm_frames": 0,
+      "bilateral_lifts": 190,
+      "transfers": 192,
+      "observed_outcomes": 174,
+      "used_both_arms": 48,
+      "mean_active_s": 27.85,
+      "mean_abs_pitch_mm": 49.92928349485041,
+      "mean_abs_yaw_deg": 32.11549592517647
+    },
+    "cache": {
+      "episodes": 48,
+      "success": 48,
+      "precise": 48,
+      "sorted_and_lifted": 48,
+      "unsafe": 0,
+      "interarm_frames": 0,
+      "bilateral_lifts": 192,
+      "transfers": 192,
+      "observed_outcomes": 192,
+      "used_both_arms": 48,
+      "mean_active_s": 27.85,
+      "mean_abs_pitch_mm": 0.3942310009210448,
+      "mean_abs_yaw_deg": 0.32819300833555526
+    },
+    "geometry": {
+      "episodes": 48,
+      "success": 48,
+      "precise": 48,
+      "sorted_and_lifted": 48,
+      "unsafe": 0,
+      "interarm_frames": 0,
+      "bilateral_lifts": 192,
+      "transfers": 192,
+      "observed_outcomes": 192,
+      "used_both_arms": 48,
+      "mean_active_s": 27.85,
+      "mean_abs_pitch_mm": 0.28151320280205044,
+      "mean_abs_yaw_deg": 0.2251684987955356
+    }
+  },
+  "upstream_starts": {
+    "clean": {
+      "episodes": 80,
+      "success": 80,
+      "precise": 80,
+      "sorted_and_lifted": 80,
+      "unsafe": 0,
+      "interarm_frames": 0,
+      "bilateral_lifts": 320,
+      "transfers": 320,
+      "observed_outcomes": 320,
+      "used_both_arms": 80,
+      "mean_active_s": 27.85,
+      "mean_abs_pitch_mm": 0.48562122142886494,
+      "mean_abs_yaw_deg": 0.32722733645285357
+    },
+    "mild": {
+      "episodes": 80,
+      "success": 59,
+      "precise": 39,
+      "sorted_and_lifted": 39,
+      "unsafe": 16,
+      "interarm_frames": 0,
+      "bilateral_lifts": 303,
+      "transfers": 319,
+      "observed_outcomes": 314,
+      "used_both_arms": 80,
+      "mean_active_s": 27.766250000000003
+    },
+    "strong": {
+      "episodes": 80,
+      "success": 18,
+      "precise": 18,
+      "sorted_and_lifted": 18,
+      "unsafe": 19,
+      "interarm_frames": 0,
+      "bilateral_lifts": 315,
+      "transfers": 318,
+      "observed_outcomes": 311,
+      "used_both_arms": 80,
+      "mean_active_s": 27.68125
+    }
+  },
+  "training": {
+    "steps": 1500,
+    "seed": 73031,
+    "torch": "2.4.0+cu124",
+    "train": {
+      "episodes": 192,
+      "transfers": 768,
+      "observed_outcomes": 688,
+      "unsafe": 1
+    },
+    "dev": {
+      "episodes": 24,
+      "transfers": 96,
+      "observed_outcomes": 82,
+      "unsafe": 0
+    },
+    "ring": {
+      "trainable_parameters": 11547,
+      "dev_curve": {
+        "0": {
+          "latent_l1": 0.022066770121455193,
+          "median_abs_deg": 29.04012107849121,
+          "mean_abs_deg": 38.04862594604492,
+          "median_vs_rigid_deg": 92.12230682373047,
+          "yaw_std": 0.006270791869610548,
+          "memory_std": 0.00814760010689497
+        },
+        "250": {
+          "loss": 0.08427552878856659,
+          "latent_l1": 0.04002295807003975,
+          "median_abs_deg": 1.91879141330719,
+          "mean_abs_deg": 3.787824869155884,
+          "median_vs_rigid_deg": 1.4962315559387207,
+          "yaw_std": 0.8526372313499451,
+          "memory_std": 0.2827572524547577
+        },
+        "500": {
+          "loss": 0.1085447296500206,
+          "latent_l1": 0.051195282489061356,
+          "median_abs_deg": 2.251532554626465,
+          "mean_abs_deg": 3.9743165969848633,
+          "median_vs_rigid_deg": 0.9232733845710754,
+          "yaw_std": 0.8062061071395874,
+          "memory_std": 0.27167612314224243
+        },
+        "750": {
+          "loss": 0.07076089829206467,
+          "latent_l1": 0.03992200642824173,
+          "median_abs_deg": 2.3600080013275146,
+          "mean_abs_deg": 3.8164925575256348,
+          "median_vs_rigid_deg": 0.9116783142089844,
+          "yaw_std": 0.8493090271949768,
+          "memory_std": 0.2527823746204376
+        },
+        "1000": {
+          "loss": 0.08971323072910309,
+          "latent_l1": 0.05559219792485237,
+          "median_abs_deg": 1.291160225868225,
+          "mean_abs_deg": 2.7989823818206787,
+          "median_vs_rigid_deg": 0.9502876400947571,
+          "yaw_std": 0.8276003003120422,
+          "memory_std": 0.2555953562259674
+        },
+        "1250": {
+          "loss": 0.0789254680275917,
+          "latent_l1": 0.04412340372800827,
+          "median_abs_deg": 0.7703172564506531,
+          "mean_abs_deg": 2.4958512783050537,
+          "median_vs_rigid_deg": 0.6949273347854614,
+          "yaw_std": 0.824963390827179,
+          "memory_std": 0.2623438239097595
+        },
+        "1500": {
+          "loss": 0.05362016335129738,
+          "latent_l1": 0.03030875138938427,
+          "median_abs_deg": 0.9267883896827698,
+          "mean_abs_deg": 2.4721388816833496,
+          "median_vs_rigid_deg": 0.46698686480522156,
+          "yaw_std": 0.8269240856170654,
+          "memory_std": 0.23512417078018188
+        }
+      }
+    },
+    "no_ring": {
+      "trainable_parameters": 9150,
+      "dev_curve": {
+        "0": {
+          "latent_l1": 0.03385305777192116,
+          "median_abs_deg": 29.033506393432617,
+          "mean_abs_deg": 38.30605697631836,
+          "median_vs_rigid_deg": 26.63268280029297,
+          "yaw_std": 0.006270791869610548,
+          "memory_std": 0.0
+        },
+        "250": {
+          "loss": 0.4135115146636963,
+          "latent_l1": 0.3093970715999603,
+          "median_abs_deg": 25.708866119384766,
+          "mean_abs_deg": 28.180316925048828,
+          "median_vs_rigid_deg": 30.633983612060547,
+          "yaw_std": 0.8368037343025208,
+          "memory_std": 0.0
+        },
+        "500": {
+          "loss": 0.4003902077674866,
+          "latent_l1": 0.3039618134498596,
+          "median_abs_deg": 24.958168029785156,
+          "mean_abs_deg": 27.344511032104492,
+          "median_vs_rigid_deg": 30.89414405822754,
+          "yaw_std": 0.8305511474609375,
+          "memory_std": 0.0
+        },
+        "750": {
+          "loss": 0.3904939889907837,
+          "latent_l1": 0.30826717615127563,
+          "median_abs_deg": 24.787010192871094,
+          "mean_abs_deg": 27.206193923950195,
+          "median_vs_rigid_deg": 30.607666015625,
+          "yaw_std": 0.825288712978363,
+          "memory_std": 0.0
+        },
+        "1000": {
+          "loss": 0.42136523127555847,
+          "latent_l1": 0.33451637625694275,
+          "median_abs_deg": 28.515432357788086,
+          "mean_abs_deg": 28.87908935546875,
+          "median_vs_rigid_deg": 30.35969352722168,
+          "yaw_std": 0.8191106915473938,
+          "memory_std": 0.0
+        },
+        "1250": {
+          "loss": 0.4479046165943146,
+          "latent_l1": 0.3598845899105072,
+          "median_abs_deg": 25.969131469726562,
+          "mean_abs_deg": 26.90018653869629,
+          "median_vs_rigid_deg": 32.033565521240234,
+          "yaw_std": 0.8122667074203491,
+          "memory_std": 0.0
+        },
+        "1500": {
+          "loss": 0.4582749903202057,
+          "latent_l1": 0.3769630789756775,
+          "median_abs_deg": 25.364152908325195,
+          "mean_abs_deg": 27.610851287841797,
+          "median_vs_rigid_deg": 31.779897689819336,
+          "yaw_std": 0.8266772627830505,
+          "memory_std": 0.0
+        }
+      }
+    },
+    "cache": {
+      "trainable_parameters": 9354,
+      "dev_curve": {
+        "0": {
+          "latent_l1": 0.03227473422884941,
+          "median_abs_deg": 29.188491821289062,
+          "mean_abs_deg": 38.36208724975586,
+          "median_vs_rigid_deg": 22.061254501342773,
+          "yaw_std": 0.006270791869610548,
+          "memory_std": 0.001886234967969358
+        },
+        "250": {
+          "loss": 0.1394030600786209,
+          "latent_l1": 0.07749751210212708,
+          "median_abs_deg": 6.452058792114258,
+          "mean_abs_deg": 7.55868673324585,
+          "median_vs_rigid_deg": 4.861308574676514,
+          "yaw_std": 0.7606571316719055,
+          "memory_std": 0.15039142966270447
+        },
+        "500": {
+          "loss": 0.15904033184051514,
+          "latent_l1": 0.09006224572658539,
+          "median_abs_deg": 10.044073104858398,
+          "mean_abs_deg": 10.607149124145508,
+          "median_vs_rigid_deg": 5.083892822265625,
+          "yaw_std": 0.7048676013946533,
+          "memory_std": 0.15572422742843628
+        },
+        "750": {
+          "loss": 0.09743434935808182,
+          "latent_l1": 0.04948405921459198,
+          "median_abs_deg": 0.9900427460670471,
+          "mean_abs_deg": 2.521383047103882,
+          "median_vs_rigid_deg": 0.753465473651886,
+          "yaw_std": 0.8303385972976685,
+          "memory_std": 0.2102861851453781
+        },
+        "1000": {
+          "loss": 0.0677211657166481,
+          "latent_l1": 0.03400181978940964,
+          "median_abs_deg": 1.5277904272079468,
+          "mean_abs_deg": 2.922821283340454,
+          "median_vs_rigid_deg": 0.690264880657196,
+          "yaw_std": 0.8308224678039551,
+          "memory_std": 0.24032992124557495
+        },
+        "1250": {
+          "loss": 0.07795282453298569,
+          "latent_l1": 0.043721988797187805,
+          "median_abs_deg": 1.081077218055725,
+          "mean_abs_deg": 2.8024163246154785,
+          "median_vs_rigid_deg": 0.4602881669998169,
+          "yaw_std": 0.8309733867645264,
+          "memory_std": 0.24096795916557312
+        },
+        "1500": {
+          "loss": 0.06410162150859833,
+          "latent_l1": 0.03441734239459038,
+          "median_abs_deg": 0.5912126302719116,
+          "mean_abs_deg": 2.2734735012054443,
+          "median_vs_rigid_deg": 0.4062733054161072,
+          "yaw_std": 0.831261932849884,
+          "memory_std": 0.24197708070278168
+        }
+      }
+    }
+  },
+  "replay": {
+    "episodes": 9,
+    "commands": 8820,
+    "precise": 9,
+    "bilateral_lifts": 36
+  }
+}

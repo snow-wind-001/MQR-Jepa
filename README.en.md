@@ -4,7 +4,17 @@
 
 MQR-JEPA is a PyTorch research project on memory and online adaptation for robotic control. It combines orthogonal memory from the Möbius Quantum Ring (MQR) with a Joint Embedding Predictive Architecture (JEPA). The central question is whether a robot can use past actions and newly observed outcomes to improve its next prediction and its next action.
 
-This repository includes the algorithms, simulation environments, experiment runners, independent checks, tests and research reports. **Datasets, pretrained weights, checkpoints, episode logs and third-party repositories are distributed separately.** The quick checks below use a CPU and synthetic inputs.
+The repository includes algorithms, simulators, experiment runners, checks, research reports and the wrist-turn checkpoint for the dual-arm demo. Datasets, episode logs, third-party repositories and upstream models are separate. The quick checks below use a CPU and synthetic inputs.
+
+## Dual-arm pick and place
+
+[![Nine simulated starting layouts](artifacts/letters/media/MQR-JEPA-grid.jpg)](artifacts/letters/media/MQR-JEPA-grid.mp4)
+
+[60-second landscape video](artifacts/letters/media/MQR-JEPA-grid.mp4) · [Portrait video](artifacts/letters/media/MQR-JEPA-portrait.mp4) · [Chinese captions](artifacts/letters/media/MQR-JEPA.srt) · [Checkpoint](artifacts/letters/turn_ring.npz) · [Metrics](artifacts/letters/metrics.json) · [Study and commands](analysis/mqr_jepa_letter_demo.md)
+
+Two PiPER arms take turns arranging J, E, P and A at 89 mm center spacing in MuJoCo 3.3.7. An overhead camera and two wrist cameras provide RGB-D observations. MQR-JEPA uses pre-grasp orientation history to score 545 wrist turns. A geometric controller handles grasping, transport and release.
+
+All nine filmed trials passed. On a separate set of 48 shuffled starts, the model passed the strict test **48/48** times with **0.410 mm** mean absolute spacing error at the final frame. Clearing history yielded 0/48. A two-frame cache and a geometric baseline both achieved 48/48. The experiment shows use of history. An advantage specific to orthogonal memory and performance on physical robots remain unproven.
 
 ## From prediction to control
 
@@ -71,6 +81,8 @@ Each row describes a separate comparison. Counts refer to combinations of model 
 | Study | Reference | Tested method | Interpretation |
 |---|---:|---:|---|
 | [E1, four tasks, preselected progress ring](analysis/mqr_jepa_e1_results.md) | 3,144 / 3,600 | 3,116 / 3,600 | 28 fewer successes, with losses concentrated in Reacher |
+| [E1, four tasks, visual calibration](analysis/mqr_jepa_marker_panel_results.md) | 3,144 / 3,600 | 3,166 / 3,600 | Mesa rendering with additional visual tracking and calibration. Immediate correction alone reached 3,167 / 3,600 |
+| [LeWM Reacher, image and command history](analysis/mqr_jepa_visual_port_results.md) | 409 / 500 | 473 / 500 | Extra starts and readout training. The final image and full commands also reached 473, GRU reached 477 |
 | [E1, four tasks, late feedback](analysis/mqr_jepa_kernel_adjoint_results.md) | 3,144 / 3,600 | 3,148 / 3,600 | Four more successes. The interval for the difference includes zero |
 | [PushT, two-stage action correction](analysis/mqr_jepa_staged_repeat_results.md) | 788 / 900 | 820 / 900 | Uses additional simulated demonstrations and backpropagation. The matched correction without a ring reached 814 / 900 |
 | [PushT, contact path correction](analysis/mqr_jepa_feedback_repeat_results.md) | 788 / 900 | 833 / 900 | Uses extra supervision, derivatives and prediction calls. Freezing the new online readout left every success and failure unchanged |
@@ -80,7 +92,7 @@ The [UR5 study](analysis/mqr_jepa_ur5_horizons_results.md) predicts end-effector
 
 ## Optional upstream visual evaluation
 
-Use a separate environment for the [INTACT-JEPA E1 protocol](analysis/mqr_jepa_e1_protocol.md). Follow the [upstream installation instructions](https://github.com/zju3dv/INTACT-JEPA). The recorded experiments used Python 3.10, PyTorch 2.6.0, MuJoCo 3.8.1, an NVIDIA GPU and EGL. The evaluation runner selects physical GPU 0 by UUID. Record the renderer and checkpoint revision when comparing results.
+Use a separate environment for the [INTACT-JEPA E1 protocol](analysis/mqr_jepa_e1_protocol.md). Follow the [upstream installation instructions](https://github.com/zju3dv/INTACT-JEPA). The recorded experiments used Python 3.10, PyTorch 2.6.0, MuJoCo 3.8.1, an NVIDIA GPU and EGL. Scripts that read HDF5 recordings also need `h5py` and `hdf5plugin`. The evaluation runner selects physical GPU 0 by UUID. Record the renderer and checkpoint revision when comparing results.
 
 ```bash
 git clone https://github.com/zju3dv/INTACT-JEPA.git UsedCode/JEPA/INTACT-JEPA

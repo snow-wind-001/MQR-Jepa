@@ -99,3 +99,11 @@ MUJOCO_LOG.TXT
 *.log
 *.tmp
 *.bak
+
+# Publish just the evaluated wrist-turn model and finished demo.
+!/artifacts/letters/turn_ring.npz
+!/artifacts/letters/media/MQR-JEPA-grid.mp4
+!/artifacts/letters/media/MQR-JEPA-portrait.mp4
+/artifacts/letters/*.json
+!/artifacts/letters/metrics.json
+!/artifacts/letters/video_audit.json
