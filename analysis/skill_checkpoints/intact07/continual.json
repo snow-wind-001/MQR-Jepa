@@ -1,0 +1,4172 @@
+{
+  "task": "reacher",
+  "draws": [
+    0,
+    1,
+    42
+  ],
+  "weights": {
+    "0": "39df33a746d48d8dac36787f776a2de0ac1491bc3de7777b90d69e1f0be46002",
+    "42": "2b6ce051911dace7b9758940cb545e06215c54065f42c6f06aa4714e71184ba3",
+    "3072": "f04ce2a803a5ea86823447d9989b4b829d5335dab5f7d01c53aa1b56570fb72a"
+  },
+  "gpu": "GPU-3b9719c1-ad76-ae00-6054-83839ccd56fd",
+  "egl": {
+    "drm": "card4",
+    "bus": "0000:01:00.0"
+  },
+  "solver": "Direct",
+  "budget": 50,
+  "goal_offset": 25,
+  "action_block": 5,
+  "horizon": 5,
+  "episodes": 294,
+  "unique_starts": 300,
+  "upstream": {
+    "jepa.py": "7811e46bac120b2fb89a89a418d7fa9ff7c1f8efcee35092bfcb088ce5e60652",
+    "module.py": "d9ffcb0d178ae3b375c9b0f33ac48a118ae606aec3a26d734f3e9881d6870f5f",
+    "sdpa_policy.py": "815b13c3bbb97ba63bf74d36cf9a6af8dbb74015beb67792e798e2a94007eb9b",
+    "utils.py": "43c8145c741b90832d5a3dfec2ef6d8fbe101484b525b211f7d6d2967495f3e1",
+    "eval.py": "0d3a2a5c1d2f38f1f175bfd98f9f41e0dfea80628d632e3a128cc34c7bfc83c4",
+    "direct_solver.py": "2de07950dd9f8a499e99b5bedb331ab33f0013bb2f5fe1eabeb238f7fded22f2",
+    "history_policy.py": "30d2a1042c04b6e93d825b36d10532763b14ed53d1f18623983210dccf892e4e",
+    "evaluation_contract.py": "a4b35583b41ea413840b3e3918045ea971970f8b2fd874e931d8f590470f729e"
+  },
+  "totals": {
+    "direct": {
+      "by_weight": [
+        289,
+        289,
+        287
+      ],
+      "success": 865,
+      "steps": 17420,
+      "paired": {
+        "direct": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "frozen": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 413
+        },
+        "ring": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 413
+        },
+        "mean": {
+          "saved": 1,
+          "lost": 1,
+          "changed": 413
+        },
+        "swap": {
+          "saved": 0,
+          "lost": 3,
+          "changed": 413
+        },
+        "regional": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 413
+        },
+        "limited": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 413
+        }
+      }
+    },
+    "frozen": {
+      "by_weight": [
+        289,
+        288,
+        287
+      ],
+      "success": 864,
+      "steps": 17439,
+      "paired": {
+        "direct": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 413
+        },
+        "frozen": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "ring": {
+          "saved": 0,
+          "lost": 2,
+          "changed": 282
+        },
+        "mean": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 282
+        },
+        "swap": {
+          "saved": 0,
+          "lost": 4,
+          "changed": 282
+        },
+        "regional": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "limited": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        }
+      }
+    },
+    "ring": {
+      "by_weight": [
+        289,
+        290,
+        287
+      ],
+      "success": 866,
+      "steps": 17389,
+      "paired": {
+        "direct": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 413
+        },
+        "frozen": {
+          "saved": 2,
+          "lost": 0,
+          "changed": 282
+        },
+        "ring": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "mean": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 282
+        },
+        "swap": {
+          "saved": 0,
+          "lost": 2,
+          "changed": 282
+        },
+        "regional": {
+          "saved": 2,
+          "lost": 0,
+          "changed": 282
+        },
+        "limited": {
+          "saved": 2,
+          "lost": 0,
+          "changed": 282
+        }
+      }
+    },
+    "mean": {
+      "by_weight": [
+        289,
+        289,
+        287
+      ],
+      "success": 865,
+      "steps": 17414,
+      "paired": {
+        "direct": {
+          "saved": 1,
+          "lost": 1,
+          "changed": 413
+        },
+        "frozen": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 282
+        },
+        "ring": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 282
+        },
+        "mean": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "swap": {
+          "saved": 0,
+          "lost": 3,
+          "changed": 282
+        },
+        "regional": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 282
+        },
+        "limited": {
+          "saved": 1,
+          "lost": 0,
+          "changed": 282
+        }
+      }
+    },
+    "swap": {
+      "by_weight": [
+        290,
+        290,
+        288
+      ],
+      "success": 868,
+      "steps": 17351,
+      "paired": {
+        "direct": {
+          "saved": 3,
+          "lost": 0,
+          "changed": 413
+        },
+        "frozen": {
+          "saved": 4,
+          "lost": 0,
+          "changed": 282
+        },
+        "ring": {
+          "saved": 2,
+          "lost": 0,
+          "changed": 282
+        },
+        "mean": {
+          "saved": 3,
+          "lost": 0,
+          "changed": 282
+        },
+        "swap": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "regional": {
+          "saved": 4,
+          "lost": 0,
+          "changed": 282
+        },
+        "limited": {
+          "saved": 4,
+          "lost": 0,
+          "changed": 282
+        }
+      }
+    },
+    "regional": {
+      "by_weight": [
+        289,
+        288,
+        287
+      ],
+      "success": 864,
+      "steps": 17439,
+      "paired": {
+        "direct": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 413
+        },
+        "frozen": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "ring": {
+          "saved": 0,
+          "lost": 2,
+          "changed": 282
+        },
+        "mean": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 282
+        },
+        "swap": {
+          "saved": 0,
+          "lost": 4,
+          "changed": 282
+        },
+        "regional": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "limited": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        }
+      }
+    },
+    "limited": {
+      "by_weight": [
+        289,
+        288,
+        287
+      ],
+      "success": 864,
+      "steps": 17439,
+      "paired": {
+        "direct": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 413
+        },
+        "frozen": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "ring": {
+          "saved": 0,
+          "lost": 2,
+          "changed": 282
+        },
+        "mean": {
+          "saved": 0,
+          "lost": 1,
+          "changed": 282
+        },
+        "swap": {
+          "saved": 0,
+          "lost": 4,
+          "changed": 282
+        },
+        "regional": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        },
+        "limited": {
+          "saved": 0,
+          "lost": 0,
+          "changed": 0
+        }
+      }
+    }
+  },
+  "cells": [
+    {
+      "admission": {
+        "regions_before": 0,
+        "first_matched": 0,
+        "second_matched": 0,
+        "used": {
+          "regional": {
+            "keep": 45,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 45,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [],
+        "seen": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          1,
+          1,
+          3,
+          1,
+          4,
+          3,
+          4
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect"
+        ]
+      },
+      "weight": 0,
+      "draw": 0,
+      "starts": "05c919906f8d089bbd05b637b90719a4839ea012e116ec62261d1c45cbf84226",
+      "prior_samples": 0,
+      "survivors": 45,
+      "errors": {
+        "frozen": 1.264161742644997,
+        "ring": 1.264161742644997,
+        "mean": 1.264161742644997,
+        "swap": 1.264161742644997
+      },
+      "methods": {
+        "direct": {
+          "success": 94,
+          "steps": 1957,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            }
+          },
+          "digest": {
+            "hits": "1d5c16508abb94ebda31384611d19f0fb97cd066a29146e12d1b1bd79e527814",
+            "stops": "e94efa03317a859fba504da12a995b64dac2ff13197151f7882be656c46a4f66",
+            "positions": "cc08066c3f7d66b4894d5400408ff4d292631963cefe2103429c8e0f00b19150",
+            "sent": "4b5276393df1123767bae67ea4847c6ce590fffe7f5bb05f0dd409868abd4392"
+          }
+        },
+        "frozen": {
+          "success": 94,
+          "steps": 1957,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "1d5c16508abb94ebda31384611d19f0fb97cd066a29146e12d1b1bd79e527814",
+            "stops": "e94efa03317a859fba504da12a995b64dac2ff13197151f7882be656c46a4f66",
+            "positions": "34de330def7548f89b0145d2d3e54ddbdfe1eb8299394b70c31f42625f63ae4f",
+            "sent": "f7d243edcbe31d4b82b8e7ef7c03b329d1fcc04b6694c1f06a8c0b67c6b57b85"
+          }
+        },
+        "ring": {
+          "success": 94,
+          "steps": 1957,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "1d5c16508abb94ebda31384611d19f0fb97cd066a29146e12d1b1bd79e527814",
+            "stops": "e94efa03317a859fba504da12a995b64dac2ff13197151f7882be656c46a4f66",
+            "positions": "34de330def7548f89b0145d2d3e54ddbdfe1eb8299394b70c31f42625f63ae4f",
+            "sent": "f7d243edcbe31d4b82b8e7ef7c03b329d1fcc04b6694c1f06a8c0b67c6b57b85"
+          }
+        },
+        "mean": {
+          "success": 94,
+          "steps": 1957,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "1d5c16508abb94ebda31384611d19f0fb97cd066a29146e12d1b1bd79e527814",
+            "stops": "e94efa03317a859fba504da12a995b64dac2ff13197151f7882be656c46a4f66",
+            "positions": "34de330def7548f89b0145d2d3e54ddbdfe1eb8299394b70c31f42625f63ae4f",
+            "sent": "f7d243edcbe31d4b82b8e7ef7c03b329d1fcc04b6694c1f06a8c0b67c6b57b85"
+          }
+        },
+        "swap": {
+          "success": 94,
+          "steps": 1957,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "1d5c16508abb94ebda31384611d19f0fb97cd066a29146e12d1b1bd79e527814",
+            "stops": "e94efa03317a859fba504da12a995b64dac2ff13197151f7882be656c46a4f66",
+            "positions": "34de330def7548f89b0145d2d3e54ddbdfe1eb8299394b70c31f42625f63ae4f",
+            "sent": "f7d243edcbe31d4b82b8e7ef7c03b329d1fcc04b6694c1f06a8c0b67c6b57b85"
+          }
+        },
+        "regional": {
+          "success": 94,
+          "steps": 1957,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "1d5c16508abb94ebda31384611d19f0fb97cd066a29146e12d1b1bd79e527814",
+            "stops": "e94efa03317a859fba504da12a995b64dac2ff13197151f7882be656c46a4f66",
+            "positions": "34de330def7548f89b0145d2d3e54ddbdfe1eb8299394b70c31f42625f63ae4f",
+            "sent": "f7d243edcbe31d4b82b8e7ef7c03b329d1fcc04b6694c1f06a8c0b67c6b57b85"
+          }
+        },
+        "limited": {
+          "success": 94,
+          "steps": 1957,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 45
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "1d5c16508abb94ebda31384611d19f0fb97cd066a29146e12d1b1bd79e527814",
+            "stops": "e94efa03317a859fba504da12a995b64dac2ff13197151f7882be656c46a4f66",
+            "positions": "34de330def7548f89b0145d2d3e54ddbdfe1eb8299394b70c31f42625f63ae4f",
+            "sent": "f7d243edcbe31d4b82b8e7ef7c03b329d1fcc04b6694c1f06a8c0b67c6b57b85"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "bcdfdb558a8b5d4414c141a4b78f1ef2df7fb90258e92d6b2dbb900d7b37da2e",
+          "goal": "c2df1cab80562cb853e232a948e3eefea8e2fd9009619863c7ae75d93d5d62d6",
+          "action": "f2bcb51fb07d17682203dd2c83eaf3cd0fc3411bf2aa652f6e6bd1bbc1cff842"
+        },
+        {
+          "pixels": "a4fc98aee6595d82e1d34928eaa0756c5f2c4867f4e29ddfa80204304eb11d90",
+          "goal": "9e5a2cfe36abe2ff6beeea4ceffb0dd7237548108922ed449ca564700f1a917f",
+          "action": "12fc47af4f097be9f3fd434fa9075436f3c70f404c1308b5018496b8f34b3cc7"
+        }
+      ],
+      "paths": [
+        "94d3f46da205c14f1b3ca1bc082bbc31cda3d1ab13e006c4ece0cf81b69bb252",
+        "7895baf651b138e447bc9bce79082bb07713aaaf8ac354d55c539bf85cf8a1c8"
+      ],
+      "plans": [
+        "5007d6062b9c22fd37c0e849633c48ed2968249281f14c162b65854ccf9a956e",
+        "1cb52861e8459297bf00bd7e9c203bf3265e6469e787d4ed68ce02e0e6bf9619"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 12,
+        "first_matched": 14,
+        "second_matched": 2,
+        "used": {
+          "regional": {
+            "keep": 44,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 44,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [
+          {
+            "batch": 1,
+            "region": 9,
+            "event": "trial"
+          },
+          {
+            "batch": 1,
+            "region": 10,
+            "event": "trial"
+          }
+        ],
+        "seen": [
+          2,
+          2,
+          2,
+          5,
+          4,
+          2,
+          2,
+          4,
+          1,
+          7,
+          7,
+          4
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "trial",
+          "collect"
+        ]
+      },
+      "weight": 0,
+      "draw": 1,
+      "starts": "5982801139d2aca88b2c3ae0d8a0b2c97122bcef97ead4d8beec1c85e86e385d",
+      "prior_samples": 45,
+      "survivors": 44,
+      "errors": {
+        "frozen": 1.0830275368140423,
+        "ring": 0.9520638944108338,
+        "mean": 0.9503557072269665,
+        "swap": 0.9535251956953459
+      },
+      "methods": {
+        "direct": {
+          "success": 99,
+          "steps": 1817,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "dcf352b4cc4f16007713b70f622a66d70dd5d4c00b6621223cd87859bb0946bb",
+            "stops": "05972c28daab084f9fe3c1c338ec3ccf76f75ba88e3066318f19e62da54da17f",
+            "positions": "0121f2aa1f3cb55244a2d5ba684fe59945b9c4f7f4a179aba67b7c9ac164cfad",
+            "sent": "785f90b1cac11417554ef583ccdddf43a0921317b2de9469036d45968795c027"
+          }
+        },
+        "frozen": {
+          "success": 99,
+          "steps": 1817,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "dcf352b4cc4f16007713b70f622a66d70dd5d4c00b6621223cd87859bb0946bb",
+            "stops": "11d48bf62a752f7fd0ba8f069458f14ee461d3f75fda1ca44332a586d3dfce4f",
+            "positions": "04abc15c916396fd5a81a73819d973125bc3c768b3390fc0adb6482cde8c9ceb",
+            "sent": "4a2c84dcba5b11f2378f5a476c98c92260a712bf87a888a549da684ed47410cc"
+          }
+        },
+        "ring": {
+          "success": 99,
+          "steps": 1816,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "dcf352b4cc4f16007713b70f622a66d70dd5d4c00b6621223cd87859bb0946bb",
+            "stops": "01b917a93b93f501e26eb06887d67e48d4069a0e5dfcdb4fd3591d2501ca1e5a",
+            "positions": "0819034d5fac63ed48ad424461caae0b3441022e116c5142e669758e48ca107f",
+            "sent": "edcd1052525e75c844006ba1e8250b79553afc437fe21575a45f63b6aaf4f697"
+          }
+        },
+        "mean": {
+          "success": 99,
+          "steps": 1817,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "dcf352b4cc4f16007713b70f622a66d70dd5d4c00b6621223cd87859bb0946bb",
+            "stops": "11d48bf62a752f7fd0ba8f069458f14ee461d3f75fda1ca44332a586d3dfce4f",
+            "positions": "2aa0c17217594030a0faf8f007314f2f98539d49d0cf8ddfd11ff5b7a171007d",
+            "sent": "db7d83c0cf7b3eb4577370b8d7dbcdea3c715023a93e997245e77e8029cf5123"
+          }
+        },
+        "swap": {
+          "success": 100,
+          "steps": 1797,
+          "paired": {
+            "direct": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "4c3bfb220b84fd74476e008132533d5fdd56a40633705b90d9ed9aa22ccdbdcb",
+            "stops": "67c3a40629af75e0f9887e67009a5b571e7913b9031372e5979ae31d42000580",
+            "positions": "ad62dbf8182e79d20098ad5bc4bca449e3cd0d0acfaf9daf95609d125a3accaf",
+            "sent": "86fed6806b15ac130342c83a4d8aa4aa212ab7c5bc617bd29e5b25253284daf6"
+          }
+        },
+        "regional": {
+          "success": 99,
+          "steps": 1817,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "dcf352b4cc4f16007713b70f622a66d70dd5d4c00b6621223cd87859bb0946bb",
+            "stops": "11d48bf62a752f7fd0ba8f069458f14ee461d3f75fda1ca44332a586d3dfce4f",
+            "positions": "04abc15c916396fd5a81a73819d973125bc3c768b3390fc0adb6482cde8c9ceb",
+            "sent": "4a2c84dcba5b11f2378f5a476c98c92260a712bf87a888a549da684ed47410cc"
+          }
+        },
+        "limited": {
+          "success": 99,
+          "steps": 1817,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "dcf352b4cc4f16007713b70f622a66d70dd5d4c00b6621223cd87859bb0946bb",
+            "stops": "11d48bf62a752f7fd0ba8f069458f14ee461d3f75fda1ca44332a586d3dfce4f",
+            "positions": "04abc15c916396fd5a81a73819d973125bc3c768b3390fc0adb6482cde8c9ceb",
+            "sent": "4a2c84dcba5b11f2378f5a476c98c92260a712bf87a888a549da684ed47410cc"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "7287503f5113a17ea4836bfc939eedb314bac0dca5559458d885c6ff87a6f91a",
+          "goal": "6258532f1ceb968f5f86b4d9e4084dc0d1948254934f41db0f90463c76be5963",
+          "action": "e8d913e8d5bfa4bc9369c3bf5ef73ba2287cedb7dea454bb96aaeb30e29736dc"
+        },
+        {
+          "pixels": "ec1c3ec205f740ea17c8544ef395bb4222d52d61bf5e2452fce7c2dd7003f556",
+          "goal": "3a99f6ffdc87f6d57075a04005f6b2894f94add59a9d83c01d54aea5ca334d87",
+          "action": "2bbaf45d44b6cb3bce051efd168aa91ac0c8fbef8ca307945741d1793e23f92f"
+        }
+      ],
+      "paths": [
+        "16c767d622349baf6cd5f6372a892e514d59c8a0887f1ef513a3301f40e553e7",
+        "3c8ab3af5c83d7f390b2d5613b646afc9313649214827066273cf6b5bebb05b3"
+      ],
+      "plans": [
+        "f53531cbf622581f7a2d4ca2f08e99db8fac0fca803ffb9404d5bce850e51bb6",
+        "a4c6ea6c6c09ceab7fb3c2862cadb5552048cb456f6ac6bb3bdc075a781fdf3e"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 12,
+        "first_matched": 24,
+        "second_matched": 4,
+        "used": {
+          "regional": {
+            "keep": 49,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 49,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [
+          {
+            "batch": 2,
+            "region": 3,
+            "event": "trial"
+          },
+          {
+            "batch": 2,
+            "region": 4,
+            "event": "trial"
+          },
+          {
+            "batch": 2,
+            "region": 11,
+            "event": "trial"
+          }
+        ],
+        "seen": [
+          4,
+          3,
+          2,
+          13,
+          6,
+          4,
+          3,
+          5,
+          4,
+          8,
+          7,
+          7
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "trial",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "trial",
+          "trial"
+        ]
+      },
+      "weight": 0,
+      "draw": 42,
+      "starts": "5f9b661ca7005dbb1743e2fd178b9a63dacff995cf2ad7cf71bba706188e6c51",
+      "prior_samples": 89,
+      "survivors": 49,
+      "errors": {
+        "frozen": 1.584158295120799,
+        "ring": 1.1513327842686696,
+        "mean": 1.216087526666723,
+        "swap": 1.166135709732538
+      },
+      "methods": {
+        "direct": {
+          "success": 96,
+          "steps": 2049,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "9234dcb0388139bb92cd70424cd43893eb87bbe474894765d0d58f4442641e65",
+            "stops": "0b97ed3f1550816264af14afcf269b9523a2b39c3f7f1e0848c844eb254e613a",
+            "positions": "49e20e0cfc72983e37b32ed6a6099bbdca1048ca5643af412ae8074dce9b2dbd",
+            "sent": "b85971a0d9113a8b123d681e23ef8c59b2d3ccacaa3a7e2729bee4dded40d75b"
+          }
+        },
+        "frozen": {
+          "success": 96,
+          "steps": 2048,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9234dcb0388139bb92cd70424cd43893eb87bbe474894765d0d58f4442641e65",
+            "stops": "11e38c998731c433c6d15134e610a287ac1817587ab80ebcffe5bfb5b2f982bc",
+            "positions": "ed7b45b1b68393ef7f00c24c56e3faa9a3411acb0b723a75a1b082c26b758d26",
+            "sent": "b070adaaebfbb4112d33a56cb8a23fd74a33d9621a1cd4ac5cb8cd8471c99981"
+          }
+        },
+        "ring": {
+          "success": 96,
+          "steps": 2046,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "9234dcb0388139bb92cd70424cd43893eb87bbe474894765d0d58f4442641e65",
+            "stops": "1385d015ece693786976026ff290f8c09ed880273621cbbca9b12568499fea81",
+            "positions": "4d30b9cb0286d21cfe027b162fa4c0f838411657944812c38fc70e00b21acb40",
+            "sent": "02ee3aaf345bfcaf589340c378c7d6827ea4c35e56f0e580efceda9707e06edb"
+          }
+        },
+        "mean": {
+          "success": 96,
+          "steps": 2046,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "9234dcb0388139bb92cd70424cd43893eb87bbe474894765d0d58f4442641e65",
+            "stops": "1385d015ece693786976026ff290f8c09ed880273621cbbca9b12568499fea81",
+            "positions": "dc685a55d8f864b2a350f08042c11f14a39b7bb6e344ea716db88b6ef9715d3f",
+            "sent": "01e5e9481d8883e36246e0790be2de544780bf0f8ae30b52fd5bb382deca64d2"
+          }
+        },
+        "swap": {
+          "success": 96,
+          "steps": 2046,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "9234dcb0388139bb92cd70424cd43893eb87bbe474894765d0d58f4442641e65",
+            "stops": "1385d015ece693786976026ff290f8c09ed880273621cbbca9b12568499fea81",
+            "positions": "632653149dab4c529f19dc6775e830f21457ca0268206fc9ecec04e4365a4bb4",
+            "sent": "cf2f5c813f29d12264cefb7b540b554d8892af4a89debebaad5e59645ce6cf9c"
+          }
+        },
+        "regional": {
+          "success": 96,
+          "steps": 2048,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9234dcb0388139bb92cd70424cd43893eb87bbe474894765d0d58f4442641e65",
+            "stops": "11e38c998731c433c6d15134e610a287ac1817587ab80ebcffe5bfb5b2f982bc",
+            "positions": "ed7b45b1b68393ef7f00c24c56e3faa9a3411acb0b723a75a1b082c26b758d26",
+            "sent": "b070adaaebfbb4112d33a56cb8a23fd74a33d9621a1cd4ac5cb8cd8471c99981"
+          }
+        },
+        "limited": {
+          "success": 96,
+          "steps": 2048,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9234dcb0388139bb92cd70424cd43893eb87bbe474894765d0d58f4442641e65",
+            "stops": "11e38c998731c433c6d15134e610a287ac1817587ab80ebcffe5bfb5b2f982bc",
+            "positions": "ed7b45b1b68393ef7f00c24c56e3faa9a3411acb0b723a75a1b082c26b758d26",
+            "sent": "b070adaaebfbb4112d33a56cb8a23fd74a33d9621a1cd4ac5cb8cd8471c99981"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "f51d04cde013f8297bcf24b8bd9bbbf6701026011d112b9687fbe2127ae4b270",
+          "goal": "977183f77d0e79f2404e434d5e3f941d1a4461d54b2775ae558d3401119c9c9c",
+          "action": "08dac48d67da2d1e215ea9d9fa90e90f23f3f557920e7da6eb00121113490204"
+        },
+        {
+          "pixels": "4d0adb27ba3e257bb25fbb9e475cfb13fe211b8cf86e6a3409b9d377916c3065",
+          "goal": "62b9447438a23b31e459186ca185326dc48cded914879aa817cf459faaf30b42",
+          "action": "3f050dcbfae65aa8e7cfc796a24549f7c611686e65e145826358991cf85c5909"
+        }
+      ],
+      "paths": [
+        "4a865ee3b82e13fdce86c8137bf7f294ad8abc51ca316f0f325f05e083184f16",
+        "14a764674e97e77e3b95a36ceb00627fa196522d223aba1e5dde60e8287f508d"
+      ],
+      "plans": [
+        "3a1dd6711f379907024073eba79878942535eef39230a82221945b446cdd8f93",
+        "dc97d62131ec407b68e7ce059f4acc9eaa8c9e2e24101f55aa60cecc34f43969"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 0,
+        "first_matched": 0,
+        "second_matched": 0,
+        "used": {
+          "regional": {
+            "keep": 42,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 42,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [],
+        "seen": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          4,
+          4,
+          1,
+          3
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect"
+        ]
+      },
+      "weight": 42,
+      "draw": 0,
+      "starts": "05c919906f8d089bbd05b637b90719a4839ea012e116ec62261d1c45cbf84226",
+      "prior_samples": 0,
+      "survivors": 42,
+      "errors": {
+        "frozen": 1.3405520732442218,
+        "ring": 1.3405520732442218,
+        "mean": 1.3405520732442218,
+        "swap": 1.3405520732442218
+      },
+      "methods": {
+        "direct": {
+          "success": 96,
+          "steps": 1865,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            }
+          },
+          "digest": {
+            "hits": "93b4818dd25fce382f16dacc3b7e48016d1720ffaf26938fd8a587b3ef9ac2c5",
+            "stops": "34e75f9d7f327d8dacb20681a0b69e880274e522d613a5f7c4e355e8ebb44b95",
+            "positions": "dc3ef2a12ecbe1301f71e9ab61ca9a9aeb312ba2fc6ba70bb8aa7c373d28d21f",
+            "sent": "aa5dc5484c025542739de4856da498841f6ffccec5143810bb33db1c1e15885d"
+          }
+        },
+        "frozen": {
+          "success": 96,
+          "steps": 1865,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "93b4818dd25fce382f16dacc3b7e48016d1720ffaf26938fd8a587b3ef9ac2c5",
+            "stops": "11385fb8fcb26f29860da6db003637ac7193ce5d184f262236f5d3e33fed2bcb",
+            "positions": "4edbdd23b50454ee49c008413237af5f5370f563ff862c5ceee02934f7d5e76e",
+            "sent": "25fe5d0011587027c6afdde2c5b36e1a4e62cbe0da6fb9b580ab460c18309d26"
+          }
+        },
+        "ring": {
+          "success": 96,
+          "steps": 1865,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "93b4818dd25fce382f16dacc3b7e48016d1720ffaf26938fd8a587b3ef9ac2c5",
+            "stops": "11385fb8fcb26f29860da6db003637ac7193ce5d184f262236f5d3e33fed2bcb",
+            "positions": "4edbdd23b50454ee49c008413237af5f5370f563ff862c5ceee02934f7d5e76e",
+            "sent": "25fe5d0011587027c6afdde2c5b36e1a4e62cbe0da6fb9b580ab460c18309d26"
+          }
+        },
+        "mean": {
+          "success": 96,
+          "steps": 1865,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "93b4818dd25fce382f16dacc3b7e48016d1720ffaf26938fd8a587b3ef9ac2c5",
+            "stops": "11385fb8fcb26f29860da6db003637ac7193ce5d184f262236f5d3e33fed2bcb",
+            "positions": "4edbdd23b50454ee49c008413237af5f5370f563ff862c5ceee02934f7d5e76e",
+            "sent": "25fe5d0011587027c6afdde2c5b36e1a4e62cbe0da6fb9b580ab460c18309d26"
+          }
+        },
+        "swap": {
+          "success": 96,
+          "steps": 1865,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "93b4818dd25fce382f16dacc3b7e48016d1720ffaf26938fd8a587b3ef9ac2c5",
+            "stops": "11385fb8fcb26f29860da6db003637ac7193ce5d184f262236f5d3e33fed2bcb",
+            "positions": "4edbdd23b50454ee49c008413237af5f5370f563ff862c5ceee02934f7d5e76e",
+            "sent": "25fe5d0011587027c6afdde2c5b36e1a4e62cbe0da6fb9b580ab460c18309d26"
+          }
+        },
+        "regional": {
+          "success": 96,
+          "steps": 1865,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "93b4818dd25fce382f16dacc3b7e48016d1720ffaf26938fd8a587b3ef9ac2c5",
+            "stops": "11385fb8fcb26f29860da6db003637ac7193ce5d184f262236f5d3e33fed2bcb",
+            "positions": "4edbdd23b50454ee49c008413237af5f5370f563ff862c5ceee02934f7d5e76e",
+            "sent": "25fe5d0011587027c6afdde2c5b36e1a4e62cbe0da6fb9b580ab460c18309d26"
+          }
+        },
+        "limited": {
+          "success": 96,
+          "steps": 1865,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 42
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "93b4818dd25fce382f16dacc3b7e48016d1720ffaf26938fd8a587b3ef9ac2c5",
+            "stops": "11385fb8fcb26f29860da6db003637ac7193ce5d184f262236f5d3e33fed2bcb",
+            "positions": "4edbdd23b50454ee49c008413237af5f5370f563ff862c5ceee02934f7d5e76e",
+            "sent": "25fe5d0011587027c6afdde2c5b36e1a4e62cbe0da6fb9b580ab460c18309d26"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "bcdfdb558a8b5d4414c141a4b78f1ef2df7fb90258e92d6b2dbb900d7b37da2e",
+          "goal": "c2df1cab80562cb853e232a948e3eefea8e2fd9009619863c7ae75d93d5d62d6",
+          "action": "f2bcb51fb07d17682203dd2c83eaf3cd0fc3411bf2aa652f6e6bd1bbc1cff842"
+        },
+        {
+          "pixels": "c6856d098fea0104f19f445f74bc5eea543ea3e6257d4becdf98fa3b31c095ac",
+          "goal": "e9eddf0b137745608e228470c9b403473bf5b2d6428780d6a6c1f6861d85afe7",
+          "action": "9a3650808b7e8ccb32b83795229e8d7bbe450bd73f666ef5f62d2fece9fe2d45"
+        }
+      ],
+      "paths": [
+        "3de129976ddb95a7d55d7908bc1b542b919ca2804bc7652257794aebf9c31b2c",
+        "3d9ec9d0316c0fa76be48723e1c33497ff58064535837c9992da2ee53e3bcdb6"
+      ],
+      "plans": [
+        "b025a60171ef9699816f9f37a90e2c7d4c2c5639f34671040f4e98a6af32c13b",
+        "80639d00a071acf5221fe02b6d1bba1b5b3e3b1b78b6a02bc184ef43bc9afb52"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 12,
+        "first_matched": 17,
+        "second_matched": 1,
+        "used": {
+          "regional": {
+            "keep": 44,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 44,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [
+          {
+            "batch": 1,
+            "region": 8,
+            "event": "trial"
+          },
+          {
+            "batch": 1,
+            "region": 9,
+            "event": "trial"
+          }
+        ],
+        "seen": [
+          2,
+          2,
+          3,
+          5,
+          3,
+          3,
+          1,
+          2,
+          6,
+          8,
+          2,
+          5
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "trial",
+          "collect",
+          "collect"
+        ]
+      },
+      "weight": 42,
+      "draw": 1,
+      "starts": "5982801139d2aca88b2c3ae0d8a0b2c97122bcef97ead4d8beec1c85e86e385d",
+      "prior_samples": 42,
+      "survivors": 44,
+      "errors": {
+        "frozen": 1.1586117481172065,
+        "ring": 1.0760233040177183,
+        "mean": 1.0961625883620358,
+        "swap": 1.0790615069335683
+      },
+      "methods": {
+        "direct": {
+          "success": 97,
+          "steps": 1839,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 1,
+              "lost": 1,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "e1597564001b84037adfebe4530104cc43a2ac3695c01569a90fb78a8e857517",
+            "stops": "c8cc2ce9eadfde2150566923ea597ccced64d2fd02d22e542623f31e5fa27d90",
+            "positions": "2368208e5c4903f30fe9324a4df42734c35929c07ddc2c1a4d6b948e2ccc9766",
+            "sent": "72beeca5cff58e79e3e0704ed509984567f09201b3bd0c98937ade7bbd083ed4"
+          }
+        },
+        "frozen": {
+          "success": 96,
+          "steps": 1857,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 2,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 2,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "2ad0c2445e24613bbd7341080bee01f4d5742ca1083da99f90720325898158c1",
+            "stops": "25b1cb68586bbf8ebc4cefbb0e6aab438b603f6a2ad0d732168d720329308609",
+            "positions": "c60e1e6fe11943d9fd9f2e217a706e118b2550f1536ef6b76138c67a5ed89a0e",
+            "sent": "9ad36e66d8b92d4c07b790368a59989f2c88bd500dd7d8825c9f84f130f0f920"
+          }
+        },
+        "ring": {
+          "success": 98,
+          "steps": 1817,
+          "paired": {
+            "direct": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 2,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 2,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 2,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "3349b8c0c3ee0ca983daa19dc5f3d8320cd8e733ea33e38cd9ea296ad10a6674",
+            "stops": "e4f1d3fc2c82e622872ac19b60ae46a02df34f22f2da8a44bedf7dc58d69ae47",
+            "positions": "db4127a449be3735ad96072c18a574265ecbcea92826a5be2b97235f59da4132",
+            "sent": "12bd5732d2d7c6bc57e1174da3cf4ecf7311b8015ef6e0170c213b9afe9f8ad8"
+          }
+        },
+        "mean": {
+          "success": 97,
+          "steps": 1837,
+          "paired": {
+            "direct": {
+              "saved": 1,
+              "lost": 1,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "5adbe0e52250fb160bfa25de168dc640084454e3af746479c937f4d8b6e25e0a",
+            "stops": "6774d7f8423a002bb63081fda3c2b3652320c4afd3cd38b8ddf928f9928dc567",
+            "positions": "ee31f3b42c36af24c1ac5e11fa287d86f304da426debf6ea96efec307b2a6545",
+            "sent": "6d58b5fe2b72ef1d87d0a3244ccc2a8f3388b5b7d20e925af5d9a1ca097b9d90"
+          }
+        },
+        "swap": {
+          "success": 98,
+          "steps": 1817,
+          "paired": {
+            "direct": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 2,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 2,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 2,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "3349b8c0c3ee0ca983daa19dc5f3d8320cd8e733ea33e38cd9ea296ad10a6674",
+            "stops": "e4f1d3fc2c82e622872ac19b60ae46a02df34f22f2da8a44bedf7dc58d69ae47",
+            "positions": "74d45c2924dc4c2b2575e4355efc185ecd4108d8a47eabe531f68aa2819f1a4a",
+            "sent": "5b2cc295003f63507124fde058e0b867043335d944bca48df7465bfa95c4acd6"
+          }
+        },
+        "regional": {
+          "success": 96,
+          "steps": 1857,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 2,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 2,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "2ad0c2445e24613bbd7341080bee01f4d5742ca1083da99f90720325898158c1",
+            "stops": "25b1cb68586bbf8ebc4cefbb0e6aab438b603f6a2ad0d732168d720329308609",
+            "positions": "c60e1e6fe11943d9fd9f2e217a706e118b2550f1536ef6b76138c67a5ed89a0e",
+            "sent": "9ad36e66d8b92d4c07b790368a59989f2c88bd500dd7d8825c9f84f130f0f920"
+          }
+        },
+        "limited": {
+          "success": 96,
+          "steps": 1857,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 2,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 2,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "2ad0c2445e24613bbd7341080bee01f4d5742ca1083da99f90720325898158c1",
+            "stops": "25b1cb68586bbf8ebc4cefbb0e6aab438b603f6a2ad0d732168d720329308609",
+            "positions": "c60e1e6fe11943d9fd9f2e217a706e118b2550f1536ef6b76138c67a5ed89a0e",
+            "sent": "9ad36e66d8b92d4c07b790368a59989f2c88bd500dd7d8825c9f84f130f0f920"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "7287503f5113a17ea4836bfc939eedb314bac0dca5559458d885c6ff87a6f91a",
+          "goal": "6258532f1ceb968f5f86b4d9e4084dc0d1948254934f41db0f90463c76be5963",
+          "action": "e8d913e8d5bfa4bc9369c3bf5ef73ba2287cedb7dea454bb96aaeb30e29736dc"
+        },
+        {
+          "pixels": "84c97e415d51f748309f80cbb0c8db83bbf5b369124da37ab1bad5f1b2a5910a",
+          "goal": "d30bb1bfbda14ae2711391dcb21882c2afaae4c5880808bc5bf6fcf7b8691c6b",
+          "action": "e5e985bd8b7c658e05ffde2d1a1fde52727f68485cec6bdac8686cea4aa8870a"
+        }
+      ],
+      "paths": [
+        "040eea9b20a66bca9c013084433b7eccf2175df487186009daef845f42d99eca",
+        "2e68b7c62cf55ed5a13ca47082491737574cad25f4a0f88524d7a64bd2e9b779"
+      ],
+      "plans": [
+        "8daf5665c910104aeae528bc68862e3261033dd1bc2eb149bd37e68c80b0862f",
+        "757b2fad10888ca0c1c50c714b8ad3b611189e94c2085aee6a48899fd21b8fcd"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 12,
+        "first_matched": 23,
+        "second_matched": 2,
+        "used": {
+          "regional": {
+            "keep": 50,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 50,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [
+          {
+            "batch": 2,
+            "region": 3,
+            "event": "trial"
+          },
+          {
+            "batch": 2,
+            "region": 9,
+            "event": "readout",
+            "limited": "readout",
+            "scores": {
+              "keep": {
+                "objective": 0.13835676586967344,
+                "brier": 0.25
+              },
+              "readout": {
+                "objective": 0.1064781467685081,
+                "brier": 0.19635194697619993
+              },
+              "grow": {
+                "objective": 0.10587934636581504,
+                "brier": 0.19500504614961361
+              }
+            }
+          }
+        ],
+        "seen": [
+          4,
+          4,
+          4,
+          12,
+          5,
+          4,
+          2,
+          3,
+          7,
+          13,
+          2,
+          5
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "readout",
+          "collect",
+          "collect"
+        ]
+      },
+      "weight": 42,
+      "draw": 42,
+      "starts": "5f9b661ca7005dbb1743e2fd178b9a63dacff995cf2ad7cf71bba706188e6c51",
+      "prior_samples": 86,
+      "survivors": 50,
+      "errors": {
+        "frozen": 1.94944334460594,
+        "ring": 1.5273044720515554,
+        "mean": 1.6327759838746845,
+        "swap": 1.545450616979886
+      },
+      "methods": {
+        "direct": {
+          "success": 96,
+          "steps": 2069,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "795eb4619c199a968e678fdcb68259c5164c38b944284164b002db5c23f2e9d1",
+            "positions": "b595cea7a30745c775128404304c0430d5c299f0373781e3cb0cbf58aeb15b9b",
+            "sent": "fbc9e35597c1471f8e37f94bd5bec1c97d6db31e4cc1b9d3c5a3e1b34203c460"
+          }
+        },
+        "frozen": {
+          "success": 96,
+          "steps": 2068,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "41f7c56c0c43b2ffdbc5c048e29525853a95674c5432ebd169ee734ddca4002a",
+            "positions": "7e91e1e5620fff44aacc4df3dc6e19d9e076479eba296234bdaec2c23d694d89",
+            "sent": "2fbee76a8f4260db9083a4ba72ba75165adb38b5af5e1f9e416d04895be73c30"
+          }
+        },
+        "ring": {
+          "success": 96,
+          "steps": 2068,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "41f7c56c0c43b2ffdbc5c048e29525853a95674c5432ebd169ee734ddca4002a",
+            "positions": "e94c45e7f0f14b6b26b4fe1406d75e2f6040c69fd4fede0009ab973e42b868c5",
+            "sent": "3e5463bf6b56b760c3835c067e321e5439008cdde47d7dd9c97a1f22cea2d73a"
+          }
+        },
+        "mean": {
+          "success": 96,
+          "steps": 2068,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "41f7c56c0c43b2ffdbc5c048e29525853a95674c5432ebd169ee734ddca4002a",
+            "positions": "8f666ac9b07a57353f704f25f9ccc4947a279f25dc479ef4b0909c4a772efce9",
+            "sent": "4f76cc01ad99e101916d80409a3e16fa8787dc8e494abe98711372fa64d93146"
+          }
+        },
+        "swap": {
+          "success": 96,
+          "steps": 2068,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "41f7c56c0c43b2ffdbc5c048e29525853a95674c5432ebd169ee734ddca4002a",
+            "positions": "716d57b834d29c5bbf3a6465ddb2edd7ed260e3e84010a9bea1e07ff7f34cf7e",
+            "sent": "2c80c0f7b175cf2330604dbc158fe16938a87a598f0d38b57f55a027df8b47a9"
+          }
+        },
+        "regional": {
+          "success": 96,
+          "steps": 2068,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "41f7c56c0c43b2ffdbc5c048e29525853a95674c5432ebd169ee734ddca4002a",
+            "positions": "7e91e1e5620fff44aacc4df3dc6e19d9e076479eba296234bdaec2c23d694d89",
+            "sent": "2fbee76a8f4260db9083a4ba72ba75165adb38b5af5e1f9e416d04895be73c30"
+          }
+        },
+        "limited": {
+          "success": 96,
+          "steps": 2068,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 50
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "41f7c56c0c43b2ffdbc5c048e29525853a95674c5432ebd169ee734ddca4002a",
+            "positions": "7e91e1e5620fff44aacc4df3dc6e19d9e076479eba296234bdaec2c23d694d89",
+            "sent": "2fbee76a8f4260db9083a4ba72ba75165adb38b5af5e1f9e416d04895be73c30"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "f51d04cde013f8297bcf24b8bd9bbbf6701026011d112b9687fbe2127ae4b270",
+          "goal": "977183f77d0e79f2404e434d5e3f941d1a4461d54b2775ae558d3401119c9c9c",
+          "action": "08dac48d67da2d1e215ea9d9fa90e90f23f3f557920e7da6eb00121113490204"
+        },
+        {
+          "pixels": "eeeefd7280b077e6fa479b5c7fefbde99fcb66738e3486ba03aacf77bc6dcb49",
+          "goal": "2868fe78ddc1c87a36d511cbefea681b46085b6e5e7205dc61e4abb28c018ded",
+          "action": "34175240fc332d87d684536331b792b1a920e9013278ab0c533d06c1f8613edc"
+        }
+      ],
+      "paths": [
+        "97589959f3075d5daf29e51b4c5e600e2bd54924311ed7b2e711a6af6b4c581e",
+        "9a8174da1498b2b3d9dbff3fcac61898b269c2a12f7dfca4bb234bc6badfde0f"
+      ],
+      "plans": [
+        "5864fbcf8e5db503d0baebf4999fc7317cbe9631687da6480aac2b8c91c80cc5",
+        "2e03787505109c5c3114037c12b6368e8f9160a8ecbfc27ad365274e4c5f17d1"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 0,
+        "first_matched": 0,
+        "second_matched": 0,
+        "used": {
+          "regional": {
+            "keep": 44,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 44,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [],
+        "seen": [
+          1,
+          2,
+          2,
+          3,
+          2,
+          2,
+          1,
+          1,
+          3,
+          4,
+          1,
+          3
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect"
+        ]
+      },
+      "weight": 3072,
+      "draw": 0,
+      "starts": "05c919906f8d089bbd05b637b90719a4839ea012e116ec62261d1c45cbf84226",
+      "prior_samples": 0,
+      "survivors": 44,
+      "errors": {
+        "frozen": 1.273579725855852,
+        "ring": 1.273579725855852,
+        "mean": 1.273579725855852,
+        "swap": 1.273579725855852
+      },
+      "methods": {
+        "direct": {
+          "success": 95,
+          "steps": 1907,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            }
+          },
+          "digest": {
+            "hits": "9d0f7672a2be3f09c822ec77baa9d905a882799662249429e24aedfd9ad34291",
+            "stops": "af2a6bee22934b77f2fc618de7740dda34947e0e98411928b2c13ea26d6d9b74",
+            "positions": "59e3d71888ac3eac1e16687e87a8545f260355af75b02534ac35633d5c9dfca5",
+            "sent": "04d0e9c3e765a844b295864f4c146b59f8f4c4f89ec823e9d53d583b9775936b"
+          }
+        },
+        "frozen": {
+          "success": 95,
+          "steps": 1906,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9d0f7672a2be3f09c822ec77baa9d905a882799662249429e24aedfd9ad34291",
+            "stops": "1a02189257434179f2786ad1c8c9726ed879d5d3644d852da8fd542429f18878",
+            "positions": "ccbd068c0f330e0f846bce3a55519b665451b3ec11a0f0b182bafeddd0be69e6",
+            "sent": "acfaddfe1b9e63d2c1d7e7787142ae75e47a2a663a8f833f60a03b0888bcf7a7"
+          }
+        },
+        "ring": {
+          "success": 95,
+          "steps": 1906,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9d0f7672a2be3f09c822ec77baa9d905a882799662249429e24aedfd9ad34291",
+            "stops": "1a02189257434179f2786ad1c8c9726ed879d5d3644d852da8fd542429f18878",
+            "positions": "ccbd068c0f330e0f846bce3a55519b665451b3ec11a0f0b182bafeddd0be69e6",
+            "sent": "acfaddfe1b9e63d2c1d7e7787142ae75e47a2a663a8f833f60a03b0888bcf7a7"
+          }
+        },
+        "mean": {
+          "success": 95,
+          "steps": 1906,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9d0f7672a2be3f09c822ec77baa9d905a882799662249429e24aedfd9ad34291",
+            "stops": "1a02189257434179f2786ad1c8c9726ed879d5d3644d852da8fd542429f18878",
+            "positions": "ccbd068c0f330e0f846bce3a55519b665451b3ec11a0f0b182bafeddd0be69e6",
+            "sent": "acfaddfe1b9e63d2c1d7e7787142ae75e47a2a663a8f833f60a03b0888bcf7a7"
+          }
+        },
+        "swap": {
+          "success": 95,
+          "steps": 1906,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9d0f7672a2be3f09c822ec77baa9d905a882799662249429e24aedfd9ad34291",
+            "stops": "1a02189257434179f2786ad1c8c9726ed879d5d3644d852da8fd542429f18878",
+            "positions": "ccbd068c0f330e0f846bce3a55519b665451b3ec11a0f0b182bafeddd0be69e6",
+            "sent": "acfaddfe1b9e63d2c1d7e7787142ae75e47a2a663a8f833f60a03b0888bcf7a7"
+          }
+        },
+        "regional": {
+          "success": 95,
+          "steps": 1906,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9d0f7672a2be3f09c822ec77baa9d905a882799662249429e24aedfd9ad34291",
+            "stops": "1a02189257434179f2786ad1c8c9726ed879d5d3644d852da8fd542429f18878",
+            "positions": "ccbd068c0f330e0f846bce3a55519b665451b3ec11a0f0b182bafeddd0be69e6",
+            "sent": "acfaddfe1b9e63d2c1d7e7787142ae75e47a2a663a8f833f60a03b0888bcf7a7"
+          }
+        },
+        "limited": {
+          "success": 95,
+          "steps": 1906,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 44
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "9d0f7672a2be3f09c822ec77baa9d905a882799662249429e24aedfd9ad34291",
+            "stops": "1a02189257434179f2786ad1c8c9726ed879d5d3644d852da8fd542429f18878",
+            "positions": "ccbd068c0f330e0f846bce3a55519b665451b3ec11a0f0b182bafeddd0be69e6",
+            "sent": "acfaddfe1b9e63d2c1d7e7787142ae75e47a2a663a8f833f60a03b0888bcf7a7"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "bcdfdb558a8b5d4414c141a4b78f1ef2df7fb90258e92d6b2dbb900d7b37da2e",
+          "goal": "c2df1cab80562cb853e232a948e3eefea8e2fd9009619863c7ae75d93d5d62d6",
+          "action": "f2bcb51fb07d17682203dd2c83eaf3cd0fc3411bf2aa652f6e6bd1bbc1cff842"
+        },
+        {
+          "pixels": "b876263ce0d5414bdebb59d1bb3355265205abf31fdcb41c2b3d14fc50bcb092",
+          "goal": "9ab732fc0b867ba8e010e8db5ae39baaa071e50e54a173a41a9a4860e82daf84",
+          "action": "1fd7d0e39281af92de67e66e2fb998d7150f01d0ae2317db542c539f852b05b2"
+        }
+      ],
+      "paths": [
+        "81effede1a54a978acc2b37432d9cc3dbd2b51a83d4f8c807fd3d028163bde06",
+        "03852249d60b1cbaa7f47aea7af04e8fc44610d398b87a47166bd53a67fa2fcb"
+      ],
+      "plans": [
+        "183a8816412e85f83cbf4046a089deebf3843d35736b581845f4556950da4d5f",
+        "d9be3f47df054c85dcb5f523d5d49986261750298b8eb3aab5a43ae824834900"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 12,
+        "first_matched": 15,
+        "second_matched": 1,
+        "used": {
+          "regional": {
+            "keep": 46,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 46,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [
+          {
+            "batch": 1,
+            "region": 3,
+            "event": "trial"
+          },
+          {
+            "batch": 1,
+            "region": 9,
+            "event": "trial"
+          },
+          {
+            "batch": 1,
+            "region": 11,
+            "event": "trial"
+          }
+        ],
+        "seen": [
+          1,
+          2,
+          2,
+          7,
+          2,
+          4,
+          1,
+          2,
+          4,
+          7,
+          2,
+          6
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "trial",
+          "collect",
+          "trial"
+        ]
+      },
+      "weight": 3072,
+      "draw": 1,
+      "starts": "5982801139d2aca88b2c3ae0d8a0b2c97122bcef97ead4d8beec1c85e86e385d",
+      "prior_samples": 44,
+      "survivors": 46,
+      "errors": {
+        "frozen": 1.2384906952727517,
+        "ring": 1.0770647129252566,
+        "mean": 1.1332185447000096,
+        "swap": 1.07922003193165
+      },
+      "methods": {
+        "direct": {
+          "success": 96,
+          "steps": 1874,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 46
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            }
+          },
+          "digest": {
+            "hits": "074f34fb3c125fce199d818aa261c0df75383523eaa70d15545da2449e133a69",
+            "stops": "b9a6057d47302e8abbbc86743da00aed75cdc714bac41232eecbed6aa030ad57",
+            "positions": "8411c2876e335f1912fb8b48e7943fc225e0e1f328dac8c2dc762274d13cd452",
+            "sent": "55d0cf89657a23aeff6883760a9f4b309fd44bf47dce7d16583d29368c34f533"
+          }
+        },
+        "frozen": {
+          "success": 96,
+          "steps": 1878,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 46
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "074f34fb3c125fce199d818aa261c0df75383523eaa70d15545da2449e133a69",
+            "stops": "4e975eb142db534f0766e07a17f9fe17f7d0a7712a221240585a4fe5cac76e10",
+            "positions": "fb8201f6b03014d42b16569121567deeacc4011439cfc7b39078e80a33eb0a1d",
+            "sent": "4047a44e767a8ae1e69feaf20b512d408d4b9d6c00038887c3f7f7b5f8e3c364"
+          }
+        },
+        "ring": {
+          "success": 96,
+          "steps": 1872,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 46
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            }
+          },
+          "digest": {
+            "hits": "074f34fb3c125fce199d818aa261c0df75383523eaa70d15545da2449e133a69",
+            "stops": "721b9a5423bb8c2bef3aa1e40b135df11ec9d63ff5e9e4fb50b79374ffb34a8b",
+            "positions": "0773a5f7d4e98c3939b5c7ac2378e4f75bd49c27db03a117ea5cdf52beae62a3",
+            "sent": "28acd49ba3c9a7f0ceda24657813f00f888c69c77ea156b4225440d0d35415d8"
+          }
+        },
+        "mean": {
+          "success": 96,
+          "steps": 1876,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 46
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            }
+          },
+          "digest": {
+            "hits": "074f34fb3c125fce199d818aa261c0df75383523eaa70d15545da2449e133a69",
+            "stops": "73de30f4421b442d97c3f2ca18cb582b45970c3fefac99ec665cef210bb2968c",
+            "positions": "a9e2c278246a26c0f7503bffaab202f398e3b7a63e7fbac2cabb4c7cc725e676",
+            "sent": "ce88aef323fe7aadb0992a9455165395d4871b4f237e71c955e319f2dab73ec3"
+          }
+        },
+        "swap": {
+          "success": 97,
+          "steps": 1853,
+          "paired": {
+            "direct": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 46
+            },
+            "frozen": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 46
+            },
+            "ring": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 46
+            },
+            "mean": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 46
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 46
+            },
+            "limited": {
+              "saved": 1,
+              "lost": 0,
+              "changed": 46
+            }
+          },
+          "digest": {
+            "hits": "904147257daf2dc139af4ac0dbfd6c37460ba5d8e1a2a531ceb318a9cc5d737c",
+            "stops": "b8d049c350cf65832c34c4c9c8a3a0ee82a00b176a901e2207a9b4932975b3ea",
+            "positions": "0b769701fa1b0342f12f58deddd923107b72491ba9bb33ba17f4dcc6f5ce9e16",
+            "sent": "b11abce538c71f5f89aae8608160a1002761e3be00c77bf7d2fe226ba5b36c34"
+          }
+        },
+        "regional": {
+          "success": 96,
+          "steps": 1878,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 46
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "074f34fb3c125fce199d818aa261c0df75383523eaa70d15545da2449e133a69",
+            "stops": "4e975eb142db534f0766e07a17f9fe17f7d0a7712a221240585a4fe5cac76e10",
+            "positions": "fb8201f6b03014d42b16569121567deeacc4011439cfc7b39078e80a33eb0a1d",
+            "sent": "4047a44e767a8ae1e69feaf20b512d408d4b9d6c00038887c3f7f7b5f8e3c364"
+          }
+        },
+        "limited": {
+          "success": 96,
+          "steps": 1878,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 46
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 1,
+              "changed": 46
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "074f34fb3c125fce199d818aa261c0df75383523eaa70d15545da2449e133a69",
+            "stops": "4e975eb142db534f0766e07a17f9fe17f7d0a7712a221240585a4fe5cac76e10",
+            "positions": "fb8201f6b03014d42b16569121567deeacc4011439cfc7b39078e80a33eb0a1d",
+            "sent": "4047a44e767a8ae1e69feaf20b512d408d4b9d6c00038887c3f7f7b5f8e3c364"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "7287503f5113a17ea4836bfc939eedb314bac0dca5559458d885c6ff87a6f91a",
+          "goal": "6258532f1ceb968f5f86b4d9e4084dc0d1948254934f41db0f90463c76be5963",
+          "action": "e8d913e8d5bfa4bc9369c3bf5ef73ba2287cedb7dea454bb96aaeb30e29736dc"
+        },
+        {
+          "pixels": "4f71bdcaa1b7569f3360f99853000b8132864b9c9c69b16cbdd6acac48487ad2",
+          "goal": "64983b1edf656574f95bab2625928672d09677af97f08ab9cf2bdcc96d257f46",
+          "action": "ec8e48f39b6a1b57246a74e45bd5f444414a59d4444283bb1db6cdb1aebfb6f4"
+        }
+      ],
+      "paths": [
+        "5de72d2c9a684e5a537c334a542969500dc402dbfb2ebe99e069438d85df406c",
+        "23945f54bbf50b880f45547eb8c6700deb4c88c1f39db7c24cd02e08a2cadea1"
+      ],
+      "plans": [
+        "407a90a96c3b91e6f1fe82681a91da2615d52979606c3198626cd302040331b1",
+        "e964a35760b73a56bc90566db8829e4bfff6f8f7cb6aacc3c7620654c9ec9f15"
+      ]
+    },
+    {
+      "admission": {
+        "regions_before": 12,
+        "first_matched": 20,
+        "second_matched": 1,
+        "used": {
+          "regional": {
+            "keep": 49,
+            "readout": 0,
+            "grow": 0
+          },
+          "limited": {
+            "keep": 49,
+            "readout": 0,
+            "grow": 0
+          }
+        },
+        "events": [
+          {
+            "batch": 2,
+            "region": 3,
+            "event": "keep",
+            "limited": "keep",
+            "scores": {
+              "keep": {
+                "objective": 0.05461722955387155,
+                "brier": 0.25
+              },
+              "readout": {
+                "objective": 0.06957889631850062,
+                "brier": 0.2900104690325984
+              },
+              "grow": {
+                "objective": 0.06944672764345901,
+                "brier": 0.29017472307358416
+              }
+            }
+          },
+          {
+            "batch": 2,
+            "region": 9,
+            "event": "readout",
+            "limited": "readout",
+            "scores": {
+              "keep": {
+                "objective": 0.15238498002641704,
+                "brier": 0.25
+              },
+              "readout": {
+                "objective": 0.10147491871171438,
+                "brier": 0.17985145589223805
+              },
+              "grow": {
+                "objective": 0.10075424951725521,
+                "brier": 0.17929177366236715
+              }
+            }
+          }
+        ],
+        "seen": [
+          3,
+          4,
+          2,
+          11,
+          4,
+          5,
+          2,
+          3,
+          5,
+          13,
+          2,
+          6
+        ],
+        "statuses": [
+          "collect",
+          "collect",
+          "collect",
+          "keep",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "collect",
+          "readout",
+          "collect",
+          "trial"
+        ]
+      },
+      "weight": 3072,
+      "draw": 42,
+      "starts": "5f9b661ca7005dbb1743e2fd178b9a63dacff995cf2ad7cf71bba706188e6c51",
+      "prior_samples": 90,
+      "survivors": 49,
+      "errors": {
+        "frozen": 1.6669568364747847,
+        "ring": 1.232073589317626,
+        "mean": 1.3327108238581356,
+        "swap": 1.2542503958049245
+      },
+      "methods": {
+        "direct": {
+          "success": 96,
+          "steps": 2043,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "52e604d325bff892a1e404b303068c2feecd6affbc2d6402133e7d8b926a196e",
+            "positions": "8169a9ed9eec87e0cc6dae5ca76df1392647a8b636ca9656879e974bf4c53511",
+            "sent": "f67bf72be845b13051ca0d55b5914bbb8fd2bbc389e5f956bd6d980aa301c227"
+          }
+        },
+        "frozen": {
+          "success": 96,
+          "steps": 2043,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "52e604d325bff892a1e404b303068c2feecd6affbc2d6402133e7d8b926a196e",
+            "positions": "40012e88bc894216bed19df1b1760a59315d9920e1281c9adfe98003efea6eff",
+            "sent": "c13013f14b110bc38bd9c9550c97f6f693a3642ebe6a433902f45462bd4ce3b9"
+          }
+        },
+        "ring": {
+          "success": 96,
+          "steps": 2042,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "58d5400e27e031d3a5883fe81cfd2d73492423165a8e4734022557012693cae1",
+            "positions": "5ad94afc06da8635e386a581299d87053d9583561569565ee365ab17dd92ec3c",
+            "sent": "35c4619d2303ca27575c528efe2f0bb218c3394620b00bf37668ac7b48b70ed8"
+          }
+        },
+        "mean": {
+          "success": 96,
+          "steps": 2042,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "58d5400e27e031d3a5883fe81cfd2d73492423165a8e4734022557012693cae1",
+            "positions": "17fa84626d30ac0629792d21bca52e1ab968cd0c0de0aca0c760779fe25510d1",
+            "sent": "19053c2f5238f12767348849ee066b3f2546c626f47bc3e482609fdcbe9c890c"
+          }
+        },
+        "swap": {
+          "success": 96,
+          "steps": 2042,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "58d5400e27e031d3a5883fe81cfd2d73492423165a8e4734022557012693cae1",
+            "positions": "fd3726b34bbbca11e6fa4487758907d770c49ffc45ad063682c09b9dee73998e",
+            "sent": "48a49f7f8663c5aecef9a79694e06e5c0b3574a89db0277f21319480d91e4c0b"
+          }
+        },
+        "regional": {
+          "success": 96,
+          "steps": 2043,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "52e604d325bff892a1e404b303068c2feecd6affbc2d6402133e7d8b926a196e",
+            "positions": "40012e88bc894216bed19df1b1760a59315d9920e1281c9adfe98003efea6eff",
+            "sent": "c13013f14b110bc38bd9c9550c97f6f693a3642ebe6a433902f45462bd4ce3b9"
+          }
+        },
+        "limited": {
+          "success": 96,
+          "steps": 2043,
+          "paired": {
+            "direct": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "frozen": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "ring": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "mean": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "swap": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 49
+            },
+            "regional": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            },
+            "limited": {
+              "saved": 0,
+              "lost": 0,
+              "changed": 0
+            }
+          },
+          "digest": {
+            "hits": "849beddca37e6e5d7bcc35ab98ec96a885bb9a559ae97bdcbdf012c1aa43cd47",
+            "stops": "52e604d325bff892a1e404b303068c2feecd6affbc2d6402133e7d8b926a196e",
+            "positions": "40012e88bc894216bed19df1b1760a59315d9920e1281c9adfe98003efea6eff",
+            "sent": "c13013f14b110bc38bd9c9550c97f6f693a3642ebe6a433902f45462bd4ce3b9"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "pixels": "f51d04cde013f8297bcf24b8bd9bbbf6701026011d112b9687fbe2127ae4b270",
+          "goal": "977183f77d0e79f2404e434d5e3f941d1a4461d54b2775ae558d3401119c9c9c",
+          "action": "08dac48d67da2d1e215ea9d9fa90e90f23f3f557920e7da6eb00121113490204"
+        },
+        {
+          "pixels": "7ac9b291d241f6c4905d9dbd163146960322703147fd6dfc958dce1c8e219864",
+          "goal": "56356bc752a7b4ec96a6a8694104214da14dbc9c80496695f777873fb33cd227",
+          "action": "83fe03df902f2dad18eb734c6263650a44474873e5942caed32aa51af367ee8a"
+        }
+      ],
+      "paths": [
+        "cf132afce06cf922f35a80114a4ac9b55757dc5e4f3ad1cb542a3f8b418a5d37",
+        "784b33271f23d7db3dbe3dcb8b96a9064903d59bfc160a10dbfbcd20571ee3cd"
+      ],
+      "plans": [
+        "f4ee9e1a90c5e2c3f6d34f74cc996574fa8621b5c4901a0ca9bdf05003dd7bc3",
+        "0e5dbd3087e826aae8ee03cdd34d1fe5384bfc8ede5751c916561c6482080296"
+      ]
+    }
+  ]
+}

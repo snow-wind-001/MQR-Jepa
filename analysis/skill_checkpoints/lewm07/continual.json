@@ -1,0 +1,2139 @@
+{
+  "admission": {
+    "capacity": 12,
+    "events": [],
+    "radius": 0.25,
+    "regions": [
+      {
+        "center": "c6284bfe4bdbe5af1e4575819a0cfa458bf8430c18b928a20c35a7603f745203",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "680fc545430333bf270607c0f0f95845b9348530c98d51c8be04bbb3aea2c055",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "b011eec0b014af78c7ed914eeb787f8d1b39f2a0858a834e6885bc0518e16b89",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "c48e17643ebecde70163fa771ad16f41251fdce0a752710b13e0c1ec4f5a7646",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "7894f3c8e4a4a651bec5ae5932938bdf85b6ed9a674bc37b22bb38ca3c738612",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "3e8bf8acd1d451ffdf46168c35ce6f8cc90811f31bdf477781810444cab47ae9",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "f8d38fc681f2bcf2e6b1d3ff6b43c3900064ca67e170b4ff1e3900e1c8f0fe03",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "70bca99c13a8bd4ce78df4119816c519bee73578eb9e35873c52a34e99bdca37",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "42d1e5c7195b308baef8b3bd3bbc8856d1c5955ac47b571af551033a915c1bd8",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "dff8673beb4f036f2c7d75e06ab40201ee308b1bdbf79d287be669d49817e24a",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "32ccdc136bdb3438a9da3a10944ab84632cdee41226164604ad90f6512cc8efb",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      },
+      {
+        "center": "e72afdcf7f7dfb5bc22428bb80a6438f076e36626245a03893fa620ec6e307f3",
+        "seen": 1,
+        "status": "collect",
+        "support": 1,
+        "validation": 0
+      }
+    ],
+    "support": 6,
+    "validation": 4
+  },
+  "batches": {
+    "0": {
+      "active": 28,
+      "changed_first_vs_dynamic": {
+        "camera": 28,
+        "dynamic": 0,
+        "endpoint": 28,
+        "frozen": 28,
+        "original": 28,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 28,
+        "dynamic": 0,
+        "endpoint": 28,
+        "frozen": 28,
+        "original": 28,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 0.25,
+          "ring_lost": 3,
+          "ring_saved": 0,
+          "steps": 1643,
+          "success": 49
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1637,
+          "success": 46
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 0,
+          "steps": 1640,
+          "success": 47
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 1,
+          "steps": 1644,
+          "success": 45
+        },
+        "original": {
+          "p_two": 0.109375,
+          "ring_lost": 2,
+          "ring_saved": 8,
+          "steps": 1652,
+          "success": 40
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1637,
+          "success": 46
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1637,
+          "success": 46
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 3,
+          "dynamic_saved": 0,
+          "p_two": 0.25,
+          "steps": 1643,
+          "success": 49
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1637,
+          "success": 46
+        },
+        "endpoint": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1640,
+          "success": 47
+        },
+        "frozen": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 1,
+          "p_two": 1.0,
+          "steps": 1644,
+          "success": 45
+        },
+        "original": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 8,
+          "p_two": 0.109375,
+          "steps": 1652,
+          "success": 40
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1637,
+          "success": 46
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1637,
+          "success": 46
+        }
+      },
+      "hit": "b64e89b880491392654b89c3f38e1c15c2151e25d3429cf0fb7aab63636aefd6",
+      "legacy_hit": "6df451e122643380625a82ce4496b16922d38389a3fb43615850559c16f071a7",
+      "local_feedback": {
+        "capacity_rejected": 28,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 28
+      },
+      "preceding_examples": 33,
+      "proxy_sse": {
+        "dynamic": 8.09042587162627,
+        "endpoint": 7.002348099833933,
+        "frozen": 12.56227967412871,
+        "readout_only": 8.09042587162627,
+        "ring": 8.09042587162627
+      },
+      "queues": {
+        "camera": "11ea71397eb102868f38b67854dcf17a77e2d58dad40738e389dabb7487786ff",
+        "dynamic": "d16c7827fad45ad9c737c4eb128a9cc9090da470b817157be13508d67612361c",
+        "endpoint": "58f2507f4e26ee185f8af700ae8c0f3b8a6a1e29882ed930a4b4b3de00f48f93",
+        "frozen": "d6dc7c0b4112cd727f2b1d357916c536dc58452360131b4fe0bb6a37ce33f608",
+        "original": "732ee53b567e3506d6f7b83eb0219241bf8744563d4fa54f5704f361326c5922",
+        "readout_only": "d16c7827fad45ad9c737c4eb128a9cc9090da470b817157be13508d67612361c",
+        "ring": "d16c7827fad45ad9c737c4eb128a9cc9090da470b817157be13508d67612361c"
+      },
+      "rounds": 2340,
+      "rows": 50,
+      "usable": 28,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 28
+      }
+    },
+    "1": {
+      "active": 27,
+      "changed_first_vs_dynamic": {
+        "camera": 27,
+        "dynamic": 0,
+        "endpoint": 27,
+        "frozen": 27,
+        "original": 27,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 27,
+        "dynamic": 0,
+        "endpoint": 27,
+        "frozen": 27,
+        "original": 27,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1615,
+          "success": 49
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1617,
+          "success": 49
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1618,
+          "success": 49
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 1,
+          "steps": 1618,
+          "success": 48
+        },
+        "original": {
+          "p_two": 0.001953125,
+          "ring_lost": 0,
+          "ring_saved": 10,
+          "steps": 1650,
+          "success": 39
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1617,
+          "success": 49
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1617,
+          "success": 49
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1615,
+          "success": 49
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1617,
+          "success": 49
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1618,
+          "success": 49
+        },
+        "frozen": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 1,
+          "p_two": 1.0,
+          "steps": 1618,
+          "success": 48
+        },
+        "original": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 10,
+          "p_two": 0.001953125,
+          "steps": 1650,
+          "success": 39
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1617,
+          "success": 49
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1617,
+          "success": 49
+        }
+      },
+      "hit": "a6df7e5894d6b779314cd70c491df66da9ed2d16448e48be4b58e20c40a646c9",
+      "legacy_hit": "857eec206ac74a51eba251ad724e4d0fe89b0e1f5d49fce9d9556ec26507800b",
+      "local_feedback": {
+        "capacity_rejected": 27,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 27
+      },
+      "preceding_examples": 61,
+      "proxy_sse": {
+        "dynamic": 8.16334497074133,
+        "endpoint": 5.481909557524279,
+        "frozen": 10.380824394219001,
+        "readout_only": 8.16334497074133,
+        "ring": 8.16334497074133
+      },
+      "queues": {
+        "camera": "5d6bb37ee968e63a46be9daece83805985d6130502abc73e73c840392363ddfc",
+        "dynamic": "f032a8cc5d3b666eae7c3899f0989be647a31224a47614c2f7bf40f933e9b1c8",
+        "endpoint": "693d471943519df44b31dace5503695579903c5f472607b41966bb8cd24aa2e9",
+        "frozen": "1f775aaba548027dfbcd98899decb66001a80afc923df658fa5b3237f265ed90",
+        "original": "2dcd878cebb5497ff4352c8313574528d32b4eeacbb25204d87053f3721efb2b",
+        "readout_only": "f032a8cc5d3b666eae7c3899f0989be647a31224a47614c2f7bf40f933e9b1c8",
+        "ring": "f032a8cc5d3b666eae7c3899f0989be647a31224a47614c2f7bf40f933e9b1c8"
+      },
+      "rounds": 2310,
+      "rows": 50,
+      "usable": 27,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 27
+      }
+    },
+    "2": {
+      "active": 31,
+      "changed_first_vs_dynamic": {
+        "camera": 31,
+        "dynamic": 0,
+        "endpoint": 31,
+        "frozen": 31,
+        "original": 31,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 31,
+        "dynamic": 0,
+        "endpoint": 31,
+        "frozen": 31,
+        "original": 31,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 1,
+          "steps": 1646,
+          "success": 48
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1621,
+          "success": 48
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1643,
+          "success": 48
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1628,
+          "success": 48
+        },
+        "original": {
+          "p_two": 0.125,
+          "ring_lost": 1,
+          "ring_saved": 6,
+          "steps": 1627,
+          "success": 43
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1621,
+          "success": 48
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1621,
+          "success": 48
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 1,
+          "p_two": 1.0,
+          "steps": 1646,
+          "success": 48
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1621,
+          "success": 48
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1643,
+          "success": 48
+        },
+        "frozen": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1628,
+          "success": 48
+        },
+        "original": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 6,
+          "p_two": 0.125,
+          "steps": 1627,
+          "success": 43
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1621,
+          "success": 48
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1621,
+          "success": 48
+        }
+      },
+      "hit": "35f7c280608acbbb1f97fb54ef161abeb8db8ec7927bfcbedfe1ba0b1183371b",
+      "legacy_hit": "2e24abec16412ac66a299e4a130f7d62e7659da573dc3f1c6aecd7c08164b10f",
+      "local_feedback": {
+        "capacity_rejected": 31,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 31
+      },
+      "preceding_examples": 88,
+      "proxy_sse": {
+        "dynamic": 5.790061290769473,
+        "endpoint": 5.529213339649727,
+        "frozen": 16.38315040374988,
+        "readout_only": 5.790061290769473,
+        "ring": 5.790061290769473
+      },
+      "queues": {
+        "camera": "09333b5f398f7156d4290580a0b96f3b8b917458e228bee81c9a97f5fcefdd2e",
+        "dynamic": "0c817ee6a15abbbbcd35830cbf1fea277ca654efc72e4bcbbf6b840e21fbcca4",
+        "endpoint": "354d101564c6fb65c31c10beedc0ddc050a6350793cf9bc832e33d2981a704c2",
+        "frozen": "2afa0488e1c64b635c985cc63d30af1aff252929153213ff34b3dc05b6cd23f7",
+        "original": "cc35deca58bec07d64431641c90a4ecdcb9d3f5a05d2c1564802136bb2095ddb",
+        "readout_only": "0c817ee6a15abbbbcd35830cbf1fea277ca654efc72e4bcbbf6b840e21fbcca4",
+        "ring": "0c817ee6a15abbbbcd35830cbf1fea277ca654efc72e4bcbbf6b840e21fbcca4"
+      },
+      "rounds": 2430,
+      "rows": 50,
+      "usable": 31,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 31
+      }
+    },
+    "3": {
+      "active": 25,
+      "changed_first_vs_dynamic": {
+        "camera": 25,
+        "dynamic": 0,
+        "endpoint": 25,
+        "frozen": 25,
+        "original": 25,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 25,
+        "dynamic": 0,
+        "endpoint": 25,
+        "frozen": 25,
+        "original": 25,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 0,
+          "steps": 1618,
+          "success": 49
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1605,
+          "success": 48
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1605,
+          "success": 48
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 1,
+          "steps": 1617,
+          "success": 47
+        },
+        "original": {
+          "p_two": 0.03125,
+          "ring_lost": 0,
+          "ring_saved": 6,
+          "steps": 1638,
+          "success": 42
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1605,
+          "success": 48
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1605,
+          "success": 48
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1618,
+          "success": 49
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1605,
+          "success": 48
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1605,
+          "success": 48
+        },
+        "frozen": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 1,
+          "p_two": 1.0,
+          "steps": 1617,
+          "success": 47
+        },
+        "original": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 6,
+          "p_two": 0.03125,
+          "steps": 1638,
+          "success": 42
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1605,
+          "success": 48
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1605,
+          "success": 48
+        }
+      },
+      "hit": "cc99277059c0adbfabf8a681c8463eaf71b24cd0a98b753f29c103097850d5f3",
+      "legacy_hit": "e39628e27f798e724fa0bc20a5c837c108caaa37cf6b7a232ce60f25bd0d57f0",
+      "local_feedback": {
+        "capacity_rejected": 25,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 25
+      },
+      "preceding_examples": 119,
+      "proxy_sse": {
+        "dynamic": 2.968442233059647,
+        "endpoint": 3.050158623461616,
+        "frozen": 10.209905833733819,
+        "readout_only": 2.968442233059647,
+        "ring": 2.968442233059647
+      },
+      "queues": {
+        "camera": "a52b50f402c77f8fad4c3e22d1e6a10b9b53def2e59ee295beef0c04c527b995",
+        "dynamic": "029efa1637fe9028916cbc48245149c0b94238bae840033c0dabb0cc296baffd",
+        "endpoint": "9b17e60d7d076d48d9393d55e2ba3f2bf49c1c92b9eb3d20a787cc54ee0784a0",
+        "frozen": "f2bdab8ff25197b0f56eae6126203168331130328bd15058fc0fad2217987e07",
+        "original": "e74766b9db5c294381cb22cfda248d12fc23dae4f4552a37c2547f4cc31d46d1",
+        "readout_only": "029efa1637fe9028916cbc48245149c0b94238bae840033c0dabb0cc296baffd",
+        "ring": "029efa1637fe9028916cbc48245149c0b94238bae840033c0dabb0cc296baffd"
+      },
+      "rounds": 2250,
+      "rows": 50,
+      "usable": 25,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 25
+      }
+    },
+    "4": {
+      "active": 29,
+      "changed_first_vs_dynamic": {
+        "camera": 29,
+        "dynamic": 0,
+        "endpoint": 29,
+        "frozen": 29,
+        "original": 29,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 29,
+        "dynamic": 0,
+        "endpoint": 29,
+        "frozen": 29,
+        "original": 29,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 1,
+          "steps": 1628,
+          "success": 41
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1618,
+          "success": 41
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1619,
+          "success": 41
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 0,
+          "steps": 1596,
+          "success": 42
+        },
+        "original": {
+          "p_two": 0.2890625,
+          "ring_lost": 2,
+          "ring_saved": 6,
+          "steps": 1641,
+          "success": 37
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1618,
+          "success": 41
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1618,
+          "success": 41
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 1,
+          "p_two": 1.0,
+          "steps": 1628,
+          "success": 41
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1618,
+          "success": 41
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1619,
+          "success": 41
+        },
+        "frozen": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1596,
+          "success": 42
+        },
+        "original": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 6,
+          "p_two": 0.2890625,
+          "steps": 1641,
+          "success": 37
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1618,
+          "success": 41
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1618,
+          "success": 41
+        }
+      },
+      "hit": "e98a1f1b3efcac81749a940dc8c7cb04c051a00099877b0a2076044d6e4570b2",
+      "legacy_hit": "8908b170222a92172f250eebe650ad83e81f3f9d4151661a1a61aa7e7f862ab3",
+      "local_feedback": {
+        "capacity_rejected": 29,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 29
+      },
+      "preceding_examples": 144,
+      "proxy_sse": {
+        "dynamic": 2.560474845461199,
+        "endpoint": 2.1244905000577443,
+        "frozen": 13.758752001901554,
+        "readout_only": 2.560474845461199,
+        "ring": 2.560474845461199
+      },
+      "queues": {
+        "camera": "402a51d7812b6c0e1d359e6c1f2b15d4aa6d54cbe99164d4d49401e5a8ca24a7",
+        "dynamic": "520e18be9a9437839c8910b62216fcfd27ef39e7cb0d0c0038ad37c4eb8c6030",
+        "endpoint": "d41647f3375c9ecb5f7304227648eff14fb7dc159ad03ae269ae948e1cc5d144",
+        "frozen": "e3ad3ab16de777de73281e622b7399bbe827d8b61280d675e768b763e59b2b91",
+        "original": "d5d4cc23f342f7cc3fdaee07cf8f33bbea8f9644f9b3870a16ad87c1a635e32e",
+        "readout_only": "520e18be9a9437839c8910b62216fcfd27ef39e7cb0d0c0038ad37c4eb8c6030",
+        "ring": "520e18be9a9437839c8910b62216fcfd27ef39e7cb0d0c0038ad37c4eb8c6030"
+      },
+      "rounds": 2370,
+      "rows": 50,
+      "usable": 29,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 29
+      }
+    },
+    "5": {
+      "active": 28,
+      "changed_first_vs_dynamic": {
+        "camera": 28,
+        "dynamic": 0,
+        "endpoint": 28,
+        "frozen": 28,
+        "original": 28,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 28,
+        "dynamic": 0,
+        "endpoint": 28,
+        "frozen": 28,
+        "original": 28,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 1,
+          "steps": 1612,
+          "success": 45
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1612,
+          "success": 45
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 0,
+          "steps": 1610,
+          "success": 46
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 0,
+          "steps": 1612,
+          "success": 46
+        },
+        "original": {
+          "p_two": 0.1796875,
+          "ring_lost": 2,
+          "ring_saved": 7,
+          "steps": 1595,
+          "success": 40
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1612,
+          "success": 45
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1612,
+          "success": 45
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 1,
+          "p_two": 1.0,
+          "steps": 1612,
+          "success": 45
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1612,
+          "success": 45
+        },
+        "endpoint": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1610,
+          "success": 46
+        },
+        "frozen": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1612,
+          "success": 46
+        },
+        "original": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 7,
+          "p_two": 0.1796875,
+          "steps": 1595,
+          "success": 40
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1612,
+          "success": 45
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1612,
+          "success": 45
+        }
+      },
+      "hit": "693dcd0a4a955c42309be2b1bf41b000309d7fcee405abb5986b31a74ec81f93",
+      "legacy_hit": "2f6a7e98c13d22cbff56e8d442fd386e752761690a4dc7ca0271938eb36cfa2a",
+      "local_feedback": {
+        "capacity_rejected": 28,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 28
+      },
+      "preceding_examples": 173,
+      "proxy_sse": {
+        "dynamic": 3.1665980310676902,
+        "endpoint": 2.587222163843161,
+        "frozen": 14.668829212336567,
+        "readout_only": 3.1665980310676902,
+        "ring": 3.1665980310676902
+      },
+      "queues": {
+        "camera": "8343ed031958fdb83ae24a8442647a51072988af623e9c9e02d1e1b1ef95905a",
+        "dynamic": "dfe4957622f3e277ec6dfda9c093b54bcca81016453b64ff7039c230da232d54",
+        "endpoint": "f179c60d3fc77b43b7bb8bb5aea645b7b4fe41646bfbc44de6f867893ea87783",
+        "frozen": "1e09bede6bb1684d96f2b437674c6472400d8b6bf43d6574147018caf91363a2",
+        "original": "3f10bd28e3c8a3e9841d9523a4dd280e13f679c4014ca88634cfe03864b10686",
+        "readout_only": "dfe4957622f3e277ec6dfda9c093b54bcca81016453b64ff7039c230da232d54",
+        "ring": "dfe4957622f3e277ec6dfda9c093b54bcca81016453b64ff7039c230da232d54"
+      },
+      "rounds": 2340,
+      "rows": 50,
+      "usable": 28,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 28
+      }
+    },
+    "6": {
+      "active": 29,
+      "changed_first_vs_dynamic": {
+        "camera": 29,
+        "dynamic": 0,
+        "endpoint": 29,
+        "frozen": 29,
+        "original": 29,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 29,
+        "dynamic": 0,
+        "endpoint": 29,
+        "frozen": 29,
+        "original": 29,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1637,
+          "success": 49
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1660,
+          "success": 49
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1639,
+          "success": 49
+        },
+        "frozen": {
+          "p_two": 0.25,
+          "ring_lost": 0,
+          "ring_saved": 3,
+          "steps": 1656,
+          "success": 46
+        },
+        "original": {
+          "p_two": 0.03125,
+          "ring_lost": 0,
+          "ring_saved": 6,
+          "steps": 1648,
+          "success": 43
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1660,
+          "success": 49
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1660,
+          "success": 49
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1637,
+          "success": 49
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1660,
+          "success": 49
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1639,
+          "success": 49
+        },
+        "frozen": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 3,
+          "p_two": 0.25,
+          "steps": 1656,
+          "success": 46
+        },
+        "original": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 6,
+          "p_two": 0.03125,
+          "steps": 1648,
+          "success": 43
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1660,
+          "success": 49
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1660,
+          "success": 49
+        }
+      },
+      "hit": "4662a793f316f44c4c5e786a44c76c132d597972c6f7ea0e7b6e1511ac425688",
+      "legacy_hit": "2318fa37a568b4d589101d453c0d3770769c0be028680c3e89de9ef80b69bf5b",
+      "local_feedback": {
+        "capacity_rejected": 29,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 29
+      },
+      "preceding_examples": 201,
+      "proxy_sse": {
+        "dynamic": 2.1115003792603098,
+        "endpoint": 1.9984898301020784,
+        "frozen": 12.898689777543416,
+        "readout_only": 2.1115003792603098,
+        "ring": 2.1115003792603098
+      },
+      "queues": {
+        "camera": "2b0177e83d9edae361c948199b49a471eb67a396ca7946d6c19cdc81902dbe7b",
+        "dynamic": "83bcc0bba9944b5d4cea3d1c047ac051c540a2b8d6cac8a161240707030b4803",
+        "endpoint": "3434005ed57828f1b268426484361f04d983bf079b8cb790f592b406327bcc79",
+        "frozen": "3be942d5ec54be4bede657d8ffebcdb4b5165b7f6b371463798a1f0f1407569d",
+        "original": "14732be38cd41cdc35740911f98e47cac0a945297b9edab38dbe16287bc8e30f",
+        "readout_only": "83bcc0bba9944b5d4cea3d1c047ac051c540a2b8d6cac8a161240707030b4803",
+        "ring": "83bcc0bba9944b5d4cea3d1c047ac051c540a2b8d6cac8a161240707030b4803"
+      },
+      "rounds": 2370,
+      "rows": 50,
+      "usable": 29,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 29
+      }
+    },
+    "7": {
+      "active": 25,
+      "changed_first_vs_dynamic": {
+        "camera": 25,
+        "dynamic": 0,
+        "endpoint": 25,
+        "frozen": 25,
+        "original": 25,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 25,
+        "dynamic": 0,
+        "endpoint": 25,
+        "frozen": 25,
+        "original": 25,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 1,
+          "ring_saved": 0,
+          "steps": 1573,
+          "success": 47
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1574,
+          "success": 46
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1574,
+          "success": 46
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 2,
+          "ring_saved": 1,
+          "steps": 1551,
+          "success": 47
+        },
+        "original": {
+          "p_two": 0.2890625,
+          "ring_lost": 2,
+          "ring_saved": 6,
+          "steps": 1556,
+          "success": 42
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1574,
+          "success": 46
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1574,
+          "success": 46
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1573,
+          "success": 47
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1574,
+          "success": 46
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1574,
+          "success": 46
+        },
+        "frozen": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 1,
+          "p_two": 1.0,
+          "steps": 1551,
+          "success": 47
+        },
+        "original": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 6,
+          "p_two": 0.2890625,
+          "steps": 1556,
+          "success": 42
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1574,
+          "success": 46
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1574,
+          "success": 46
+        }
+      },
+      "hit": "09d82fade125bc39a8909707eb332a35808ec63c6448cdbaf1e781a78c9503fe",
+      "legacy_hit": "04534dedd4a16d658f577d6b935cdd6c3205a07a9cb4034167a10704935aab96",
+      "local_feedback": {
+        "capacity_rejected": 25,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 25
+      },
+      "preceding_examples": 230,
+      "proxy_sse": {
+        "dynamic": 1.527537796533509,
+        "endpoint": 1.2480139706270224,
+        "frozen": 9.615803300224332,
+        "readout_only": 1.527537796533509,
+        "ring": 1.527537796533509
+      },
+      "queues": {
+        "camera": "853d6cf49f2eb79c309601efeeeab082a692ab2e182e06eb7b5db64a95a0bf65",
+        "dynamic": "0cc8395eca0ed65283c0aaaba2e5beaf62c28ca27f83fac049bce336bc3b8c43",
+        "endpoint": "fc144ceb823d3cc47114ee4ab10249c0c99cce2bb85f3c80a63b92ff16237338",
+        "frozen": "0455b5fa7b250e8cc81544d9219e98aa7a11dd6d95a2a53bb368817a557683a5",
+        "original": "60c702c0d301667248c2e3339f1605037d4eaaedeb719959dbebe2d049d1bb99",
+        "readout_only": "0cc8395eca0ed65283c0aaaba2e5beaf62c28ca27f83fac049bce336bc3b8c43",
+        "ring": "0cc8395eca0ed65283c0aaaba2e5beaf62c28ca27f83fac049bce336bc3b8c43"
+      },
+      "rounds": 2250,
+      "rows": 50,
+      "usable": 25,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 25
+      }
+    },
+    "8": {
+      "active": 23,
+      "changed_first_vs_dynamic": {
+        "camera": 23,
+        "dynamic": 0,
+        "endpoint": 23,
+        "frozen": 23,
+        "original": 23,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 23,
+        "dynamic": 0,
+        "endpoint": 23,
+        "frozen": 23,
+        "original": 23,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1396,
+          "success": 49
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1396,
+          "success": 49
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1396,
+          "success": 49
+        },
+        "frozen": {
+          "p_two": 0.25,
+          "ring_lost": 0,
+          "ring_saved": 3,
+          "steps": 1410,
+          "success": 46
+        },
+        "original": {
+          "p_two": 0.25,
+          "ring_lost": 0,
+          "ring_saved": 3,
+          "steps": 1420,
+          "success": 46
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1396,
+          "success": 49
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1396,
+          "success": 49
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1396,
+          "success": 49
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1396,
+          "success": 49
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1396,
+          "success": 49
+        },
+        "frozen": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 3,
+          "p_two": 0.25,
+          "steps": 1410,
+          "success": 46
+        },
+        "original": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 3,
+          "p_two": 0.25,
+          "steps": 1420,
+          "success": 46
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1396,
+          "success": 49
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1396,
+          "success": 49
+        }
+      },
+      "hit": "947a33436a869b49d458f2786b6f95d51c444077e7c956fb765f5af3c5b7bfef",
+      "legacy_hit": "69553702e8520f4ed3f6da4e916cd15d9bc19853eb57450697ef2a2e33b9c8e2",
+      "local_feedback": {
+        "capacity_rejected": 23,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 23
+      },
+      "preceding_examples": 255,
+      "proxy_sse": {
+        "dynamic": 0.6880958412794504,
+        "endpoint": 0.6324132071532474,
+        "frozen": 10.411671552400309,
+        "readout_only": 0.6880958412794504,
+        "ring": 0.6880958412794504
+      },
+      "queues": {
+        "camera": "6904a661d0664001f6c2c02e2690b42eb178f1bf5d05c552ba57bab336d790a8",
+        "dynamic": "f3dce1847d764c49dd4bb28607eb062f1f744f61b5a7ee88d45836c25284be72",
+        "endpoint": "be4cb3869800bd0eadc9ccf9575ad7a7e4f058677dbf90beb4d769ee3b3dde88",
+        "frozen": "f74bdcf91e2f5c29c19f8a76bab0ac1dd6e68a89cef335bad6335cce08322933",
+        "original": "8b053e92d88d95c87e7f6ca5284a5165e7d90a1cb27b2a47f04327ae2606f43f",
+        "readout_only": "f3dce1847d764c49dd4bb28607eb062f1f744f61b5a7ee88d45836c25284be72",
+        "ring": "f3dce1847d764c49dd4bb28607eb062f1f744f61b5a7ee88d45836c25284be72"
+      },
+      "rounds": 2190,
+      "rows": 50,
+      "usable": 23,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 23
+      }
+    },
+    "9": {
+      "active": 31,
+      "changed_first_vs_dynamic": {
+        "camera": 31,
+        "dynamic": 0,
+        "endpoint": 31,
+        "frozen": 31,
+        "original": 31,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 31,
+        "dynamic": 0,
+        "endpoint": 31,
+        "frozen": 31,
+        "original": 31,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1768,
+          "success": 43
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1767,
+          "success": 43
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1768,
+          "success": 43
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 2,
+          "ring_saved": 2,
+          "steps": 1773,
+          "success": 43
+        },
+        "original": {
+          "p_two": 0.0703125,
+          "ring_lost": 1,
+          "ring_saved": 7,
+          "steps": 1777,
+          "success": 37
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1767,
+          "success": 43
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1767,
+          "success": 43
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1768,
+          "success": 43
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1767,
+          "success": 43
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1768,
+          "success": 43
+        },
+        "frozen": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 2,
+          "p_two": 1.0,
+          "steps": 1773,
+          "success": 43
+        },
+        "original": {
+          "dynamic_lost": 1,
+          "dynamic_saved": 7,
+          "p_two": 0.0703125,
+          "steps": 1777,
+          "success": 37
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1767,
+          "success": 43
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1767,
+          "success": 43
+        }
+      },
+      "hit": "ab86cf3d964aace276b3ea2dd68208de55cd0c11c0b2567880cf4f9876df8c92",
+      "legacy_hit": "260c873177cae96a8916eba13e701c045f168ceebaca2517eaf17296638d1d7a",
+      "local_feedback": {
+        "capacity_rejected": 31,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 31
+      },
+      "preceding_examples": 278,
+      "proxy_sse": {
+        "dynamic": 1.4479456687308812,
+        "endpoint": 1.333476081315012,
+        "frozen": 14.239983216129696,
+        "readout_only": 1.4479456687308812,
+        "ring": 1.4479456687308812
+      },
+      "queues": {
+        "camera": "1a4d2dd2edb14a8714eb885a991a6777d83fc7930d5eb34571200c830a9152f5",
+        "dynamic": "5c75a79838f279f5a1dd3efccc15bc0ae3f077f77790a0d878b8a3f3d53250f8",
+        "endpoint": "087de597b3e90e90889b58c5c74cef48109fba093cf80e9661433c157db989de",
+        "frozen": "1ee11c5885417dc25ac779c8299595927694804ede478982671ef85f7f55c581",
+        "original": "6c217ed0d2ee3ca7ee35d7028da4cea15f455648dcd3e0a78905f2965445848e",
+        "readout_only": "5c75a79838f279f5a1dd3efccc15bc0ae3f077f77790a0d878b8a3f3d53250f8",
+        "ring": "5c75a79838f279f5a1dd3efccc15bc0ae3f077f77790a0d878b8a3f3d53250f8"
+      },
+      "rounds": 2430,
+      "rows": 50,
+      "usable": 31,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 31
+      }
+    },
+    "dev": {
+      "active": 33,
+      "changed_first_vs_dynamic": {
+        "camera": 33,
+        "dynamic": 0,
+        "endpoint": 0,
+        "frozen": 0,
+        "original": 33,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 33,
+        "dynamic": 0,
+        "endpoint": 0,
+        "frozen": 0,
+        "original": 33,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 0.5,
+          "ring_lost": 2,
+          "ring_saved": 0,
+          "steps": 1768,
+          "success": 44
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1753,
+          "success": 42
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1753,
+          "success": 42
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1753,
+          "success": 42
+        },
+        "original": {
+          "p_two": 0.109375,
+          "ring_lost": 2,
+          "ring_saved": 8,
+          "steps": 1731,
+          "success": 36
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1753,
+          "success": 42
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1753,
+          "success": 42
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 0,
+          "p_two": 0.5,
+          "steps": 1768,
+          "success": 44
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1753,
+          "success": 42
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1753,
+          "success": 42
+        },
+        "frozen": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1753,
+          "success": 42
+        },
+        "original": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 8,
+          "p_two": 0.109375,
+          "steps": 1731,
+          "success": 36
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1753,
+          "success": 42
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1753,
+          "success": 42
+        }
+      },
+      "hit": "140d29fc104e07769e0637fdeca73ee1ca6f15ee75b82620744d40e466d99c0d",
+      "legacy_hit": "f2ccfb8e982ae46e6dd4c5d48be06129223f2a2455b1a55539c4ad17c32ffed9",
+      "local_feedback": {
+        "capacity_rejected": 21,
+        "held_out": 0,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 0,
+        "routed": 12,
+        "submitted": 33
+      },
+      "preceding_examples": 0,
+      "proxy_sse": {
+        "dynamic": 16.933198395486166,
+        "endpoint": 16.933198395486166,
+        "frozen": 16.933198395486166,
+        "readout_only": 16.933198395486166,
+        "ring": 16.933198395486166
+      },
+      "queues": {
+        "camera": "bc292c77a5fa83fb97a89edf6dcec4488e6fd33ccb708b20442378a43214c3f1",
+        "dynamic": "19d7ae6fb2c5cc2fb5e2ab62fba244af70a687d83de4b305e4341e85fdb10c26",
+        "endpoint": "19d7ae6fb2c5cc2fb5e2ab62fba244af70a687d83de4b305e4341e85fdb10c26",
+        "frozen": "19d7ae6fb2c5cc2fb5e2ab62fba244af70a687d83de4b305e4341e85fdb10c26",
+        "original": "c9b4b70ad9c2dba4deddc554783de386a05fdfc9384fff4e7d64294602f68ca4",
+        "readout_only": "19d7ae6fb2c5cc2fb5e2ab62fba244af70a687d83de4b305e4341e85fdb10c26",
+        "ring": "19d7ae6fb2c5cc2fb5e2ab62fba244af70a687d83de4b305e4341e85fdb10c26"
+      },
+      "rounds": 2490,
+      "rows": 50,
+      "usable": 33,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 33
+      }
+    },
+    "public": {
+      "active": 31,
+      "changed_first_vs_dynamic": {
+        "camera": 31,
+        "dynamic": 0,
+        "endpoint": 31,
+        "frozen": 31,
+        "original": 31,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "changed_first_vs_ring": {
+        "camera": 31,
+        "dynamic": 0,
+        "endpoint": 31,
+        "frozen": 31,
+        "original": 31,
+        "readout_only": 0,
+        "ring": 0
+      },
+      "counts": {
+        "camera": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1678,
+          "success": 46
+        },
+        "dynamic": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1679,
+          "success": 46
+        },
+        "endpoint": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1679,
+          "success": 46
+        },
+        "frozen": {
+          "p_two": 1.0,
+          "ring_lost": 2,
+          "ring_saved": 2,
+          "steps": 1651,
+          "success": 46
+        },
+        "original": {
+          "p_two": 0.0654296875,
+          "ring_lost": 2,
+          "ring_saved": 9,
+          "steps": 1688,
+          "success": 39
+        },
+        "readout_only": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1679,
+          "success": 46
+        },
+        "ring": {
+          "p_two": 1.0,
+          "ring_lost": 0,
+          "ring_saved": 0,
+          "steps": 1679,
+          "success": 46
+        }
+      },
+      "dynamic_vs": {
+        "camera": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1678,
+          "success": 46
+        },
+        "dynamic": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1679,
+          "success": 46
+        },
+        "endpoint": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1679,
+          "success": 46
+        },
+        "frozen": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 2,
+          "p_two": 1.0,
+          "steps": 1651,
+          "success": 46
+        },
+        "original": {
+          "dynamic_lost": 2,
+          "dynamic_saved": 9,
+          "p_two": 0.0654296875,
+          "steps": 1688,
+          "success": 39
+        },
+        "readout_only": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1679,
+          "success": 46
+        },
+        "ring": {
+          "dynamic_lost": 0,
+          "dynamic_saved": 0,
+          "p_two": 1.0,
+          "steps": 1679,
+          "success": 46
+        }
+      },
+      "hit": "97b8039f625f324f9a74383025bd438e5f58e7500c406372f0b2adbcc5f9c39e",
+      "legacy_hit": "2ee3f3aeb5cbd6d51daf00e4e05bff7adb4d82cec3c761c288e778a3c47b751e",
+      "local_feedback": {
+        "capacity_rejected": 0,
+        "held_out": 31,
+        "missing": 0,
+        "prototypes_after": 12,
+        "prototypes_before": 12,
+        "routed": 0,
+        "submitted": 0
+      },
+      "preceding_examples": 309,
+      "proxy_sse": {
+        "dynamic": 0.7522506935253418,
+        "endpoint": 0.7665846796229466,
+        "frozen": 14.488743404039754,
+        "readout_only": 0.7522506935253418,
+        "ring": 0.7522506935253418
+      },
+      "queues": {
+        "camera": "778ad668c21c614969a894f7485ca63436b3377a5d55b9ab6d6b70974c990ca0",
+        "dynamic": "10dc5d234ed4a3ff80de679857464856d5d9fcf36cc8259b73558536af4d93b5",
+        "endpoint": "b604798341bb2b12c6121400177ac1c1e6f81e0ba0a1d5d8694b6e6549294c97",
+        "frozen": "9d1ebf3db6fd14df691e074f67bea814e1534bf3449c40b70d2a9a90449ce71e",
+        "original": "35c4a6019d2acdc239fdce8b5daefc78c94500995ced5b2d7a0b317316489f87",
+        "readout_only": "10dc5d234ed4a3ff80de679857464856d5d9fcf36cc8259b73558536af4d93b5",
+        "ring": "10dc5d234ed4a3ff80de679857464856d5d9fcf36cc8259b73558536af4d93b5"
+      },
+      "rounds": 2430,
+      "rows": 50,
+      "usable": 31,
+      "usage": {
+        "dynamic": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "readout_only": {
+          "applied": 0,
+          "grown": 0,
+          "revisit": 0
+        },
+        "unmatched": 31
+      }
+    }
+  },
+  "incoming": {
+    "endpoint": {
+      "gram": "d057de86691c462cab9dd5cf5eb96ad906d7f88576e2686d8db5ba8e66aa5b6d",
+      "rhs": "3ca61df81afa82ed3374a41b748dcb633b21016ff41054843c618d95c8e6e85d",
+      "ridge_bytes": 299536
+    },
+    "ring": {
+      "gram": "6f6ba2c75f881825a26c130a51a52a67938e63d5ddc6b29f5be18e10e1ca2de4",
+      "rhs": "bef4be81f5cd10b1093dd3920d01eadfb1387c8bdf3d509b79faac8326f73a8c",
+      "ridge_bytes": 351120
+    }
+  },
+  "layout": "ec0f0dd141cefe02562200392f915a16dc4098b1ef774c2f06ebd6bb16b4626f",
+  "legacy_digest": "45dace950dfee22e8b3678a6f278469d09ac3768c9f8800cd1151a041c4a7880",
+  "order": [
+    "dev",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "public"
+  ],
+  "release": "62adae4b71dc474ddf8f794c476ebfe737a743ca",
+  "support_success": {
+    "camera": 513,
+    "dynamic": 506,
+    "endpoint": 508,
+    "frozen": 500,
+    "original": 445,
+    "readout_only": 506,
+    "ring": 506
+  }
+}
