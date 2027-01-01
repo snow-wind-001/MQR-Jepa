@@ -144,7 +144,8 @@ class SkillBank:
     everything that determines the tested behavior. The caller supplies true
     start IDs and runs the trials. This class never infers a task from IDs.
     Reuse an old start ID only with the original noise and simulator state.
-    The incumbent must reproduce its recorded outcome there.
+    Every evaluated snapshot must reproduce its recorded outcome there.
+    Validation starts are excluded from fitting for the life of the bank.
     """
 
     def __init__(self, initial: bytes):
@@ -154,11 +155,11 @@ class SkillBank:
         self._active = self._versions[0]
         self._previous: Skill | None = None
         self._pending: dict[str, tuple[str, bytes]] = {}
+        self._panels: tuple[set[str], set[str]] | None = None
         self._support: set[str] = set()
         self._seen: set[str] = set()
         self._reserved_old: set[str] = set()
-        self._anchors: dict[str, Outcome] = {}
-        self._previous_anchors: dict[str, Outcome] = {}
+        self._anchors: dict[bytes, dict[str, Outcome]] = {initial: {}}
 
     @property
     def active(self) -> Skill:
@@ -168,13 +169,32 @@ class SkillBank:
     def sleeping(self) -> tuple[Skill, ...]:
         return tuple(v for v in self._versions if v is not self.active)
 
-    def stage(self, candidates: Mapping[str, tuple[str, bytes]], *, support_ids: Iterable[str]) -> None:
-        """Commit the method menu, fitted snapshots and support before scoring."""
+    def _check_split(self, target: set[str], old: set[str], support: set[str]) -> None:
+        if target & old or (target | old) & support:
+            raise ValueError("Support, target validation and old anchors must be disjoint")
+        if target & self._seen or not self._reserved_old.issubset(old):
+            raise ValueError("Repeated validation or missing old anchors")
+
+    def stage(
+        self, candidates: Mapping[str, tuple[str, bytes]], *, support_ids: Iterable[str],
+        target_ids: Iterable[str] | None = None, old_ids: Iterable[str] | None = None,
+    ) -> None:
+        """Commit the candidate menu before scoring.
+
+        Pass both ID panels to freeze their exact membership up front. Without
+        them the caller is responsible for selecting starts before evaluation.
+        """
         if self._pending:
             raise RuntimeError("Unsettled validation")
         support = _ids(support_ids)
-        if support & self._reserved_old:
-            raise ValueError("Old anchors cannot be used for fitting")
+        if support & self._seen:
+            raise ValueError("Validation starts and old anchors cannot be used for fitting")
+        panels = None
+        if target_ids is not None or old_ids is not None:
+            if target_ids is None or old_ids is None:
+                raise ValueError("Provide target_ids and old_ids together")
+            panels = (_ids(target_ids), _ids(old_ids))
+            self._check_split(*panels, self._support | support)
         menu = {k: (op, data) for k, (op, data) in candidates.items()}
         base = _baseline({k: op for k, (op, _) in menu.items()})
         if menu[base][1] != self.active.payload:
@@ -187,6 +207,7 @@ class SkillBank:
             if op not in ("keep", "wake") and any(data == v.payload for v in self._versions):
                 raise ValueError("Existing snapshots must be kept or woken")
         self._pending = menu
+        self._panels = panels
         self._support.update(support)
 
     def commit(self, trials: Sequence[Trial], *, min_gain: int = 1) -> Decision:
@@ -196,37 +217,49 @@ class SkillBank:
         if ({t.name: (t.operation, t.payload) for t in trials} != self._pending
                 or any(not isinstance(t.payload, bytes) for t in trials)):
             raise ValueError("Candidate changed during validation")
+        keep = next(k for k in trials if k.operation == "keep")
+        panels = (_ids(keep.target), _ids(keep.old))
+        if self._panels is not None and self._panels != panels:
+            raise ValueError("Validation starts differ from staged panels")
+        self._check_split(*panels, self._support)
+        # A policy's old result is tied to its bytes even across sleep and
+        # rollback. Check every offered wake before trusting any selection.
+        recorded = {}
+        for trial in trials:
+            if trial.operation in ("keep", "wake"):
+                _check_panel(trial.old, panels[1])
+                prior = self._anchors[trial.payload]
+                if any(tuple(trial.old[k]) != row for k, row in prior.items()):
+                    raise ValueError("Old incumbent outcome changed for an archived version")
+                recorded[trial.payload] = {k: (bool(y), bool(c)) for k, (y, c) in trial.old.items()}
         choice = choose_skill(trials, support_ids=self._support, min_gain=min_gain)
         t = next(t for t in trials if t.name == choice.winner)
-        if set(t.target) & self._seen or not self._reserved_old.issubset(t.old):
-            raise ValueError("Repeated validation or missing old anchors")
-        keep = next(k for k in trials if k.operation == "keep")
-        if any(tuple(keep.old[k]) != row for k, row in self._anchors.items()):
-            raise ValueError("Old incumbent outcome changed")
-        anchors = {k: (bool(y), bool(c)) for k, (y, c) in t.old.items()}
         if t.operation != "keep":
             if t.operation == "wake":
                 skill = next(v for v in self.sleeping if v.payload == t.payload)
             else:
                 skill = Skill(len(self._versions), t.payload)
+                recorded[t.payload] = {k: (bool(y), bool(c)) for k, (y, c) in t.old.items()}
                 self._versions.append(skill)
             self._previous, self._active = self.active, skill
-            self._previous_anchors = {k: (bool(y), bool(c)) for k, (y, c) in keep.old.items()}
         self._seen.update(t.target)
         self._seen.update(t.old)
         self._reserved_old.update(t.old)
-        self._anchors = anchors
+        self._anchors.update(recorded)
         self._pending.clear()
+        self._panels = None
         return choice
 
     def abort(self) -> None:
         """Discard pending candidates. Their fit IDs remain ineligible for validation."""
         self._pending.clear()
+        self._panels = None
 
     def rollback(self) -> Skill:
-        """Undo the last switch, retaining its version for a future validated wake."""
+        """Undo one switch if the prior skill has evidence for every old start."""
         if self._pending or self._previous is None:
             raise RuntimeError("No settled switch to undo")
+        if not self._reserved_old.issubset(self._anchors[self._previous.payload]):
+            raise RuntimeError("Evaluate the previous version on new anchors before rollback")
         self._active, self._previous = self._previous, None
-        self._anchors, self._previous_anchors = self._previous_anchors, {}
         return self.active

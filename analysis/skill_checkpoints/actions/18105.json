@@ -1,0 +1,928 @@
+{
+  "seed": 18105,
+  "source": "56f431ba62ac76fa1773a85c38aff6ccaab5610cc1f7c6c223dc967a3118dd0c",
+  "adaptation": [
+    {
+      "setting": "aniso_lateral_skew",
+      "rounds": [
+        {
+          "static": [
+            0,
+            10,
+            600
+          ],
+          "decay": [
+            1,
+            11,
+            556
+          ],
+          "phase": [
+            0,
+            10,
+            570
+          ]
+        },
+        {
+          "static": [
+            1,
+            9,
+            600
+          ],
+          "decay": [
+            2,
+            8,
+            563
+          ],
+          "phase": [
+            1,
+            12,
+            567
+          ]
+        },
+        {
+          "static": [
+            2,
+            4,
+            601
+          ],
+          "decay": [
+            1,
+            5,
+            690
+          ],
+          "phase": [
+            2,
+            6,
+            575
+          ]
+        },
+        {
+          "static": [
+            2,
+            3,
+            692
+          ],
+          "decay": [
+            1,
+            1,
+            763
+          ],
+          "phase": [
+            1,
+            3,
+            703
+          ]
+        }
+      ],
+      "decision": {
+        "winner": "keep",
+        "operation": "keep",
+        "best_small": "decay",
+        "reasons": {
+          "static": "insufficient_gain",
+          "decay": "insufficient_gain",
+          "phase": "insufficient_gain",
+          "keep": "selected"
+        },
+        "counts": {
+          "keep": {
+            "successes": 2,
+            "collisions": 2,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "static": {
+            "successes": 2,
+            "collisions": 0,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "decay": {
+            "successes": 3,
+            "collisions": 0,
+            "saved": 1,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "phase": {
+            "successes": 2,
+            "collisions": 0,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          }
+        }
+      },
+      "version": 0,
+      "digest": "a861ba00d89313aca772a20f85107820ced0e463b1398b4b2471ecbb6274b5d6"
+    },
+    {
+      "setting": "slippery_light",
+      "rounds": [
+        {
+          "static": [
+            1,
+            13,
+            302
+          ],
+          "decay": [
+            1,
+            12,
+            306
+          ],
+          "phase": [
+            1,
+            15,
+            275
+          ]
+        },
+        {
+          "static": [
+            6,
+            5,
+            548
+          ],
+          "decay": [
+            5,
+            6,
+            425
+          ],
+          "phase": [
+            5,
+            9,
+            401
+          ]
+        },
+        {
+          "static": [
+            6,
+            4,
+            521
+          ],
+          "decay": [
+            4,
+            7,
+            506
+          ],
+          "phase": [
+            6,
+            7,
+            431
+          ]
+        },
+        {
+          "static": [
+            4,
+            7,
+            477
+          ],
+          "decay": [
+            4,
+            7,
+            473
+          ],
+          "phase": [
+            3,
+            6,
+            524
+          ]
+        }
+      ],
+      "decision": {
+        "winner": "decay",
+        "operation": "fixed",
+        "best_small": "decay",
+        "reasons": {
+          "phase": "old_regression",
+          "keep": "outscored",
+          "static": "outscored",
+          "decay": "selected"
+        },
+        "counts": {
+          "keep": {
+            "successes": 0,
+            "collisions": 12,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "static": {
+            "successes": 7,
+            "collisions": 0,
+            "saved": 7,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "decay": {
+            "successes": 8,
+            "collisions": 0,
+            "saved": 8,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "phase": {
+            "successes": 7,
+            "collisions": 1,
+            "saved": 7,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 6
+          }
+        }
+      },
+      "version": 1,
+      "digest": "49a6f2c37eceb88ab77afce51dfcb27f15329657a51c4f49c9c4ee9dfa0c91af"
+    },
+    {
+      "setting": "heavy_sticky",
+      "rounds": [
+        {
+          "static": [
+            1,
+            4,
+            676
+          ],
+          "decay": [
+            0,
+            3,
+            738
+          ],
+          "phase": [
+            2,
+            2,
+            698
+          ]
+        },
+        {
+          "static": [
+            3,
+            5,
+            607
+          ],
+          "decay": [
+            5,
+            4,
+            558
+          ],
+          "phase": [
+            5,
+            3,
+            581
+          ]
+        },
+        {
+          "static": [
+            5,
+            1,
+            611
+          ],
+          "decay": [
+            7,
+            3,
+            507
+          ],
+          "phase": [
+            6,
+            2,
+            575
+          ]
+        },
+        {
+          "static": [
+            1,
+            4,
+            717
+          ],
+          "decay": [
+            0,
+            6,
+            696
+          ],
+          "phase": [
+            2,
+            3,
+            717
+          ]
+        }
+      ],
+      "decision": {
+        "winner": "static",
+        "operation": "calibrate",
+        "best_small": "static",
+        "reasons": {
+          "phase": "insufficient_gain",
+          "keep": "outscored",
+          "static": "selected",
+          "decay": "outscored"
+        },
+        "counts": {
+          "keep": {
+            "successes": 0,
+            "collisions": 4,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "static": {
+            "successes": 3,
+            "collisions": 2,
+            "saved": 3,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "decay": {
+            "successes": 2,
+            "collisions": 3,
+            "saved": 2,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "phase": {
+            "successes": 2,
+            "collisions": 0,
+            "saved": 2,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          }
+        }
+      },
+      "version": 2,
+      "digest": "76e58769413f7f8a1b4130f0d203bbe0c58fc446d6ef354d8f365a337a91e5ba"
+    }
+  ],
+  "settings": {
+    "nominal": {
+      "routes": [
+        12,
+        0,
+        0
+      ],
+      "methods": {
+        "base": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        },
+        "selected": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        },
+        "mean_key": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        },
+        "static": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        },
+        "decay": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        },
+        "phase": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        },
+        "mask_1": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        },
+        "mask_2": {
+          "success": 8,
+          "collisions": 3,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 262,
+          "digest": "94bbc02be8701fb077c68e40e1bc4a217af7df6004ada1a2b4b24266f32f304f"
+        }
+      }
+    },
+    "slippery_light": {
+      "routes": [
+        0,
+        12,
+        0
+      ],
+      "methods": {
+        "base": {
+          "success": 0,
+          "collisions": 12,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 165,
+          "digest": "2b2b8c13c930f74d3cddb2b611edab3a9ae1cff32cb56fbe81912930d8dcbcda"
+        },
+        "selected": {
+          "success": 8,
+          "collisions": 0,
+          "saved": 8,
+          "lost": 0,
+          "changed": 12,
+          "steps": 333,
+          "digest": "237c20862eef4895177f1396399c823efca7b2b0971db85134ba2e593a39d750"
+        },
+        "mean_key": {
+          "success": 8,
+          "collisions": 0,
+          "saved": 8,
+          "lost": 0,
+          "changed": 12,
+          "steps": 333,
+          "digest": "237c20862eef4895177f1396399c823efca7b2b0971db85134ba2e593a39d750"
+        },
+        "static": {
+          "success": 6,
+          "collisions": 0,
+          "saved": 6,
+          "lost": 0,
+          "changed": 12,
+          "steps": 408,
+          "digest": "6b4a96393a55e6dff828ef83a2e7bc7281b69bb700b0d85f5025aa5a90bc6be9"
+        },
+        "decay": {
+          "success": 8,
+          "collisions": 0,
+          "saved": 8,
+          "lost": 0,
+          "changed": 12,
+          "steps": 333,
+          "digest": "237c20862eef4895177f1396399c823efca7b2b0971db85134ba2e593a39d750"
+        },
+        "phase": {
+          "success": 9,
+          "collisions": 3,
+          "saved": 9,
+          "lost": 0,
+          "changed": 12,
+          "steps": 259,
+          "digest": "07df064c3d6f9987d2fb798b5f4ee6c7547814dadfd8462e48357246e51c7740"
+        },
+        "mask_1": {
+          "success": 0,
+          "collisions": 12,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 165,
+          "digest": "2b2b8c13c930f74d3cddb2b611edab3a9ae1cff32cb56fbe81912930d8dcbcda"
+        },
+        "mask_2": {
+          "success": 8,
+          "collisions": 0,
+          "saved": 8,
+          "lost": 0,
+          "changed": 12,
+          "steps": 333,
+          "digest": "237c20862eef4895177f1396399c823efca7b2b0971db85134ba2e593a39d750"
+        }
+      }
+    },
+    "heavy_sticky": {
+      "routes": [
+        0,
+        0,
+        12
+      ],
+      "methods": {
+        "base": {
+          "success": 0,
+          "collisions": 2,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 593,
+          "digest": "5a16d6d91b01b2e3622aa325361f04381d2d3e98b49e8483e583fb925c4d24ad"
+        },
+        "selected": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 7,
+          "lost": 0,
+          "changed": 12,
+          "steps": 358,
+          "digest": "ba149b057efe1dad3d87d86a83ae38dda675bca29b8087b7fccd9371852c9184"
+        },
+        "mean_key": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 7,
+          "lost": 0,
+          "changed": 12,
+          "steps": 358,
+          "digest": "ba149b057efe1dad3d87d86a83ae38dda675bca29b8087b7fccd9371852c9184"
+        },
+        "static": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 7,
+          "lost": 0,
+          "changed": 12,
+          "steps": 358,
+          "digest": "ba149b057efe1dad3d87d86a83ae38dda675bca29b8087b7fccd9371852c9184"
+        },
+        "decay": {
+          "success": 7,
+          "collisions": 2,
+          "saved": 7,
+          "lost": 0,
+          "changed": 12,
+          "steps": 332,
+          "digest": "6a90890dd25a3a186957609aee47590ea0fae8b154afffc9eeced7f30ad85b72"
+        },
+        "phase": {
+          "success": 8,
+          "collisions": 0,
+          "saved": 8,
+          "lost": 0,
+          "changed": 12,
+          "steps": 316,
+          "digest": "31e903638811ec8274edec63e7fc71047dc17338a76aedccd4ae069ce4ba8eb5"
+        },
+        "mask_1": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 7,
+          "lost": 0,
+          "changed": 12,
+          "steps": 358,
+          "digest": "ba149b057efe1dad3d87d86a83ae38dda675bca29b8087b7fccd9371852c9184"
+        },
+        "mask_2": {
+          "success": 0,
+          "collisions": 2,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 593,
+          "digest": "5a16d6d91b01b2e3622aa325361f04381d2d3e98b49e8483e583fb925c4d24ad"
+        }
+      }
+    },
+    "aniso_lateral_skew": {
+      "routes": [
+        0,
+        12,
+        0
+      ],
+      "methods": {
+        "base": {
+          "success": 2,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 495,
+          "digest": "5c666d6a0affcb599c42e8bda7fc9fbc27aa3cab64d18239c715547323f62862"
+        },
+        "selected": {
+          "success": 0,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 2,
+          "changed": 12,
+          "steps": 600,
+          "digest": "77b096a891800f6e6495c8e8701aaa6ed5fb8c3272a31ab58f635b51fe425ef7"
+        },
+        "mean_key": {
+          "success": 2,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 495,
+          "digest": "5c666d6a0affcb599c42e8bda7fc9fbc27aa3cab64d18239c715547323f62862"
+        },
+        "static": {
+          "success": 1,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 1,
+          "changed": 12,
+          "steps": 560,
+          "digest": "18a4e28abc6d23eca48010e87d7f945661abeec0075e2c959d3e835ffe24b77e"
+        },
+        "decay": {
+          "success": 2,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 12,
+          "steps": 550,
+          "digest": "95bcff57f8c5979d9406d83f70b45e22db476d8c715acec8d98b7cd6931715cd"
+        },
+        "phase": {
+          "success": 2,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 12,
+          "steps": 513,
+          "digest": "84c9b6dbe5e0cd19706c7afb3268f2a26f8eff0e3b7043578b4aba878a357c18"
+        },
+        "mask_1": {
+          "success": 2,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 495,
+          "digest": "5c666d6a0affcb599c42e8bda7fc9fbc27aa3cab64d18239c715547323f62862"
+        },
+        "mask_2": {
+          "success": 0,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 2,
+          "changed": 12,
+          "steps": 600,
+          "digest": "77b096a891800f6e6495c8e8701aaa6ed5fb8c3272a31ab58f635b51fe425ef7"
+        }
+      }
+    }
+  },
+  "support_per_method": 64,
+  "validation": 12,
+  "anchors_per_setting": 8,
+  "test_per_setting": 12,
+  "distinct_starts": 312,
+  "policy_bytes": 4249,
+  "policy": {
+    "keys": [
+      [
+        0.05722953093403075,
+        0.24751691345950344,
+        -0.08099649241791503,
+        0.29333660927743216,
+        -0.21522138260830034,
+        0.3216291162867802,
+        -0.30253594286262414,
+        -0.07114137656784535,
+        -0.005824226475191824,
+        -0.3670596459009215,
+        0.2753731096026211,
+        -0.15292031733930317,
+        -0.10015965086707351,
+        0.1440383326790826,
+        0.020589095945681937,
+        -0.292994263793674,
+        -0.14809088052328936,
+        0.0544939126099493,
+        0.0369670369675763,
+        -0.08855040423254422,
+        -0.028348898256592103,
+        -0.11106211405678469,
+        0.04389832727031898,
+        0.267917864833271,
+        0.0010592999217174934,
+        0.228104335399528,
+        -0.08887939902889318,
+        0.15648977302950515,
+        -0.3890333522719536,
+        -0.14222923243151991,
+        0.13823536694490615,
+        -0.007305795028865762,
+        -0.0031459219126653403,
+        -0.17036413818603616,
+        -0.028475033354942374,
+        -0.264003099326888,
+        0.031977256277703155,
+        -0.1257489753125244,
+        0.12114995078857604,
+        -0.030178515989175144,
+        0.05618175473313769,
+        -0.1774828997664664,
+        -0.05102073035823457,
+        0.1529616563371295,
+        -0.11121436347276059,
+        0.026703882517701293,
+        -0.10048598427570854,
+        -0.37337363453709965,
+        -0.08418723970850094,
+        0.04094664484533967,
+        -0.33281259363310745,
+        0.09754378834546346,
+        -0.2509170155507159,
+        0.35599189634152006,
+        -0.10081524554967347,
+        0.13193568650310766,
+        0.002672150468314132,
+        0.3202887305110525,
+        0.046383667337390966,
+        0.11104929001146352,
+        -0.24576147938927043,
+        0.12157303996974246,
+        -0.006069593465396068,
+        0.17240405695022565
+      ],
+      [
+        0.40257124220864965,
+        0.3577449992215104,
+        0.051934898488294565,
+        0.29144324377479486,
+        0.08411923083203741,
+        0.20309438108591796,
+        -0.17746841415230133,
+        -0.14319404998350177,
+        -0.03759879636454517,
+        -0.18896786646891753,
+        0.2763737644014363,
+        -0.10109333138011975,
+        0.21068247384499883,
+        -0.12172832391640485,
+        0.11540228910372416,
+        -0.03644299170648874,
+        -0.1585587228415152,
+        0.19995291066829293,
+        0.2051013499509644,
+        -0.08624258480486917,
+        -0.3851392985080231,
+        0.09796804180155351,
+        -0.03395968839159123,
+        0.04601302640523447,
+        0.25945713951255694,
+        -0.29438572975015326,
+        0.2249923010767148,
+        0.07107089055143012,
+        -0.5795231623209129,
+        0.024704729958310707,
+        0.08961782501515372,
+        -0.3646411628396133,
+        0.10048550085472899,
+        0.06729417895306447,
+        0.05841101372130677,
+        0.17049548707811696,
+        0.2593156391579569,
+        -0.03935455659995257,
+        0.12418818382468962,
+        0.11412816323307018,
+        -0.22900603048485457,
+        -0.022711920652736885,
+        0.13349731795018935,
+        0.06418039572408893,
+        -0.09726662041024914,
+        -0.1884981799819806,
+        0.06974375428525227,
+        0.06473532171655667,
+        -0.2926395269157002,
+        -0.2073724076829801,
+        0.17462101973845146,
+        -0.15121416665127202,
+        -0.08062499637522084,
+        0.17605234558334898,
+        0.3834758886876248,
+        0.09956666025918341,
+        0.046825271888365216,
+        -0.00016955717445954024,
+        -0.33119376649971133,
+        0.015958433034946717,
+        -0.6088926157170889,
+        0.1318078224770841,
+        -0.22472575832976255,
+        -0.4495431914104864
+      ],
+      [
+        -0.11718323405989178,
+        0.18001532009510662,
+        -0.18747713948545078,
+        0.055950437948007706,
+        -0.4254080755816475,
+        0.3523012398629517,
+        -0.27646016648836996,
+        -0.046732394334500604,
+        0.09968893557237071,
+        -0.23505336900240806,
+        0.30844466969557593,
+        -0.019677006385985046,
+        -0.2216381815899199,
+        0.37868329709090914,
+        -0.2453004018314899,
+        -0.14080665292989675,
+        0.2293998785670601,
+        0.19177270563520712,
+        0.1026111916260543,
+        0.06863412543684921,
+        0.20321698339450486,
+        -0.12451685920911842,
+        -0.07365506234889388,
+        0.09634827066898265,
+        -0.1191761809154358,
+        0.3742123684540278,
+        0.08499873406916954,
+        0.06581296471662348,
+        0.2537332377626828,
+        -0.37719389986721885,
+        0.37011847563726663,
+        0.42690241163662646,
+        0.13079505964396085,
+        0.37663621902245614,
+        -0.452116361609506,
+        0.23007608342821334,
+        -0.34652552082371135,
+        0.31010673114476256,
+        -0.5598747950079148,
+        -0.021356340649051092,
+        0.0589735427444615,
+        0.02827899278587153,
+        0.5910354349841727,
+        0.20883097266897463,
+        0.14518143648115706,
+        0.03357188635028147,
+        0.08026745320400566,
+        0.16943968428064113,
+        0.20509257981141352,
+        0.12887979408174693,
+        -0.22845415653881807,
+        0.12261588377805963,
+        -0.06458875571186443,
+        0.21477389382668693,
+        -0.2036208995232062,
+        0.043142229059411646,
+        -0.11202834879907889,
+        0.34590630195526695,
+        0.1810729084631244,
+        0.041824623775087964,
+        0.3148847807359026,
+        -0.10342172577169115,
+        0.2130173441108817,
+        0.40561402438025845
+      ]
+    ],
+    "heads": [
+      {
+        "mode": "base",
+        "weights": []
+      },
+      {
+        "mode": "decay",
+        "weights": [
+          -1.4265242562025848,
+          -0.4007919994692529,
+          0.2638837220440297,
+          0.3805674841388616,
+          0.12826075632556014,
+          0.03335090731743047,
+          0.008761821136557615,
+          0.29415692194162923
+        ]
+      },
+      {
+        "mode": "static",
+        "weights": [
+          1.8237093925949457,
+          0.7112849241592667,
+          0.362849964470623,
+          0.27152419611037537
+        ]
+      }
+    ]
+  }
+}

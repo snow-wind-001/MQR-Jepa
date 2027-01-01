@@ -18,8 +18,8 @@ def candidate(name, op, outcomes, *, old=OLD, prefix="v", payload=None):
                  old, payload if payload is not None else name.encode())
 
 
-def stage(bank, trials, support="s"):
-    bank.stage({t.name: (t.operation, t.payload) for t in trials}, support_ids=[support])
+def stage(bank, trials, support="s", **panels):
+    bank.stage({t.name: (t.operation, t.payload) for t in trials}, support_ids=[support], **panels)
 
 
 class AdmissionTests(unittest.TestCase):
@@ -144,13 +144,80 @@ class VersionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing old anchors"):
             self.bank.commit(rows)
 
+    def test_prebound_panels_are_copied_and_must_match_exactly(self):
+        for invalid in (dict(target_ids=["v0"]), dict(old_ids=OLD),
+                        dict(target_ids=["v0", "v0"], old_ids=OLD),
+                        dict(target_ids=["a"], old_ids=OLD),
+                        dict(target_ids=["s"], old_ids=OLD)):
+            with self.assertRaises(ValueError):
+                stage(self.bank, self.first, **invalid)
+        targets = ["v0"]
+        old = ["a", "b"]
+        stage(self.bank, self.first, target_ids=targets, old_ids=old)
+        targets[0] = "alt"
+        old.append("extra")
+        for changed in ([replace(t, target={"alt": MISS}) for t in self.first],
+                        [replace(t, old={**OLD, "extra": SUCCESS}) for t in self.first]):
+            with self.assertRaisesRegex(ValueError, "staged panels"):
+                self.bank.commit(changed)
+        self.bank.commit(self.first)
+        rows = [candidate("new", "keep", [MISS], prefix="later")]
+        with self.assertRaisesRegex(ValueError, "missing old anchors"):
+            stage(self.bank, rows, target_ids=["later0"], old_ids=["a"])
+        with self.assertRaisesRegex(ValueError, "Repeated validation"):
+            stage(self.bank, rows, target_ids=["v0"], old_ids=OLD)
+        stage(self.bank, rows, target_ids=["later0"], old_ids=reversed(list(OLD)))
+        self.assertEqual(self.bank.commit(rows).operation, "keep")
+
+    def test_scored_targets_never_become_support_even_after_rollback(self):
+        stage(self.bank, self.first)
+        self.bank.commit(self.first)
+        self.bank.rollback()
+        with self.assertRaisesRegex(ValueError, "fitting"):
+            stage(self.bank, [self.first[0]], "v0")
+
+    def test_rollback_preserves_new_anchor_history(self):
+        stage(self.bank, self.first)
+        self.bank.commit(self.first)
+        old = {**OLD, "later": SUCCESS}
+        rows = [candidate("new", "keep", [MISS], old=old, prefix="extra")]
+        stage(self.bank, rows)
+        self.bank.commit(rows)
+        with self.assertRaisesRegex(RuntimeError, "new anchors"):
+            self.bank.rollback()
+        self.assertEqual(self.bank.active.version, 1)
+        # Replaying the prior snapshot on the enlarged panel closes the gap.
+        verify = [candidate("new", "keep", [MISS], old=old, prefix="check"),
+                  candidate("base", "wake", [MISS], old=old, prefix="check")]
+        stage(self.bank, verify)
+        self.assertEqual(self.bank.commit(verify).operation, "keep")
+        self.assertEqual(self.bank.rollback().version, 0)
+        old["later"] = MISS
+        for bad in (OLD, old):
+            rows = [candidate("base", "keep", [SUCCESS], old=bad, prefix="after")]
+            stage(self.bank, rows)
+            with self.assertRaises(ValueError):
+                self.bank.commit(rows)
+            self.bank.abort()
+
+    def test_archived_version_cannot_change_its_replayed_outcome(self):
+        stage(self.bank, self.first)
+        self.bank.commit(self.first)
+        rows = [candidate("new", "keep", [MISS], prefix="check"),
+                candidate("base", "wake", [SUCCESS], old={**OLD, "b": SUCCESS}, prefix="check")]
+        stage(self.bank, rows)
+        with self.assertRaisesRegex(ValueError, "archived version"):
+            self.bank.commit(rows)
+        self.assertEqual(self.bank.active.version, 1)
+
     def test_failed_trials_consume_validation_and_cannot_refit_anchors(self):
         rows = [self.first[0], replace(self.first[1], target={"v0": MISS})]
         stage(self.bank, rows)
         self.assertEqual(self.bank.commit(rows).operation, "keep")
         self.assertEqual(self.bank.sleeping, ())
-        with self.assertRaises(ValueError):
-            stage(self.bank, self.first, "a")
+        for key in ("a", "v0"):
+            with self.assertRaises(ValueError):
+                stage(self.bank, self.first, key)
         for invalid in (self.first, [replace(t, target={"s": SUCCESS}) for t in self.first]):
             stage(self.bank, invalid, "s2")
             with self.assertRaises(ValueError):

@@ -1,0 +1,694 @@
+{
+  "seed": 18111,
+  "source": "dc0112e182ad600d9d7040d52de7f8307c42c7ae1fa9dbb2718fbf635f75b542",
+  "adaptation": [
+    {
+      "setting": "heavy_sticky",
+      "rounds": [
+        {
+          "static": [
+            2,
+            5,
+            661
+          ],
+          "decay": [
+            3,
+            5,
+            600
+          ],
+          "phase": [
+            2,
+            6,
+            651
+          ]
+        },
+        {
+          "static": [
+            1,
+            3,
+            693
+          ],
+          "decay": [
+            2,
+            7,
+            584
+          ],
+          "phase": [
+            4,
+            7,
+            598
+          ]
+        },
+        {
+          "static": [
+            4,
+            3,
+            588
+          ],
+          "decay": [
+            3,
+            5,
+            585
+          ],
+          "phase": [
+            6,
+            7,
+            468
+          ]
+        },
+        {
+          "static": [
+            3,
+            11,
+            415
+          ],
+          "decay": [
+            5,
+            8,
+            426
+          ],
+          "phase": [
+            2,
+            13,
+            420
+          ]
+        }
+      ],
+      "decision": {
+        "winner": "keep",
+        "operation": "keep",
+        "best_small": "keep",
+        "reasons": {
+          "static": "more_collisions",
+          "decay": "more_collisions",
+          "phase": "more_collisions",
+          "keep": "selected"
+        },
+        "counts": {
+          "keep": {
+            "successes": 0,
+            "collisions": 1,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "static": {
+            "successes": 5,
+            "collisions": 5,
+            "saved": 5,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "decay": {
+            "successes": 3,
+            "collisions": 6,
+            "saved": 3,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "phase": {
+            "successes": 3,
+            "collisions": 8,
+            "saved": 3,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          }
+        }
+      },
+      "version": 0,
+      "digest": "2d7770de118789b671b1e65050629d78c0741bbc1270149b35b9e94b44a9b2e7"
+    },
+    {
+      "setting": "aniso_lateral_skew",
+      "rounds": [
+        {
+          "static": [
+            0,
+            14,
+            389
+          ],
+          "decay": [
+            0,
+            14,
+            386
+          ],
+          "phase": [
+            0,
+            13,
+            411
+          ]
+        },
+        {
+          "static": [
+            1,
+            10,
+            504
+          ],
+          "decay": [
+            0,
+            13,
+            455
+          ],
+          "phase": [
+            1,
+            11,
+            473
+          ]
+        },
+        {
+          "static": [
+            1,
+            10,
+            519
+          ],
+          "decay": [
+            2,
+            7,
+            603
+          ],
+          "phase": [
+            1,
+            9,
+            559
+          ]
+        },
+        {
+          "static": [
+            3,
+            6,
+            600
+          ],
+          "decay": [
+            3,
+            11,
+            465
+          ],
+          "phase": [
+            1,
+            9,
+            572
+          ]
+        }
+      ],
+      "decision": {
+        "winner": "keep",
+        "operation": "keep",
+        "best_small": "keep",
+        "reasons": {
+          "static": "insufficient_gain",
+          "decay": "insufficient_gain",
+          "phase": "insufficient_gain",
+          "keep": "selected"
+        },
+        "counts": {
+          "keep": {
+            "successes": 2,
+            "collisions": 10,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "static": {
+            "successes": 0,
+            "collisions": 0,
+            "saved": 0,
+            "lost": 2,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "decay": {
+            "successes": 0,
+            "collisions": 0,
+            "saved": 0,
+            "lost": 2,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "phase": {
+            "successes": 3,
+            "collisions": 1,
+            "saved": 1,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          }
+        }
+      },
+      "version": 0,
+      "digest": "2d7770de118789b671b1e65050629d78c0741bbc1270149b35b9e94b44a9b2e7"
+    },
+    {
+      "setting": "slippery_light",
+      "rounds": [
+        {
+          "static": [
+            1,
+            12,
+            302
+          ],
+          "decay": [
+            1,
+            12,
+            297
+          ],
+          "phase": [
+            1,
+            12,
+            291
+          ]
+        },
+        {
+          "static": [
+            2,
+            8,
+            502
+          ],
+          "decay": [
+            2,
+            11,
+            392
+          ],
+          "phase": [
+            2,
+            11,
+            417
+          ]
+        },
+        {
+          "static": [
+            9,
+            1,
+            566
+          ],
+          "decay": [
+            6,
+            3,
+            576
+          ],
+          "phase": [
+            9,
+            3,
+            475
+          ]
+        },
+        {
+          "static": [
+            7,
+            0,
+            637
+          ],
+          "decay": [
+            7,
+            0,
+            609
+          ],
+          "phase": [
+            8,
+            0,
+            588
+          ]
+        }
+      ],
+      "decision": {
+        "winner": "keep",
+        "operation": "keep",
+        "best_small": "keep",
+        "reasons": {
+          "static": "old_regression",
+          "decay": "old_regression",
+          "phase": "old_regression",
+          "keep": "selected"
+        },
+        "counts": {
+          "keep": {
+            "successes": 1,
+            "collisions": 11,
+            "saved": 0,
+            "lost": 0,
+            "old_lost": 0,
+            "old_new_collisions": 0
+          },
+          "static": {
+            "successes": 6,
+            "collisions": 0,
+            "saved": 6,
+            "lost": 1,
+            "old_lost": 1,
+            "old_new_collisions": 1
+          },
+          "decay": {
+            "successes": 5,
+            "collisions": 0,
+            "saved": 5,
+            "lost": 1,
+            "old_lost": 1,
+            "old_new_collisions": 1
+          },
+          "phase": {
+            "successes": 2,
+            "collisions": 0,
+            "saved": 2,
+            "lost": 1,
+            "old_lost": 1,
+            "old_new_collisions": 1
+          }
+        }
+      },
+      "version": 0,
+      "digest": "2d7770de118789b671b1e65050629d78c0741bbc1270149b35b9e94b44a9b2e7"
+    }
+  ],
+  "settings": {
+    "nominal": {
+      "routes": [
+        12
+      ],
+      "methods": {
+        "base": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 348,
+          "digest": "2c16927f4c1dab91040b18339be6b5dd608a298bb915f1d8c49b15180d11ad03"
+        },
+        "selected": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 348,
+          "digest": "2c16927f4c1dab91040b18339be6b5dd608a298bb915f1d8c49b15180d11ad03"
+        },
+        "mean_key": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 348,
+          "digest": "2c16927f4c1dab91040b18339be6b5dd608a298bb915f1d8c49b15180d11ad03"
+        },
+        "static": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 348,
+          "digest": "2c16927f4c1dab91040b18339be6b5dd608a298bb915f1d8c49b15180d11ad03"
+        },
+        "decay": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 348,
+          "digest": "2c16927f4c1dab91040b18339be6b5dd608a298bb915f1d8c49b15180d11ad03"
+        },
+        "phase": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 348,
+          "digest": "2c16927f4c1dab91040b18339be6b5dd608a298bb915f1d8c49b15180d11ad03"
+        }
+      }
+    },
+    "slippery_light": {
+      "routes": [
+        12
+      ],
+      "methods": {
+        "base": {
+          "success": 1,
+          "collisions": 11,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 175,
+          "digest": "8e4e67c4c5e08f8905f758c398526aea3da4681c6643e3ee91a8c06a37411dde"
+        },
+        "selected": {
+          "success": 1,
+          "collisions": 11,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 175,
+          "digest": "8e4e67c4c5e08f8905f758c398526aea3da4681c6643e3ee91a8c06a37411dde"
+        },
+        "mean_key": {
+          "success": 1,
+          "collisions": 11,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 175,
+          "digest": "8e4e67c4c5e08f8905f758c398526aea3da4681c6643e3ee91a8c06a37411dde"
+        },
+        "static": {
+          "success": 7,
+          "collisions": 0,
+          "saved": 7,
+          "lost": 1,
+          "changed": 12,
+          "steps": 486,
+          "digest": "b0e54cd696b2c6eb939bbb8d20eac9b634ce616e05e5ff34030681b91b90aacb"
+        },
+        "decay": {
+          "success": 5,
+          "collisions": 0,
+          "saved": 5,
+          "lost": 1,
+          "changed": 12,
+          "steps": 477,
+          "digest": "55cfa7fc5fefc245aa3408993a4bd89e5e083b94d3ce166a69421ea34c1496c1"
+        },
+        "phase": {
+          "success": 3,
+          "collisions": 0,
+          "saved": 3,
+          "lost": 1,
+          "changed": 12,
+          "steps": 559,
+          "digest": "b07a73f6f903613b9fa312f81ba2954c214dd615056ccee064e21a6ba2ec2e0c"
+        }
+      }
+    },
+    "heavy_sticky": {
+      "routes": [
+        12
+      ],
+      "methods": {
+        "base": {
+          "success": 0,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 599,
+          "digest": "f57a0b765e79c193b1b6203b9b4d7bd69908861ad6bdf53ded74b7aa1c8bbd0b"
+        },
+        "selected": {
+          "success": 0,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 599,
+          "digest": "f57a0b765e79c193b1b6203b9b4d7bd69908861ad6bdf53ded74b7aa1c8bbd0b"
+        },
+        "mean_key": {
+          "success": 0,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 599,
+          "digest": "f57a0b765e79c193b1b6203b9b4d7bd69908861ad6bdf53ded74b7aa1c8bbd0b"
+        },
+        "static": {
+          "success": 6,
+          "collisions": 3,
+          "saved": 6,
+          "lost": 0,
+          "changed": 12,
+          "steps": 316,
+          "digest": "16ad8cf10a42b83f2455b5895cffa89175753ca22cb52e7224a81220f4063cf1"
+        },
+        "decay": {
+          "success": 1,
+          "collisions": 11,
+          "saved": 1,
+          "lost": 0,
+          "changed": 12,
+          "steps": 286,
+          "digest": "6fe1685b0aff506c2db3bd3fca3e145dc00168599c95cda2627358225babf1fe"
+        },
+        "phase": {
+          "success": 1,
+          "collisions": 10,
+          "saved": 1,
+          "lost": 0,
+          "changed": 12,
+          "steps": 257,
+          "digest": "bb13733cf0e6a0ac62f6313ee52dc245a99936e6bfcf9b4b24afd52ef90759c5"
+        }
+      }
+    },
+    "aniso_lateral_skew": {
+      "routes": [
+        12
+      ],
+      "methods": {
+        "base": {
+          "success": 4,
+          "collisions": 8,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 238,
+          "digest": "44ee38564f55299d9053287ac7a3ca665f19f9ce02a8b1bee23ff366f9d3531d"
+        },
+        "selected": {
+          "success": 4,
+          "collisions": 8,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 238,
+          "digest": "44ee38564f55299d9053287ac7a3ca665f19f9ce02a8b1bee23ff366f9d3531d"
+        },
+        "mean_key": {
+          "success": 4,
+          "collisions": 8,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 238,
+          "digest": "44ee38564f55299d9053287ac7a3ca665f19f9ce02a8b1bee23ff366f9d3531d"
+        },
+        "static": {
+          "success": 2,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 2,
+          "changed": 12,
+          "steps": 525,
+          "digest": "80625808218694c9cf47bfb2e17760622362881ba4e9b165aff70ef8f76f1e28"
+        },
+        "decay": {
+          "success": 2,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 2,
+          "changed": 12,
+          "steps": 524,
+          "digest": "4824050abce0028ccd0f122c53fe58c5b078c5ed4ee668fd104b69a0b3a1e02e"
+        },
+        "phase": {
+          "success": 2,
+          "collisions": 0,
+          "saved": 2,
+          "lost": 4,
+          "changed": 12,
+          "steps": 546,
+          "digest": "c08c9388bee90d8013ddfd27ad26b13b7a463d62ba42017c26fc7ed6af6293aa"
+        }
+      }
+    }
+  },
+  "support_per_method": 64,
+  "validation": 12,
+  "anchors_per_setting": 8,
+  "test_per_setting": 12,
+  "distinct_starts": 312,
+  "policy_bytes": 1355,
+  "policy": {
+    "keys": [
+      [
+        -0.06620991031759964,
+        0.14706862069843585,
+        -0.07658652520610147,
+        -0.29629861565040433,
+        0.1267308209875364,
+        0.1362006903019427,
+        0.08553886755283611,
+        0.0064809181891313196,
+        0.1013971546101098,
+        0.3210453468628975,
+        0.004545012411602751,
+        0.010633697276696974,
+        -0.12058530641759761,
+        0.11644717881878819,
+        -0.09917641800926912,
+        0.0537550162723923,
+        -0.05239087600554401,
+        -0.1623226409468018,
+        -0.03527339937870427,
+        0.22979831943441867,
+        -0.04812744863780782,
+        0.02490180947039335,
+        -0.3011563235889073,
+        0.11360990612640036,
+        -0.02022383373488043,
+        -0.06327101745868437,
+        0.09949110250017242,
+        0.10978580963531705,
+        -0.014873218086296996,
+        -0.12423954037283617,
+        -0.06434246560918165,
+        0.04003879544278576,
+        0.06689605716395663,
+        0.08349383731805314,
+        -0.04649578031955117,
+        -0.07686420498986908,
+        0.03750914924253553,
+        0.059740025848597424,
+        0.17210095244319498,
+        -0.1577604284291099,
+        -0.1293151218875871,
+        0.08129832490716266,
+        -0.019805641331721194,
+        -0.009527680239430273,
+        0.12711924321525847,
+        0.13242910198680963,
+        -0.008412258778488618,
+        0.03565793515390303,
+        -0.3345610523199032,
+        -0.2242733195512957,
+        0.0263356615185453,
+        -0.017662584395479516,
+        0.05909398471739918,
+        -0.4237954701649926,
+        -0.2730671773299986,
+        -0.1077248875869874,
+        -0.18345211952775387,
+        0.09056337024814488,
+        0.10711642488397326,
+        -0.06929522914553561,
+        -0.1247563988213,
+        -0.16972980535267349,
+        -0.06604716469342149,
+        0.02108664331028297
+      ]
+    ],
+    "heads": [
+      {
+        "mode": "base",
+        "weights": []
+      }
+    ]
+  }
+}
