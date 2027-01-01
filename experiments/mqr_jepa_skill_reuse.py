@@ -28,12 +28,13 @@ COMBOS = ("slippery_light_reverse", "heavy_sticky_reverse")
 PANELS = (*p1.ALL_REGIMES, *COMBOS)
 
 
-def transfer_panel(env: p1.PushCubeV4Env, seed: int, name: str, n: int) -> list:
+def transfer_panel(env: p1.PushCubeV4Env, seed: int, name: str, n: int, *, offset: int = 0) -> list:
     """Identical starts, goals and jitter draws. Change only y gear for combinations."""
-    if name not in PANELS or seed not in p1.DEV_SEEDS or not 1 <= n <= 100:
+    if (name not in PANELS or seed not in p1.DEV_SEEDS or not 1 <= n <= 100
+            or not 0 <= offset <= 1000-n):
         raise ValueError("Unknown transfer panel")
     episodes = []
-    for i in range(n):
+    for i in range(offset, offset+n):
         if name in COMBOS:
             pair = np.random.SeedSequence([20270101, seed, 4, i]).generate_state(2, np.uint64)
             ep = p1._build_probe_dynamics_episode(

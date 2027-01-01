@@ -1,0 +1,1540 @@
+{
+  "seed": 18103,
+  "source": "8536bc8b3dce616bd651cd6fd19443908f63beb329d872f95492ebfc184ae79b",
+  "offset": 100,
+  "test_per_setting": 24,
+  "start_digest": "06fe255f04340925a361f5828e384c9dd979411c440a3194a65faa5220edb13f",
+  "settings": {
+    "nominal": {
+      "routes": {
+        "positive": 24,
+        "negative": 0,
+        "ambiguous": 0,
+        "reversed": 0,
+        "jepa": [
+          0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "static_guard": [
+          0,
+          0
+        ]
+      },
+      "methods": {
+        "base": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "prior": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "sign_only": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "unbounded": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "jepa": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "skill_only": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "matched": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "velocity": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "static_guard": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        }
+      },
+      "matched_vs_prior": {
+        "success": 20,
+        "collisions": 0,
+        "saved": 0,
+        "lost": 0,
+        "changed": 0,
+        "steps": 473,
+        "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+      },
+      "vs": {
+        "base": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "prior": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "sign_only": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "unbounded": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "skill_only": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "matched": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "velocity": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        },
+        "static_guard": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 473,
+          "digest": "c1308f6020fd3ff1e47a172427d862885793c46a91f1c9d8327046b428ba1e77"
+        }
+      }
+    },
+    "slippery_light": {
+      "routes": {
+        "positive": 24,
+        "negative": 0,
+        "ambiguous": 0,
+        "reversed": 0,
+        "jepa": [
+          0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "static_guard": [
+          0,
+          0
+        ]
+      },
+      "methods": {
+        "base": {
+          "success": 0,
+          "collisions": 24,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 267,
+          "digest": "18b51e15d34b27e9af5664bb77b5a5b37a124e8b193dfd46d471f434c33aeda4"
+        },
+        "prior": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "sign_only": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "unbounded": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "jepa": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "skill_only": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "matched": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "velocity": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "static_guard": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        }
+      },
+      "matched_vs_prior": {
+        "success": 22,
+        "collisions": 0,
+        "saved": 0,
+        "lost": 0,
+        "changed": 0,
+        "steps": 490,
+        "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+      },
+      "vs": {
+        "base": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "prior": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "sign_only": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "unbounded": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "skill_only": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "matched": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "velocity": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        },
+        "static_guard": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 490,
+          "digest": "a53370801be4683f1f5e22393324c5b67c408be3b2fec6523587ba8cf4217877"
+        }
+      }
+    },
+    "heavy_sticky": {
+      "routes": {
+        "positive": 24,
+        "negative": 0,
+        "ambiguous": 0,
+        "reversed": 0,
+        "jepa": [
+          0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "static_guard": [
+          0,
+          0
+        ]
+      },
+      "methods": {
+        "base": {
+          "success": 9,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 1071,
+          "digest": "63d996ad3e67992de87b9e7cb8ecbdb93565e003352bd05bf86162442b24a266"
+        },
+        "prior": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "sign_only": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "unbounded": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "jepa": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "skill_only": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "matched": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "velocity": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "static_guard": {
+          "success": 9,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 1071,
+          "digest": "63d996ad3e67992de87b9e7cb8ecbdb93565e003352bd05bf86162442b24a266"
+        }
+      },
+      "matched_vs_prior": {
+        "success": 20,
+        "collisions": 1,
+        "saved": 0,
+        "lost": 0,
+        "changed": 0,
+        "steps": 588,
+        "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+      },
+      "vs": {
+        "base": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "prior": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "sign_only": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "unbounded": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "skill_only": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "matched": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "velocity": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        },
+        "static_guard": {
+          "success": 20,
+          "collisions": 1,
+          "saved": 11,
+          "lost": 0,
+          "changed": 24,
+          "steps": 588,
+          "digest": "fd4a72f63b2ffdb6d014cbbc1f9d89b383908aaee94aec15a3934c2078fa5b1f"
+        }
+      }
+    },
+    "aniso_lateral_skew": {
+      "routes": {
+        "positive": 0,
+        "negative": 24,
+        "ambiguous": 0,
+        "reversed": 24,
+        "jepa": [
+          24,
+          0,
+          0
+        ],
+        "velocity": [
+          24,
+          0,
+          0
+        ],
+        "static_guard": [
+          24,
+          0
+        ]
+      },
+      "methods": {
+        "base": {
+          "success": 3,
+          "collisions": 21,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 528,
+          "digest": "3cc71a01f17f3fc9533d44be5f7e8c4cc05681dd347910b6e2d2b6f191cedc2b"
+        },
+        "prior": {
+          "success": 3,
+          "collisions": 21,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 528,
+          "digest": "3cc71a01f17f3fc9533d44be5f7e8c4cc05681dd347910b6e2d2b6f191cedc2b"
+        },
+        "sign_only": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "unbounded": {
+          "success": 0,
+          "collisions": 24,
+          "saved": 0,
+          "lost": 3,
+          "changed": 24,
+          "steps": 391,
+          "digest": "73c2e73bbaa094d3672bbaa0aefc574ce2a07c4f8db9dfc60f8e775b5407fe98"
+        },
+        "jepa": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "skill_only": {
+          "success": 3,
+          "collisions": 21,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 528,
+          "digest": "3cc71a01f17f3fc9533d44be5f7e8c4cc05681dd347910b6e2d2b6f191cedc2b"
+        },
+        "matched": {
+          "success": 3,
+          "collisions": 21,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 528,
+          "digest": "3cc71a01f17f3fc9533d44be5f7e8c4cc05681dd347910b6e2d2b6f191cedc2b"
+        },
+        "velocity": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "static_guard": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        }
+      },
+      "matched_vs_prior": {
+        "success": 3,
+        "collisions": 21,
+        "saved": 0,
+        "lost": 0,
+        "changed": 0,
+        "steps": 528,
+        "digest": "3cc71a01f17f3fc9533d44be5f7e8c4cc05681dd347910b6e2d2b6f191cedc2b"
+      },
+      "vs": {
+        "base": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "prior": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "sign_only": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "unbounded": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 2,
+          "lost": 0,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "skill_only": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "matched": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 1,
+          "lost": 2,
+          "changed": 24,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "velocity": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        },
+        "static_guard": {
+          "success": 2,
+          "collisions": 17,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 854,
+          "digest": "4a44beb61c64182a73a97f85cf4afe732980217dd1cb716344ecf65070204db1"
+        }
+      }
+    },
+    "slippery_light_reverse": {
+      "routes": {
+        "positive": 0,
+        "negative": 24,
+        "ambiguous": 0,
+        "reversed": 24,
+        "jepa": [
+          0,
+          24,
+          0
+        ],
+        "velocity": [
+          1,
+          23,
+          0
+        ],
+        "static_guard": [
+          0,
+          24
+        ]
+      },
+      "methods": {
+        "base": {
+          "success": 0,
+          "collisions": 24,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 227,
+          "digest": "4ca10e41d5af13afc7a76e295b4bd0e85d3950a7980f2b5c9bdcae826a1a9b65"
+        },
+        "prior": {
+          "success": 0,
+          "collisions": 24,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 227,
+          "digest": "4ca10e41d5af13afc7a76e295b4bd0e85d3950a7980f2b5c9bdcae826a1a9b65"
+        },
+        "sign_only": {
+          "success": 0,
+          "collisions": 24,
+          "saved": 0,
+          "lost": 0,
+          "changed": 24,
+          "steps": 255,
+          "digest": "dc55c741f8fe02858eface3bd83f32fa8c6912f498306c440729de77f03ade34"
+        },
+        "unbounded": {
+          "success": 5,
+          "collisions": 19,
+          "saved": 5,
+          "lost": 0,
+          "changed": 24,
+          "steps": 318,
+          "digest": "2d6c424b1180f9db098632562b4ad6375e5f6ddf80097103cd4d2b9ddb0d92b8"
+        },
+        "jepa": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "skill_only": {
+          "success": 5,
+          "collisions": 19,
+          "saved": 5,
+          "lost": 0,
+          "changed": 24,
+          "steps": 318,
+          "digest": "2d6c424b1180f9db098632562b4ad6375e5f6ddf80097103cd4d2b9ddb0d92b8"
+        },
+        "matched": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "velocity": {
+          "success": 22,
+          "collisions": 1,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 409,
+          "digest": "60cf4145763d9194930f20fbda9cbbc8ba5194e5aa2748abea90d484734dd514"
+        },
+        "static_guard": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        }
+      },
+      "matched_vs_prior": {
+        "success": 22,
+        "collisions": 0,
+        "saved": 22,
+        "lost": 0,
+        "changed": 24,
+        "steps": 450,
+        "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+      },
+      "vs": {
+        "base": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "prior": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "sign_only": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 22,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "unbounded": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 17,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "skill_only": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 17,
+          "lost": 0,
+          "changed": 24,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "matched": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "velocity": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 1,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        },
+        "static_guard": {
+          "success": 22,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 450,
+          "digest": "1ba9c5eefbd3605db671c332d9efaea8ba5eb6fc24fd15af29cf4ab9f417c607"
+        }
+      }
+    },
+    "heavy_sticky_reverse": {
+      "routes": {
+        "positive": 0,
+        "negative": 24,
+        "ambiguous": 0,
+        "reversed": 24,
+        "jepa": [
+          1,
+          0,
+          23
+        ],
+        "velocity": [
+          0,
+          0,
+          24
+        ],
+        "static_guard": [
+          24,
+          0
+        ]
+      },
+      "methods": {
+        "base": {
+          "success": 0,
+          "collisions": 18,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 881,
+          "digest": "4cd516df68e8ca4d85d9111c61ce41e0835a763c73944c7a9a7240d77a51c4b7"
+        },
+        "prior": {
+          "success": 0,
+          "collisions": 18,
+          "saved": 0,
+          "lost": 0,
+          "changed": 0,
+          "steps": 881,
+          "digest": "4cd516df68e8ca4d85d9111c61ce41e0835a763c73944c7a9a7240d77a51c4b7"
+        },
+        "sign_only": {
+          "success": 12,
+          "collisions": 0,
+          "saved": 12,
+          "lost": 0,
+          "changed": 24,
+          "steps": 1075,
+          "digest": "ad5991e860385baa41bd08499cab51b8dc5585e622b65e63175b5973cf5a269f"
+        },
+        "unbounded": {
+          "success": 0,
+          "collisions": 24,
+          "saved": 0,
+          "lost": 0,
+          "changed": 24,
+          "steps": 517,
+          "digest": "27380ff027f70380e33c6c2748bf4f702e286d6342700f1386c48737c1b9e791"
+        },
+        "jepa": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 20,
+          "lost": 0,
+          "changed": 24,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "skill_only": {
+          "success": 0,
+          "collisions": 23,
+          "saved": 0,
+          "lost": 0,
+          "changed": 23,
+          "steps": 549,
+          "digest": "3dad73579308a98bdf04e8fad9704466de8741da874e0a2c8292d553f7fa8667"
+        },
+        "matched": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 20,
+          "lost": 0,
+          "changed": 23,
+          "steps": 697,
+          "digest": "0c2b86ccd8f2330345a2118f550700455804e434a2fa815280e0c4071f0e3cb7"
+        },
+        "velocity": {
+          "success": 21,
+          "collisions": 0,
+          "saved": 21,
+          "lost": 0,
+          "changed": 24,
+          "steps": 692,
+          "digest": "bddf7aa9838f003891cce39fb7370eeda4e22b75709064a66aaf9700b5cca7c5"
+        },
+        "static_guard": {
+          "success": 12,
+          "collisions": 0,
+          "saved": 12,
+          "lost": 0,
+          "changed": 24,
+          "steps": 1075,
+          "digest": "ad5991e860385baa41bd08499cab51b8dc5585e622b65e63175b5973cf5a269f"
+        }
+      },
+      "matched_vs_prior": {
+        "success": 20,
+        "collisions": 0,
+        "saved": 20,
+        "lost": 0,
+        "changed": 23,
+        "steps": 697,
+        "digest": "0c2b86ccd8f2330345a2118f550700455804e434a2fa815280e0c4071f0e3cb7"
+      },
+      "vs": {
+        "base": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 20,
+          "lost": 0,
+          "changed": 24,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "prior": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 20,
+          "lost": 0,
+          "changed": 24,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "sign_only": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 8,
+          "lost": 0,
+          "changed": 23,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "unbounded": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 20,
+          "lost": 0,
+          "changed": 24,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "skill_only": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 20,
+          "lost": 0,
+          "changed": 24,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "matched": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 0,
+          "changed": 1,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "velocity": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 0,
+          "lost": 1,
+          "changed": 1,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        },
+        "static_guard": {
+          "success": 20,
+          "collisions": 0,
+          "saved": 8,
+          "lost": 0,
+          "changed": 23,
+          "steps": 697,
+          "digest": "406dd01bdb5fe337e4f0a4bd085d3ae0b2c032b965483b2adfd620880a99e80a"
+        }
+      }
+    }
+  },
+  "lookup": {
+    "selected": {
+      "reference": 1,
+      "jepa": {
+        "keys": [
+          [
+            -0.28835904970765114,
+            -0.07590429360667865,
+            -0.16945987194776535,
+            -0.2609127288063367,
+            -0.002209978954245647,
+            -0.0648331493139267,
+            0.24215817575653395,
+            -0.18849222362041473,
+            0.07735720525185268,
+            0.16441367442409197,
+            -0.061573258290688195,
+            -0.10134949783484141,
+            0.12487368285655975,
+            -0.10995631913344066,
+            -0.18622657656669617,
+            -0.2425768586496512,
+            -0.31597109138965607,
+            -0.04131201654672623,
+            -0.15096612833440304,
+            -0.1678322541217009,
+            0.0064453429852922755,
+            -0.07785899316271146,
+            0.18093756337960562,
+            -0.12338743855555852,
+            0.08492576827605565,
+            0.17956444000204405,
+            -0.09464808118840058,
+            -0.11182105789581935,
+            0.11764914790789287,
+            -0.074263255422314,
+            -0.10846548775831859,
+            -0.16906545435388884,
+            -0.26774414877096814,
+            0.012329809367656708,
+            -0.11034398091336091,
+            -0.06959540645281474,
+            -0.010503121962149939,
+            -0.11657637357711792,
+            0.03719678024450938,
+            -0.08713727941115697,
+            0.055311135947704315,
+            0.1427114283045133,
+            -0.06843883668382962,
+            -0.07842838764190674,
+            0.11794043332338333,
+            -0.045172238101561867,
+            -0.09720013042291005,
+            -0.09644506374994914
+          ],
+          [
+            -1.2836653664708138,
+            -0.11456364090554416,
+            -0.6688330313190818,
+            -0.888966198079288,
+            -0.06437629417632706,
+            -0.39142687106505036,
+            0.5544012887403369,
+            -0.4697364969179034,
+            0.05144974263384938,
+            0.7553016189485788,
+            -0.22505918075330555,
+            -0.5401783948764205,
+            0.3855963544920087,
+            -0.3203111570328474,
+            -0.6212857402861118,
+            -0.4836090630851686,
+            -0.5156635716557503,
+            0.056252081878483295,
+            -0.16098952875472605,
+            -0.201422531157732,
+            -0.024794936645776033,
+            -0.30954144103452563,
+            -0.09916884824633598,
+            -0.21952983923256397,
+            -0.0036467184545472264,
+            0.3368212291970849,
+            -0.07190948561765254,
+            -0.12324196100234985,
+            0.12179983966052532,
+            -0.13239228236488998,
+            -0.04858360718935728,
+            -0.06471882201731205,
+            -0.23960845172405243,
+            0.03949964512139559,
+            -0.011960807023569942,
+            -0.11107533890753984,
+            0.0921590500511229,
+            -0.21276461333036423,
+            -0.2129474999383092,
+            -0.16293747583404183,
+            0.041877561539877206,
+            0.019884804263710976,
+            -0.01398778916336596,
+            -0.06292285723611712,
+            0.21392682450823486,
+            -0.1487715863622725,
+            0.060455599799752235,
+            0.02425227756612003
+          ],
+          [
+            0.2159269000403583,
+            -0.014928842196241021,
+            0.1465661497786641,
+            0.10055474983528256,
+            0.01802613987820223,
+            0.06678926618769765,
+            -0.05630864389240742,
+            0.005406492826296017,
+            0.016455933218821883,
+            -0.12376032012980431,
+            0.0794736985117197,
+            0.17926937155425549,
+            -0.07801069982815534,
+            0.05989515408873558,
+            0.0682016535429284,
+            0.0023173150839284062,
+            0.2984891217201948,
+            0.0011181070003658533,
+            0.19245525170117617,
+            0.17160568229155615,
+            0.028102639538701624,
+            0.09295578813180327,
+            -0.0831113108433783,
+            0.04671216776478104,
+            0.03893791907466948,
+            -0.1624063096824102,
+            0.05700862058438361,
+            0.21658890950493515,
+            -0.11141209688503295,
+            0.08692263544071466,
+            0.1674967424478382,
+            0.04045943380333483,
+            0.39562801271677017,
+            0.005710366182029247,
+            0.2711991989053786,
+            0.24505168083123863,
+            0.018965561073855497,
+            0.1489449250511825,
+            -0.1623987820930779,
+            0.10381449398119003,
+            0.007641984615474939,
+            -0.21835840039420873,
+            0.13089546386618167,
+            0.2937823385000229,
+            -0.15976815938483924,
+            0.13240882172249258,
+            0.18079060153104365,
+            0.11475541570689529
+          ]
+        ],
+        "heads": [
+          {
+            "mode": "base",
+            "weights": []
+          },
+          {
+            "mode": "static",
+            "weights": [
+              -0.6880021825996737,
+              0.7218244961539585,
+              0.8266486155259323,
+              1.1113259965383158
+            ]
+          },
+          {
+            "mode": "decay",
+            "weights": [
+              0.6937654731154581,
+              1.6439393328656402,
+              -1.3922617359501495,
+              0.849422864474854,
+              -0.4834794362626581,
+              0.44115066410940207,
+              -0.3163990846065285,
+              -0.13303814940401404
+            ]
+          }
+        ],
+        "radii": [
+          0.0,
+          0.3515927351765894,
+          1.1876907069245055
+        ]
+      },
+      "velocity": {
+        "keys": [
+          [
+            0.1017571644236644,
+            0.1744862881799539,
+            0.24985221028327942
+          ],
+          [
+            0.2305268917698413,
+            0.44074369920417666,
+            0.6322874948382378
+          ],
+          [
+            0.027942996569663592,
+            0.035816798721498344,
+            0.030118341881461674
+          ]
+        ],
+        "heads": [
+          {
+            "mode": "base",
+            "weights": []
+          },
+          {
+            "mode": "static",
+            "weights": [
+              -0.6880021825996737,
+              0.7218244961539585,
+              0.8266486155259323,
+              1.1113259965383158
+            ]
+          },
+          {
+            "mode": "decay",
+            "weights": [
+              0.6937654731154581,
+              1.6439393328656402,
+              -1.3922617359501495,
+              0.849422864474854,
+              -0.4834794362626581,
+              0.44115066410940207,
+              -0.3163990846065285,
+              -0.13303814940401404
+            ]
+          }
+        ],
+        "radii": [
+          0.0,
+          0.029505049834771424,
+          0.14299257685534866
+        ]
+      }
+    },
+    "static_guard": {
+      "reference": 1,
+      "jepa": {
+        "keys": [
+          [
+            -0.28835904970765114,
+            -0.07590429360667865,
+            -0.16945987194776535,
+            -0.2609127288063367,
+            -0.002209978954245647,
+            -0.0648331493139267,
+            0.24215817575653395,
+            -0.18849222362041473,
+            0.07735720525185268,
+            0.16441367442409197,
+            -0.061573258290688195,
+            -0.10134949783484141,
+            0.12487368285655975,
+            -0.10995631913344066,
+            -0.18622657656669617,
+            -0.2425768586496512,
+            -0.31597109138965607,
+            -0.04131201654672623,
+            -0.15096612833440304,
+            -0.1678322541217009,
+            0.0064453429852922755,
+            -0.07785899316271146,
+            0.18093756337960562,
+            -0.12338743855555852,
+            0.08492576827605565,
+            0.17956444000204405,
+            -0.09464808118840058,
+            -0.11182105789581935,
+            0.11764914790789287,
+            -0.074263255422314,
+            -0.10846548775831859,
+            -0.16906545435388884,
+            -0.26774414877096814,
+            0.012329809367656708,
+            -0.11034398091336091,
+            -0.06959540645281474,
+            -0.010503121962149939,
+            -0.11657637357711792,
+            0.03719678024450938,
+            -0.08713727941115697,
+            0.055311135947704315,
+            0.1427114283045133,
+            -0.06843883668382962,
+            -0.07842838764190674,
+            0.11794043332338333,
+            -0.045172238101561867,
+            -0.09720013042291005,
+            -0.09644506374994914
+          ],
+          [
+            -1.2836653664708138,
+            -0.11456364090554416,
+            -0.6688330313190818,
+            -0.888966198079288,
+            -0.06437629417632706,
+            -0.39142687106505036,
+            0.5544012887403369,
+            -0.4697364969179034,
+            0.05144974263384938,
+            0.7553016189485788,
+            -0.22505918075330555,
+            -0.5401783948764205,
+            0.3855963544920087,
+            -0.3203111570328474,
+            -0.6212857402861118,
+            -0.4836090630851686,
+            -0.5156635716557503,
+            0.056252081878483295,
+            -0.16098952875472605,
+            -0.201422531157732,
+            -0.024794936645776033,
+            -0.30954144103452563,
+            -0.09916884824633598,
+            -0.21952983923256397,
+            -0.0036467184545472264,
+            0.3368212291970849,
+            -0.07190948561765254,
+            -0.12324196100234985,
+            0.12179983966052532,
+            -0.13239228236488998,
+            -0.04858360718935728,
+            -0.06471882201731205,
+            -0.23960845172405243,
+            0.03949964512139559,
+            -0.011960807023569942,
+            -0.11107533890753984,
+            0.0921590500511229,
+            -0.21276461333036423,
+            -0.2129474999383092,
+            -0.16293747583404183,
+            0.041877561539877206,
+            0.019884804263710976,
+            -0.01398778916336596,
+            -0.06292285723611712,
+            0.21392682450823486,
+            -0.1487715863622725,
+            0.060455599799752235,
+            0.02425227756612003
+          ]
+        ],
+        "heads": [
+          {
+            "mode": "base",
+            "weights": []
+          },
+          {
+            "mode": "static",
+            "weights": [
+              -0.6880021825996737,
+              0.7218244961539585,
+              0.8266486155259323,
+              1.1113259965383158
+            ]
+          }
+        ],
+        "radii": [
+          0.0,
+          0.3515927351765894
+        ]
+      },
+      "velocity": {
+        "keys": [
+          [
+            0.1017571644236644,
+            0.1744862881799539,
+            0.24985221028327942
+          ],
+          [
+            0.2305268917698413,
+            0.44074369920417666,
+            0.6322874948382378
+          ]
+        ],
+        "heads": [
+          {
+            "mode": "base",
+            "weights": []
+          },
+          {
+            "mode": "static",
+            "weights": [
+              -0.6880021825996737,
+              0.7218244961539585,
+              0.8266486155259323,
+              1.1113259965383158
+            ]
+          }
+        ],
+        "radii": [
+          0.0,
+          0.029505049834771424
+        ]
+      }
+    }
+  }
+}

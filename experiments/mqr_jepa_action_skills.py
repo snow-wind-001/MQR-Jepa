@@ -56,11 +56,22 @@ def utility(success: np.ndarray, collision: np.ndarray, last: np.ndarray) -> np.
 
 
 @torch.no_grad()
-def execute(model: p1.BidirectionalMQRJEPAWorldModel, eps: list, heads: list[Head]) -> dict:
-    """Run each head once on its assigned episode. No counterfactual training labels."""
+def execute(model: p1.BidirectionalMQRJEPAWorldModel, eps: list, heads: list[Head],
+            *, lateral_sign: np.ndarray | None = None) -> dict:
+    """Execute each head once, optionally using an inferred lateral motor frame.
+
+    Re-express the observed probe commands and physical outputs in opposite
+    directions. The self-inverse sign map leaves observations untouched.
+    """
     n = len(eps)
     if n != len(heads) or not n or model.training:
         raise ValueError("Expected one head per episode and a frozen model")
+    frame = None
+    if lateral_sign is not None:
+        sign = np.asarray(lateral_sign)
+        if sign.shape != (n,) or not np.isin(sign, (-1, 1)).all():
+            raise ValueError("Expected one lateral sign per rollout")
+        frame = np.column_stack((np.ones(n), sign)).astype(np.float32)
     batch = ActionBatch(heads)
     envs = [p1.PushCubeV4Env(p1.make_p1_env_config()) for _ in eps]
     for env, ep in zip(envs, eps, strict=True):
@@ -68,6 +79,8 @@ def execute(model: p1.BidirectionalMQRJEPAWorldModel, eps: list, heads: list[Hea
         p1._stationary_reading(x, ep.obs_seq[-1])
     obs = np.stack([ep.obs_seq for ep in eps])
     actions = np.stack([ep.hist_actions for ep in eps])
+    if frame is not None:
+        actions *= frame[:, None]
     state = model.reset_online_state(n)
     prev = np.zeros((n, 2), np.float32)
     for t in range(p1.STAGE_STEPS):
@@ -84,10 +97,11 @@ def execute(model: p1.BidirectionalMQRJEPAWorldModel, eps: list, heads: list[Hea
         nominal, _ = mpc.evaluate_candidates(z, state.m_t, goal, torch.from_numpy(prev),
                                               ring_readouts=state.ring_readouts)
         prev = batch.step(nominal.numpy(), current)
+        sent = prev if frame is None else prev * frame
         for i in np.flatnonzero(~(wins | walls)):
-            current[i], wins[i], walls[i] = f.advance(envs[i], prev[i])
+            current[i], wins[i], walls[i] = f.advance(envs[i], sent[i])
             steps[i] += 1
-            hashes[i].update(prev[i].tobytes())
+            hashes[i].update(sent[i].tobytes())
         if (wins | walls).all():
             break
     return dict(success=wins, collision=walls, utility=utility(wins, walls, current),
