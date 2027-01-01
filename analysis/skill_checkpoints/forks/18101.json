@@ -1,0 +1,79 @@
+{
+  "seed": 18101,
+  "source": "5e455e59c0d02f1cfcc0607cd6c3b08d690802b610d2edb22032a26aedfdbf84",
+  "per_setting": 8,
+  "settings": {
+    "nominal": {
+      "mpc": 7,
+      "wall": 0,
+      "unique": 104,
+      "first": {
+        "chosen": 7,
+        "available": 8,
+        "missed": 1,
+        "empty": 0
+      },
+      "block": {
+        "chosen": 7,
+        "available": 8,
+        "missed": 1,
+        "empty": 0
+      },
+      "digest": "e9f3219b4db713c641c795845956902888e98ea623bfc5eabd48b35c8114774e"
+    },
+    "slippery_light": {
+      "mpc": 0,
+      "wall": 8,
+      "unique": 104,
+      "first": {
+        "chosen": 0,
+        "available": 0,
+        "missed": 0,
+        "empty": 8
+      },
+      "block": {
+        "chosen": 0,
+        "available": 4,
+        "missed": 4,
+        "empty": 4
+      },
+      "digest": "1d5a5ae493b601ee83fed4bf4875926049c9245693683af64f49450ac58f6d2b"
+    },
+    "heavy_sticky": {
+      "mpc": 0,
+      "wall": 0,
+      "unique": 104,
+      "first": {
+        "chosen": 0,
+        "available": 0,
+        "missed": 0,
+        "empty": 8
+      },
+      "block": {
+        "chosen": 0,
+        "available": 0,
+        "missed": 0,
+        "empty": 8
+      },
+      "digest": "714a26f748b0ad5584e1fdae2e07cebd9354592d4b9bf36ee9cac446df4679d8"
+    },
+    "aniso_lateral_skew": {
+      "mpc": 1,
+      "wall": 7,
+      "unique": 104,
+      "first": {
+        "chosen": 1,
+        "available": 3,
+        "missed": 2,
+        "empty": 5
+      },
+      "block": {
+        "chosen": 1,
+        "available": 2,
+        "missed": 1,
+        "empty": 6
+      },
+      "digest": "588f6d967d5081bdf606c1e194dddf881a1e9bf07f41d122bf45c6f3352ef2ab"
+    }
+  }
+}
