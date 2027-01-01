@@ -1,0 +1,24 @@
+{
+  "method": {
+    "seconds": 300,
+    "frames": 7500,
+    "size": 17789594,
+    "links": [
+      "https://github.com/snow-wind-001/M-bius-Quantum-Ring-Network",
+      "https://github.com/snow-wind-001/MQR-Jepa"
+    ],
+    "captions": 68,
+    "sha256": "689292a370260e901187e5b700d98bc44dfe8c861382b140f22ceeb229fa08b1"
+  },
+  "experiment": {
+    "seconds": 300,
+    "frames": 7500,
+    "size": 33810473,
+    "links": [
+      "https://github.com/snow-wind-001/M-bius-Quantum-Ring-Network",
+      "https://github.com/snow-wind-001/MQR-Jepa"
+    ],
+    "captions": 67,
+    "sha256": "b8f810045f693d0252f1a148fb521b02cceaec0941d04411e07bc956b2873987"
+  }
+}

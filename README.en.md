@@ -6,6 +6,12 @@ MQR-JEPA is a PyTorch research project on memory and online adaptation for robot
 
 The repository includes algorithms, simulators, experiment runners, checks, research reports and the wrist-turn checkpoint for the dual-arm demo. Datasets, episode logs, third-party repositories and upstream models are separate. The quick checks below use a CPU and synthetic inputs.
 
+## Dual-arm transfer and online calibration · Milestone 08
+
+[Method film](artifacts/bimanual08/method.mp4) · [Experiment film](artifacts/bimanual08/experiment.mp4) · [Report in Chinese](analysis/mqr_jepa_skills08_bimanual.md) · [Deployment weights](analysis/skill_checkpoints/bimanual08/deployment.json)
+
+Two five-minute Mandarin films cover letter placement, block stacking, cooperative rod transport and a fixture with two independently turning cube faces. A shared learner calibrates orientation commands while scripted routines handle grasping and motion. Across 163 simulated episodes with unannounced measurement shifts, growing memory and a small cache each passed 127 episodes. Immediate calibration passed 135. Physical robot tests are under development.
+
 ## Dual-arm pick and place
 
 [![Nine simulated starting layouts](artifacts/letters/media/MQR-JEPA-grid.jpg)](artifacts/letters/media/MQR-JEPA-grid.mp4)

@@ -6,6 +6,12 @@ MQR-JEPA 是一个用 PyTorch 研究机器人记忆与在线适配的项目。�
 
 仓库提供算法源码、仿真环境、实验脚本、核验程序、研究报告和双臂实验的转角预测权重。数据集、逐回合记录、第三方仓库及上游模型需另行准备。下方快速验证只使用 CPU 和程序生成的输入。
 
+## 双臂多任务与增环 · 节点 08
+
+[方法篇 · 5 分钟](artifacts/bimanual08/method.mp4) · [实验篇 · 5 分钟](artifacts/bimanual08/experiment.mp4) · [报告与复现](analysis/mqr_jepa_skills08_bimanual.md) · [部署读出](analysis/skill_checkpoints/bimanual08/deployment.json)
+
+双臂完成拼字、叠塔、木棍定点搬运和固定中层的魔方双面回正。四项共用转角校准，夹取和路径由几何程序控制。在隐藏测角偏差切换的 163 局仿真中，增环通过 127 局，简单缓存同为 127 局，即时校准通过 135 局。真机实验正在开发与验证中。
+
 ## 双臂抓放演示
 
 [![九组不同初态的双臂抓放仿真](artifacts/letters/media/MQR-JEPA-grid.jpg)](artifacts/letters/media/MQR-JEPA-grid.mp4)

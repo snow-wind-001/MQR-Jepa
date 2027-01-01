@@ -1,0 +1,1670 @@
+{
+  "task": "two passive coaxial outer slices, centre held on stand",
+  "observed": "signed initial joint angles, state-based control",
+  "physics_hz": 400,
+  "command_hz": 20,
+  "contact_sample_hz": 100,
+  "pass_rule": "both <5 deg at final 20 control ticks, >100 bilateral ticks per face, no unexpected sampled contacts, peak sampled speed <50, no solver warning",
+  "jitter": "seed 8027, independent uniform +/-4 deg added to both bearings",
+  "simulator": "3.3.7",
+  "filmed_deg": [
+    [
+      -90,
+      180
+    ],
+    [
+      180,
+      90
+    ],
+    [
+      90,
+      -90
+    ]
+  ],
+  "panels": {
+    "geometry": {
+      "passed": 15,
+      "total": 15,
+      "max_error_deg": 0.05215426794238407,
+      "mean_error_deg": 0.028050068099521278,
+      "rows": [
+        {
+          "initial_deg": [
+            0.0,
+            -90.0
+          ],
+          "command_deg": [
+            -0.0,
+            90.0
+          ],
+          "final_deg": [
+            7.866582212367458e-08,
+            -0.026231558267507234
+          ],
+          "error_deg": [
+            7.866582938075994e-08,
+            0.026231558267502512
+          ],
+          "signed_final_yaws": [
+            1.372977731506353e-09,
+            -0.00045782705969665827
+          ],
+          "contact_turn_deg": [
+            7.915779029063234e-08,
+            89.97374387342765
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653900230139433,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "431a6b4150498ff2b1c610cfe4d48f5f4d412ae793ee69f511d13324bc643eb5"
+        },
+        {
+          "initial_deg": [
+            0.0,
+            90.0
+          ],
+          "command_deg": [
+            -0.0,
+            -90.0
+          ],
+          "final_deg": [
+            7.866582212367458e-08,
+            0.026806845784244394
+          ],
+          "error_deg": [
+            7.866582938075994e-08,
+            0.026806845784235048
+          ],
+          "signed_final_yaws": [
+            1.372977731506353e-09,
+            0.000467867721009263
+          ],
+          "contact_turn_deg": [
+            7.915779029063234e-08,
+            -89.97316866118709
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.665388790827039,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "769a52ca33e23456616786f99e94fc4361218125ef90d8eea542d67ea5f1fd35"
+        },
+        {
+          "initial_deg": [
+            0.0,
+            180.0
+          ],
+          "command_deg": [
+            -0.0,
+            -180.0
+          ],
+          "final_deg": [
+            7.866582212367458e-08,
+            0.05215426794237654
+          ],
+          "error_deg": [
+            7.866582938075994e-08,
+            0.05215426794238407
+          ],
+          "signed_final_yaws": [
+            1.372977731506353e-09,
+            0.0009102636945619302
+          ],
+          "contact_turn_deg": [
+            7.915779029063234e-08,
+            -179.9478171704575
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887908270346,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "bec23752803ec1af04a089127269b526b83e7a87c31a9e4604a5494a4600c740"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            0.0
+          ],
+          "command_deg": [
+            90.0,
+            -0.0
+          ],
+          "final_deg": [
+            -0.026234180353475346,
+            7.555456316110115e-08
+          ],
+          "error_deg": [
+            0.02623418035347279,
+            7.555455990247743e-08
+          ],
+          "signed_final_yaws": [
+            -0.00045787282373010996,
+            1.3186758351935168e-09
+          ],
+          "contact_turn_deg": [
+            89.97374125424223,
+            7.522579997743023e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653900272919224,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "afe7605d8c6c991ebb98ec3e4839431c3c12b0e30b077f6d6974a8885fbc6903"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            -90.0
+          ],
+          "command_deg": [
+            90.0,
+            90.0
+          ],
+          "final_deg": [
+            -0.026234180353475346,
+            -0.026231558267507234
+          ],
+          "error_deg": [
+            0.02623418035347279,
+            0.026231558267502512
+          ],
+          "signed_final_yaws": [
+            -0.00045787282373010996,
+            -0.00045782705969665827
+          ],
+          "contact_turn_deg": [
+            89.97374125424223,
+            89.97374387342765
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653900272919224,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "b9a4f0024874a84dc02c644f0e4727fa55480ef1914bfce74e21f43a6b44da17"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            90.0
+          ],
+          "command_deg": [
+            90.0,
+            -90.0
+          ],
+          "final_deg": [
+            -0.026234180353475346,
+            0.026806845784244394
+          ],
+          "error_deg": [
+            0.02623418035347279,
+            0.026806845784235048
+          ],
+          "signed_final_yaws": [
+            -0.00045787282373010996,
+            0.000467867721009263
+          ],
+          "contact_turn_deg": [
+            89.97374125424223,
+            -89.97316866118709
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653900272919224,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "e1b3a84743779206174e334cf49bc86fa012ddf47ee806309272b0535627b890"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            180.0
+          ],
+          "command_deg": [
+            90.0,
+            -180.0
+          ],
+          "final_deg": [
+            -0.026234180353475346,
+            0.05215426794237654
+          ],
+          "error_deg": [
+            0.02623418035347279,
+            0.05215426794238407
+          ],
+          "signed_final_yaws": [
+            -0.00045787282373010996,
+            0.0009102636945619302
+          ],
+          "contact_turn_deg": [
+            89.97374125424223,
+            -179.9478171704575
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653900272919224,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "5221231790c4baf055974fd986180da8c1589392fa6baa1bee9d8d008e45b80c"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            0.0
+          ],
+          "command_deg": [
+            -90.0,
+            -0.0
+          ],
+          "final_deg": [
+            0.026803994845130446,
+            7.555456316110115e-08
+          ],
+          "error_deg": [
+            0.026803994845142107,
+            7.555455990247743e-08
+          ],
+          "signed_final_yaws": [
+            0.0004678179627353174,
+            1.3186758351935168e-09
+          ],
+          "contact_turn_deg": [
+            -89.97317151284919,
+            7.522579997743023e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235655,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "bc8601e49a79c80dd9436d594becfa9cc69cb270fe3b108cdd9afc5d5ab59298"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            -90.0
+          ],
+          "command_deg": [
+            -90.0,
+            90.0
+          ],
+          "final_deg": [
+            0.026803994845130446,
+            -0.026231558267507234
+          ],
+          "error_deg": [
+            0.026803994845142107,
+            0.026231558267502512
+          ],
+          "signed_final_yaws": [
+            0.0004678179627353174,
+            -0.00045782705969665827
+          ],
+          "contact_turn_deg": [
+            -89.97317151284919,
+            89.97374387342765
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653900230139433,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "0e4acbd92bbfda032779490566323bdf0a4073796dcf09d96fed577df9494f6e"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            90.0
+          ],
+          "command_deg": [
+            -90.0,
+            -90.0
+          ],
+          "final_deg": [
+            0.026803994845130446,
+            0.026806845784244394
+          ],
+          "error_deg": [
+            0.026803994845142107,
+            0.026806845784235048
+          ],
+          "signed_final_yaws": [
+            0.0004678179627353174,
+            0.000467867721009263
+          ],
+          "contact_turn_deg": [
+            -89.97317151284919,
+            -89.97316866118709
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235655,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "7c6cc73da8571cba0b92c7d1010c13985b08eca68ec79b2d04c4dd13c66807bf"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            180.0
+          ],
+          "command_deg": [
+            -90.0,
+            -180.0
+          ],
+          "final_deg": [
+            0.026803994845130446,
+            0.05215426794237654
+          ],
+          "error_deg": [
+            0.026803994845142107,
+            0.05215426794238407
+          ],
+          "signed_final_yaws": [
+            0.0004678179627353174,
+            0.0009102636945619302
+          ],
+          "contact_turn_deg": [
+            -89.97317151284919,
+            -179.9478171704575
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235655,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "09ec3dc74ab5d02c76107952234016afb4f3a9bdcb2dd342aa6c237a2f637501"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            0.0
+          ],
+          "command_deg": [
+            -180.0,
+            -0.0
+          ],
+          "final_deg": [
+            0.05214454788837079,
+            7.555456316110115e-08
+          ],
+          "error_deg": [
+            0.052144547888381035,
+            7.555455990247743e-08
+          ],
+          "signed_final_yaws": [
+            0.0009100940476161057,
+            1.3186758351935168e-09
+          ],
+          "contact_turn_deg": [
+            -179.9478268946179,
+            7.522579997743023e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235657,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "acbab078d2036024382bb3b3a353a2863ee93b34f8c4757fafb826b6024e002b"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            -90.0
+          ],
+          "command_deg": [
+            -180.0,
+            90.0
+          ],
+          "final_deg": [
+            0.05214454788837079,
+            -0.026231558267507234
+          ],
+          "error_deg": [
+            0.052144547888381035,
+            0.026231558267502512
+          ],
+          "signed_final_yaws": [
+            0.0009100940476161057,
+            -0.00045782705969665827
+          ],
+          "contact_turn_deg": [
+            -179.9478268946179,
+            89.97374387342765
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653900230139433,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "bac3fd1820afd7492c2c4dd4cae5c22fe1cd5b4def420aa6eb29749c59269372"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            90.0
+          ],
+          "command_deg": [
+            -180.0,
+            -90.0
+          ],
+          "final_deg": [
+            0.05214454788837079,
+            0.026806845784244394
+          ],
+          "error_deg": [
+            0.052144547888381035,
+            0.026806845784235048
+          ],
+          "signed_final_yaws": [
+            0.0009100940476161057,
+            0.000467867721009263
+          ],
+          "contact_turn_deg": [
+            -179.9478268946179,
+            -89.97316866118709
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235657,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "37491a6137796943223614524c1f2229d2d0229ca8877a4e81575c3bffb45933"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            180.0
+          ],
+          "command_deg": [
+            -180.0,
+            -180.0
+          ],
+          "final_deg": [
+            0.05214454788837079,
+            0.05215426794237654
+          ],
+          "error_deg": [
+            0.052144547888381035,
+            0.05215426794238407
+          ],
+          "signed_final_yaws": [
+            0.0009100940476161057,
+            0.0009102636945619302
+          ],
+          "contact_turn_deg": [
+            -179.9478268946179,
+            -179.9478171704575
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235657,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "bd6098d39f29d8dca1c14f09ebc456d7d31e3d4172df358d890936c605aa4e0f"
+        }
+      ]
+    },
+    "zero_turn": {
+      "passed": 0,
+      "total": 15,
+      "max_error_deg": 179.9999999244456,
+      "mean_error_deg": 95.99999999485934,
+      "rows": [
+        {
+          "initial_deg": [
+            0.0,
+            -90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            7.866582212367458e-08,
+            -89.99999992444543
+          ],
+          "error_deg": [
+            7.866582938075994e-08,
+            89.99999992444543
+          ],
+          "signed_final_yaws": [
+            1.372977731506353e-09,
+            -1.5707963254762207
+          ],
+          "contact_turn_deg": [
+            7.915779029063234e-08,
+            7.522583049282008e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519896,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "6942f62da894280e8cee5b26342cc96c870471826fd3b3b21eb1f0a71a9b1e12"
+        },
+        {
+          "initial_deg": [
+            0.0,
+            90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            7.866582212367458e-08,
+            90.00000007555445
+          ],
+          "error_deg": [
+            7.866582938075994e-08,
+            90.00000007555445
+          ],
+          "signed_final_yaws": [
+            1.372977731506353e-09,
+            1.5707963281135706
+          ],
+          "contact_turn_deg": [
+            7.915779029063234e-08,
+            7.522572871507028e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.29425388785198753,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "4fb850becd8fc26b7d30401263239ae18eeac808de71aaf54bf8f18c8552a4a4"
+        },
+        {
+          "initial_deg": [
+            0.0,
+            180.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            7.866582212367458e-08,
+            180.00000007555442
+          ],
+          "error_deg": [
+            7.866582938075994e-08,
+            179.9999999244456
+          ],
+          "signed_final_yaws": [
+            1.372977731506353e-09,
+            -3.14159265227112
+          ],
+          "contact_turn_deg": [
+            7.915779029063234e-08,
+            7.522574143728899e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519889,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "fb1bbf92f938689dd58fe4e49bf04aaab9e63c90ebbdf14e636153efb18ab29e"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            0.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            -89.99999992133398,
+            7.555456316110115e-08
+          ],
+          "error_deg": [
+            89.99999992133398,
+            7.555455990247743e-08
+          ],
+          "signed_final_yaws": [
+            -1.5707963254219155,
+            1.3186758351935168e-09
+          ],
+          "contact_turn_deg": [
+            7.91579375232947e-08,
+            7.522579997743023e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519987,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "b8ff3135222621bc78ed07eba7aaf3791769a065e3a65eadc9709d1d527f6616"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            -90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            -89.99999992133398,
+            -89.99999992444543
+          ],
+          "error_deg": [
+            89.99999992133398,
+            89.99999992444543
+          ],
+          "signed_final_yaws": [
+            -1.5707963254219155,
+            -1.5707963254762207
+          ],
+          "contact_turn_deg": [
+            7.91579375232947e-08,
+            7.522583049282008e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519896,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "34294712b846682b148cac26b5e2b2410795d15586f96d3c76373f0965e149b6"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            -89.99999992133398,
+            90.00000007555445
+          ],
+          "error_deg": [
+            89.99999992133398,
+            90.00000007555445
+          ],
+          "signed_final_yaws": [
+            -1.5707963254219155,
+            1.5707963281135706
+          ],
+          "contact_turn_deg": [
+            7.91579375232947e-08,
+            7.522572871507028e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.29425388785198753,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "668dc0dedc9bcbba31356d7830c8018d92aac100dcae5092db0c62bd38a56c39"
+        },
+        {
+          "initial_deg": [
+            -90.0,
+            180.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            -89.99999992133398,
+            180.00000007555442
+          ],
+          "error_deg": [
+            89.99999992133398,
+            179.9999999244456
+          ],
+          "signed_final_yaws": [
+            -1.5707963254219155,
+            -3.14159265227112
+          ],
+          "contact_turn_deg": [
+            7.91579375232947e-08,
+            7.522574143728899e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519889,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "d9322ae05b49f8c264b4290ca33dcb7b025fcb8623528bdcebfde254b6cd7494"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            0.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            90.0000000786661,
+            7.555456316110115e-08
+          ],
+          "error_deg": [
+            90.0000000786661,
+            7.555455990247743e-08
+          ],
+          "signed_final_yaws": [
+            1.5707963281678792,
+            1.3186758351935168e-09
+          ],
+          "contact_turn_deg": [
+            7.915802657882578e-08,
+            7.522579997743023e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519987,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "f7d2b1bc6fb455e5564457c7eb86a81853f80b58b6bc21d8d79378ec7e249bd6"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            -90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            90.0000000786661,
+            -89.99999992444543
+          ],
+          "error_deg": [
+            90.0000000786661,
+            89.99999992444543
+          ],
+          "signed_final_yaws": [
+            1.5707963281678792,
+            -1.5707963254762207
+          ],
+          "contact_turn_deg": [
+            7.915802657882578e-08,
+            7.522583049282008e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519896,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "f49ef79ec525bc1c353814e1de1e91928a89e52d772d1b663240c103ea3a0c80"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            90.0000000786661,
+            90.00000007555445
+          ],
+          "error_deg": [
+            90.0000000786661,
+            90.00000007555445
+          ],
+          "signed_final_yaws": [
+            1.5707963281678792,
+            1.5707963281135706
+          ],
+          "contact_turn_deg": [
+            7.915802657882578e-08,
+            7.522572871507028e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.29425388785198753,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "c206cf0cbf8f011ebcb97a089dfd78a3b945971d31cb294e78a8b85436832574"
+        },
+        {
+          "initial_deg": [
+            90.0,
+            180.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            90.0000000786661,
+            180.00000007555442
+          ],
+          "error_deg": [
+            90.0000000786661,
+            179.9999999244456
+          ],
+          "signed_final_yaws": [
+            1.5707963281678792,
+            -3.14159265227112
+          ],
+          "contact_turn_deg": [
+            7.915802657882578e-08,
+            7.522574143728899e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519889,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "ea34050296a5c009340114397a0f2cb06348847de1a88733e3bbf6ecb3bd62d3"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            0.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            180.0000000786659,
+            7.555456316110115e-08
+          ],
+          "error_deg": [
+            179.99999992133408,
+            7.555455990247743e-08
+          ],
+          "signed_final_yaws": [
+            -3.141592652216814,
+            1.3186758351935168e-09
+          ],
+          "contact_turn_deg": [
+            7.915784846776361e-08,
+            7.522579997743023e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519987,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "7994decdae5e7e9a1e1465fdcc869674b661e8981c8f75a535afeaece65f1b5f"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            -90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            180.0000000786659,
+            -89.99999992444543
+          ],
+          "error_deg": [
+            179.99999992133408,
+            89.99999992444543
+          ],
+          "signed_final_yaws": [
+            -3.141592652216814,
+            -1.5707963254762207
+          ],
+          "contact_turn_deg": [
+            7.915784846776361e-08,
+            7.522583049282008e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519896,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "4edbddf0c62e2e827438fb1f7227cc5aece8068029815c3a837fff3b4b4dd8f1"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            90.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            180.0000000786659,
+            90.00000007555445
+          ],
+          "error_deg": [
+            179.99999992133408,
+            90.00000007555445
+          ],
+          "signed_final_yaws": [
+            -3.141592652216814,
+            1.5707963281135706
+          ],
+          "contact_turn_deg": [
+            7.915784846776361e-08,
+            7.522572871507028e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.29425388785198753,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "1f290588c5c306a0685ee2fa6d0b0dbb6cd7a14576b9aeadab2c44f48896d438"
+        },
+        {
+          "initial_deg": [
+            180.0,
+            180.0
+          ],
+          "command_deg": [
+            0.0,
+            0.0
+          ],
+          "final_deg": [
+            180.0000000786659,
+            180.00000007555442
+          ],
+          "error_deg": [
+            179.99999992133408,
+            179.9999999244456
+          ],
+          "signed_final_yaws": [
+            -3.141592652216814,
+            -3.14159265227112
+          ],
+          "contact_turn_deg": [
+            7.915784846776361e-08,
+            7.522574143728899e-08
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 0.2942538878519889,
+          "seconds": 12.0,
+          "success": false,
+          "success_10deg": false,
+          "trace_sha256": "dd5f3fd96fbafd1080f5bd4d43327c76f2f1334baf0fff752b19e4b8202970e7"
+        }
+      ]
+    },
+    "geometry_jitter": {
+      "passed": 15,
+      "total": 15,
+      "max_error_deg": 0.05203404257864419,
+      "mean_error_deg": 0.02804016516413464,
+      "rows": [
+        {
+          "initial_deg": [
+            -3.376278019484971,
+            -90.55141521222426
+          ],
+          "command_deg": [
+            3.376278019484971,
+            90.55141521222426
+          ],
+          "final_deg": [
+            -0.0016757634429058297,
+            -0.02638279256028781
+          ],
+          "error_deg": [
+            0.0016757634428982563,
+            0.026382792560276064
+          ],
+          "signed_final_yaws": [
+            -2.924758956313056e-05,
+            -0.00046046659604748186
+          ],
+          "contact_turn_deg": [
+            3.3746002090543663,
+            90.52500782897509
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6750130903695037,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "cc00b6d269dcfdd43fcf8fbbf9ee9a46e1ef283f412846608cedef27b2a6a213"
+        },
+        {
+          "initial_deg": [
+            -1.3191407111286821,
+            88.48275576148558
+          ],
+          "command_deg": [
+            1.3191407111286821,
+            -88.48275576148559
+          ],
+          "final_deg": [
+            -0.0007825514158350076,
+            0.026371789907050528
+          ],
+          "error_deg": [
+            0.0007825514158317115,
+            0.0263717899070393
+          ],
+          "signed_final_yaws": [
+            -1.3658098772406646e-05,
+            0.0004602745635220451
+          ],
+          "contact_turn_deg": [
+            1.3183572039643425,
+            -88.45635953661349
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.66538879082704,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "620394b3ea0e0f599ff998f09b1e682d1d404ad066027068bc8a6bbaa8d80927"
+        },
+        {
+          "initial_deg": [
+            -2.9992972909734306,
+            -176.42895839347102
+          ],
+          "command_deg": [
+            2.9992972909734306,
+            176.42895839347102
+          ],
+          "final_deg": [
+            -0.001522521557195704,
+            -0.05096806748905036
+          ],
+          "error_deg": [
+            0.0015225215571913252,
+            0.050968067489062595
+          ],
+          "signed_final_yaws": [
+            -2.6573014105579773e-05,
+            -0.0008895605910628213
+          ],
+          "contact_turn_deg": [
+            2.9977729096227956,
+            176.37796174301553
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6030697152019555,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "2e81aa46f9ae5f3d1d4f9542223caf3140fcfaea8d4a38069f57cf694ac57507"
+        },
+        {
+          "initial_deg": [
+            -91.59093037839052,
+            1.4028541640374215
+          ],
+          "command_deg": [
+            91.59093037839052,
+            -1.4028541640374215
+          ],
+          "final_deg": [
+            -0.02667051908432057,
+            0.0008229688007137596
+          ],
+          "error_deg": [
+            0.0266705190843212,
+            0.0008229688007150533
+          ],
+          "signed_final_yaws": [
+            -0.00046548837123738807,
+            1.4363515213666744e-05
+          ],
+          "contact_turn_deg": [
+            91.5642352291277,
+            -1.4020301901656136
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.693154279279471,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "adee65e8d93178583da458f148f2e1cd13051c6cc132420da6ade8d420dbc1a0"
+        },
+        {
+          "initial_deg": [
+            -90.88537113033163,
+            -92.15156942312937
+          ],
+          "command_deg": [
+            90.88537113033163,
+            92.15156942312937
+          ],
+          "final_deg": [
+            -0.026477029244584484,
+            -0.02682154331218971
+          ],
+          "error_deg": [
+            0.026477029244575918,
+            0.026821543312195596
+          ],
+          "signed_final_yaws": [
+            -0.0004621113364646767,
+            -0.0004681242412640785
+          ],
+          "contact_turn_deg": [
+            90.85886949975894,
+            92.1247232234833
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.7029383149336093,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "cc5edc5b506d270f4c723973269bd07911c16f1ae1623e7021097d70d79dab9c"
+        },
+        {
+          "initial_deg": [
+            -89.7887687327021,
+            87.28634309457311
+          ],
+          "command_deg": [
+            89.7887687327021,
+            -87.28634309457311
+          ],
+          "final_deg": [
+            -0.02617623364833594,
+            0.026028732384317202
+          ],
+          "error_deg": [
+            0.02617623364834792,
+            0.02602873238430844
+          ],
+          "signed_final_yaws": [
+            -0.00045686146293499874,
+            0.0004542870802266563
+          ],
+          "contact_turn_deg": [
+            89.76256794217423,
+            -87.26028997266418
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887908270395,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "2791b75d0fb3b7e3ecd7c59e5461bb5a203482b526845a6ca41416d2e74e1c2e"
+        },
+        {
+          "initial_deg": [
+            -87.73012829788154,
+            177.42978598284208
+          ],
+          "command_deg": [
+            87.73012829788154,
+            -177.42978598284208
+          ],
+          "final_deg": [
+            -0.0256113137275771,
+            0.05144703024725958
+          ],
+          "error_deg": [
+            0.02561131372757001,
+            0.05144703024727191
+          ],
+          "signed_final_yaws": [
+            -0.0004470017503073187,
+            0.0008979200681880073
+          ],
+          "contact_turn_deg": [
+            87.70449250943815,
+            -177.37831049905952
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887908270344,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "9ec9819b959ef224b6dba1b95f3d9d71bb6c2f9bf29f5e8dda7a8594958b9852"
+        },
+        {
+          "initial_deg": [
+            87.6638386810518,
+            -1.4936945489140214
+          ],
+          "command_deg": [
+            -87.6638386810518,
+            1.4936945489140214
+          ],
+          "final_deg": [
+            0.026134291679057075,
+            -0.0008656317834970093
+          ],
+          "error_deg": [
+            0.026134291679055902,
+            0.0008656317835096959
+          ],
+          "signed_final_yaws": [
+            0.0004561294374760827,
+            -1.5108124732154948e-05
+          ],
+          "contact_turn_deg": [
+            -87.63767998620797,
+            1.4928278590286002
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235666,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "2d2bd56c26fe9b624bb8b875fbaadd59538f08cdd7ddc64556933a286a2d2dc7"
+        },
+        {
+          "initial_deg": [
+            88.9969005519261,
+            -91.06409169467233
+          ],
+          "command_deg": [
+            -88.9969005519261,
+            91.06409169467233
+          ],
+          "final_deg": [
+            0.026516440678302992,
+            -0.02652338356940526
+          ],
+          "error_deg": [
+            0.02651644067830672,
+            0.02652338356941409
+          ],
+          "signed_final_yaws": [
+            0.00046279919574621076,
+            -0.00046292037205564185
+          ],
+          "contact_turn_deg": [
+            -88.97035965735839,
+            91.0375436994936
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6839601061778848,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "45ee86b0f50e82d6e1010f756264eb1e6c988aa91100581d3cade8c3e3ec5236"
+        },
+        {
+          "initial_deg": [
+            86.91359717103211,
+            92.7915699845849
+          ],
+          "command_deg": [
+            -86.91359717103211,
+            -92.7915699845849
+          ],
+          "final_deg": [
+            0.02591922669306483,
+            0.027607264334878562
+          ],
+          "error_deg": [
+            0.025919226693061653,
+            0.027607264334883332
+          ],
+          "signed_final_yaws": [
+            0.0004523758453647275,
+            0.0004818376601121166
+          ],
+          "contact_turn_deg": [
+            -86.8876535695539,
+            -92.76393811914214
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235666,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "0ec60cea07b513125465d4d277711f666aefc4fedac9647d0518704793b3b759"
+        },
+        {
+          "initial_deg": [
+            86.74137026865253,
+            -177.1338565004645
+          ],
+          "command_deg": [
+            -86.74137026865253,
+            177.1338565004645
+          ],
+          "final_deg": [
+            0.025869856929906346,
+            -0.051159436378216
+          ],
+          "error_deg": [
+            0.02586985692990097,
+            0.05115943637820854
+          ],
+          "signed_final_yaws": [
+            0.0004515141804466438,
+            -0.0008929006082643021
+          ],
+          "contact_turn_deg": [
+            -86.7154760434351,
+            177.08266845294253
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6653887998235666,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "cc72f4b25c65d3f6d9e192e9117902f67d7f87e77a8a15c197cb70d7f8122084"
+        },
+        {
+          "initial_deg": [
+            -176.47843332585728,
+            -2.4071775422139012
+          ],
+          "command_deg": [
+            176.47843332585728,
+            2.4071775422139012
+          ],
+          "final_deg": [
+            -0.05098912842506077,
+            -0.0012704376712208718
+          ],
+          "error_deg": [
+            0.050989128425061994,
+            0.0012704376712279698
+          ],
+          "signed_final_yaws": [
+            -0.0008899281737395626,
+            -2.2173320304297306e-05
+          ],
+          "contact_turn_deg": [
+            176.42741561260937,
+            2.4059055518501498
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6039331356075146,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "ae7ba40eede6f1a1d7cca1b0ef7626bb489784ddfc61d6a3bea728a987f9f1ba"
+        },
+        {
+          "initial_deg": [
+            179.5979845023503,
+            -91.88829586033837
+          ],
+          "command_deg": [
+            -179.5979845023503,
+            91.88829586033837
+          ],
+          "final_deg": [
+            0.05203404257865627,
+            -0.02674936743175422
+          ],
+          "error_deg": [
+            0.05203404257864419,
+            0.02674936743176613
+          ],
+          "signed_final_yaws": [
+            0.0009081653661202616,
+            -0.0004668645345100586
+          ],
+          "contact_turn_deg": [
+            -179.54592191912974,
+            91.86152184744385
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.6983437740655456,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "387e2e7f15c62e52a24f7e41d0aab8b6e0f0654095b0610e7c806499c0f9f87b"
+        },
+        {
+          "initial_deg": [
+            -179.69511684566544,
+            88.27349838259363
+          ],
+          "command_deg": [
+            179.69511684566544,
+            -88.27349838259364
+          ],
+          "final_deg": [
+            -0.051862013529411895,
+            0.026311786854728382
+          ],
+          "error_deg": [
+            0.051862013529423864,
+            0.026311786854716343
+          ],
+          "signed_final_yaws": [
+            -0.0009051628928022915,
+            0.00045922731269776307
+          ],
+          "contact_turn_deg": [
+            179.64322611868985,
+            -88.2471621687438
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.665388790827039,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "d12bdbd64d2e42127e77a6ae47027a2509cc5e531822276fd434bf7d50cc2dad"
+        },
+        {
+          "initial_deg": [
+            178.78589301774855,
+            178.79576307314937
+          ],
+          "command_deg": [
+            -178.78589301774855,
+            -178.79576307314937
+          ],
+          "final_deg": [
+            0.051810710905714236,
+            0.051823078659538044
+          ],
+          "error_deg": [
+            0.0518107109057036,
+            0.05182307865954887
+          ],
+          "signed_final_yaws": [
+            0.0009042674931034611,
+            0.0009044833511291372
+          ],
+          "contact_turn_deg": [
+            -178.7340538002772,
+            -178.74391148346552
+          ],
+          "bilateral_ticks": [
+            412,
+            412
+          ],
+          "unexpected": [],
+          "peak_speed": 1.665388799823563,
+          "seconds": 12.0,
+          "success": true,
+          "success_10deg": true,
+          "trace_sha256": "06424d891d7c68c1c2eb669db699dabe68c72e660f79a75a6a78e39a61bfa783"
+        }
+      ]
+    }
+  }
+}

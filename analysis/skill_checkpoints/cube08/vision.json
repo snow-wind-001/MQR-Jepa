@@ -1,0 +1,2562 @@
+{
+ "task": "fixed middle, two passive opposing faces",
+ "sensor": "unchanged head RGB-D at 960x720 before grasp, partial bottom sticker row",
+ "calibration": "known camera, cube centre, axle direction, spacing and colours",
+ "truth_use": "initialise and score only, precompute all requests from RGB-D",
+ "shift_decision_only_deg": 12.0,
+ "growth_shift": "deployed state-trained growth correction on shifted visual reading",
+ "rigid_shift": "same injected offset without learned correction",
+ "geometry": "negative unshifted visual reading",
+ "quarter_only": "unshifted geometry, quantised to 90 deg after depth-based patch selection",
+ "zero": "full visual prealignment, zero roll",
+ "simulator": "3.3.7",
+ "jitter": "seed 8027, independent uniform +/-4 deg, same order as cube08/results.json",
+ "panels": {
+  "exact": {
+   "read_mae_deg": 0.018433784039778325,
+   "read_max_deg": 0.018433784039785905,
+   "scores": {
+    "growth_shift": {
+     "passed": 15,
+     "total": 15,
+     "mae_deg": 0.1980672021529825,
+     "max_deg": 0.8032711122625208,
+     "unexpected_samples": 0
+    },
+    "rigid_shift": {
+     "passed": 0,
+     "total": 15,
+     "mae_deg": 12.020736697902253,
+     "max_deg": 12.059141817908287,
+     "unexpected_samples": 0
+    },
+    "geometry": {
+     "passed": 15,
+     "total": 15,
+     "mae_deg": 0.032964870056565274,
+     "max_deg": 0.06262127502867379,
+     "unexpected_samples": 0
+    },
+    "quarter_only": {
+     "passed": 15,
+     "total": 15,
+     "mae_deg": 0.027994402423177966,
+     "max_deg": 0.05194465643676641,
+     "unexpected_samples": 0
+    },
+    "zero": {
+     "passed": 0,
+     "total": 15,
+     "mae_deg": 95.99947964638325,
+     "max_deg": 179.99219469794664,
+     "unexpected_samples": 0
+    }
+   },
+   "rows": [
+    {
+     "index": 0,
+     "colors": [
+      "green",
+      "yellow"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6650683243452589,
+       "error_deg": [
+        0.8032711055250119,
+        0.04140897838339465
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6650683243452589,
+       "error_deg": [
+        12.006122023235886,
+        12.033608336824258
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6650683243452589,
+       "error_deg": [
+        0.010617153154874352,
+        0.03689605601876733
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        7.866582938075994e-08,
+        0.026231558267502512
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942539176910278,
+       "error_deg": [
+        0.007805306448959452,
+        89.99219469794679
+       ]
+      }
+     }
+    },
+    {
+     "index": 1,
+     "colors": [
+      "green",
+      "white"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6660478289135923,
+       "error_deg": [
+        0.8032711055250119,
+        0.021610888311191352
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075700813127,
+       "error_deg": [
+        12.006122023235886,
+        11.98042245177897
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887908270344,
+       "error_deg": [
+        0.010617153154874352,
+        0.016142175043669767
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665388790827039,
+       "error_deg": [
+        7.866582938075994e-08,
+        0.026806845784235048
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769103854,
+       "error_deg": [
+        0.007805306448959452,
+        90.0078053020531
+       ]
+      }
+     }
+    },
+    {
+     "index": 2,
+     "colors": [
+      "green",
+      "blue"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039757484
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6647649330659533,
+       "error_deg": [
+        0.8032711055250119,
+        0.07728092861227914
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6650683243452589,
+       "error_deg": [
+        12.006122023235886,
+        12.059133978324239
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6650683243452589,
+       "error_deg": [
+        0.010617153154874352,
+        0.06261328395902904
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        7.866582938075994e-08,
+        0.051936666821423914
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769102793,
+       "error_deg": [
+        0.007805306448959452,
+        179.99219469794664
+       ]
+      }
+     }
+    },
+    {
+     "index": 3,
+     "colors": [
+      "yellow",
+      "green"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.041411597759939446,
+        0.8032711122625208
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        12.03361000001088,
+        12.006121974862829
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.03689867579239802,
+        0.010617157612052794
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.02623418035347279,
+        7.555455990247743e-08
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769103615,
+       "error_deg": [
+        89.99219469355111,
+        0.007805302053458326
+       ]
+      }
+     }
+    },
+    {
+     "index": 4,
+     "colors": [
+      "yellow",
+      "yellow"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.041411597759939446,
+        0.04140897838339465
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        12.03361000001088,
+        12.033608336824258
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.03689867579239802,
+        0.03689605601876733
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.02623418035347279,
+        0.026231558267502512
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942539176910278,
+       "error_deg": [
+        89.99219469355111,
+        89.99219469794679
+       ]
+      }
+     }
+    },
+    {
+     "index": 5,
+     "colors": [
+      "yellow",
+      "white"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6660478289135923,
+       "error_deg": [
+        0.041411597759939446,
+        0.021610888311191352
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075700813127,
+       "error_deg": [
+        12.03361000001088,
+        11.98042245177897
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887908270344,
+       "error_deg": [
+        0.03689867579239802,
+        0.016142175043669767
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.02623418035347279,
+        0.026806845784235048
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769103854,
+       "error_deg": [
+        89.99219469355111,
+        90.0078053020531
+       ]
+      }
+     }
+    },
+    {
+     "index": 6,
+     "colors": [
+      "yellow",
+      "blue"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039757484
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.041411597759939446,
+        0.07728092861227914
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        12.03361000001088,
+        12.059133978324239
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.03689867579239802,
+        0.06261328395902904
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.02623418035347279,
+        0.051936666821423914
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769102793,
+       "error_deg": [
+        89.99219469355111,
+        179.99219469794664
+       ]
+      }
+     }
+    },
+    {
+     "index": 7,
+     "colors": [
+      "white",
+      "green"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6660478379055057,
+       "error_deg": [
+        0.02161373816151681,
+        0.8032711122625208
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707762,
+       "error_deg": [
+        11.980425650846211,
+        12.006121974862829
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235655,
+       "error_deg": [
+        0.01613932650650628,
+        0.010617157612052794
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235655,
+       "error_deg": [
+        0.026803994845142107,
+        7.555455990247743e-08
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769103615,
+       "error_deg": [
+        90.00780530644903,
+        0.007805302053458326
+       ]
+      }
+     }
+    },
+    {
+     "index": 8,
+     "colors": [
+      "white",
+      "yellow"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6660478379055057,
+       "error_deg": [
+        0.02161373816151681,
+        0.04140897838339465
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707762,
+       "error_deg": [
+        11.980425650846211,
+        12.033608336824258
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235655,
+       "error_deg": [
+        0.01613932650650628,
+        0.03689605601876733
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        0.026803994845142107,
+        0.026231558267502512
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942539176910278,
+       "error_deg": [
+        90.00780530644903,
+        89.99219469794679
+       ]
+      }
+     }
+    },
+    {
+     "index": 9,
+     "colors": [
+      "white",
+      "white"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6660478379055057,
+       "error_deg": [
+        0.02161373816151681,
+        0.021610888311191352
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707762,
+       "error_deg": [
+        11.980425650846211,
+        11.98042245177897
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235655,
+       "error_deg": [
+        0.01613932650650628,
+        0.016142175043669767
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235655,
+       "error_deg": [
+        0.026803994845142107,
+        0.026806845784235048
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769103854,
+       "error_deg": [
+        90.00780530644903,
+        90.0078053020531
+       ]
+      }
+     }
+    },
+    {
+     "index": 10,
+     "colors": [
+      "white",
+      "blue"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039785905,
+      0.018433784039757484
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6660478379055057,
+       "error_deg": [
+        0.02161373816151681,
+        0.07728092861227914
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707762,
+       "error_deg": [
+        11.980425650846211,
+        12.059133978324239
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235655,
+       "error_deg": [
+        0.01613932650650628,
+        0.06261328395902904
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        0.026803994845142107,
+        0.051936666821423914
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769102793,
+       "error_deg": [
+        90.00780530644903,
+        179.99219469794664
+       ]
+      }
+     }
+    },
+    {
+     "index": 11,
+     "colors": [
+      "blue",
+      "green"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039757484,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.664764942066832,
+       "error_deg": [
+        0.07727122157839832,
+        0.8032711122625208
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        12.059141817908287,
+        12.006121974862829
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.06262127502867379,
+        0.010617157612052794
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.05194465643676641,
+        7.555455990247743e-08
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769103615,
+       "error_deg": [
+        179.99219469355106,
+        0.007805302053458326
+       ]
+      }
+     }
+    },
+    {
+     "index": 12,
+     "colors": [
+      "blue",
+      "yellow"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039757484,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6650683243452589,
+       "error_deg": [
+        0.07727122157839832,
+        0.04140897838339465
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        12.059141817908287,
+        12.033608336824258
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.06262127502867379,
+        0.03689605601876733
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.05194465643676641,
+        0.026231558267502512
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942539176910278,
+       "error_deg": [
+        179.99219469355106,
+        89.99219469794679
+       ]
+      }
+     }
+    },
+    {
+     "index": 13,
+     "colors": [
+      "blue",
+      "white"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039757484,
+      0.018433784039785905
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6660478289135923,
+       "error_deg": [
+        0.07727122157839832,
+        0.021610888311191352
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075700813127,
+       "error_deg": [
+        12.059141817908287,
+        11.98042245177897
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887908270344,
+       "error_deg": [
+        0.06262127502867379,
+        0.016142175043669767
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.05194465643676641,
+        0.026806845784235048
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769103854,
+       "error_deg": [
+        179.99219469355106,
+        90.0078053020531
+       ]
+      }
+     }
+    },
+    {
+     "index": 14,
+     "colors": [
+      "blue",
+      "blue"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.018433784039757484,
+      0.018433784039757484
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.664764942066832,
+       "error_deg": [
+        0.07727122157839832,
+        0.07728092861227914
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        12.059141817908287,
+        12.059133978324239
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665068328627147,
+       "error_deg": [
+        0.06262127502867379,
+        0.06261328395902904
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.05194465643676641,
+        0.051936666821423914
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425391769102793,
+       "error_deg": [
+        179.99219469355106,
+        179.99219469794664
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "jitter": {
+   "read_mae_deg": 0.01966063313054273,
+   "read_max_deg": 0.02476087856868503,
+   "scores": {
+    "growth_shift": {
+     "passed": 15,
+     "total": 15,
+     "mae_deg": 0.1893666173498657,
+     "max_deg": 0.8237462600415175,
+     "unexpected_samples": 0
+    },
+    "rigid_shift": {
+     "passed": 0,
+     "total": 15,
+     "mae_deg": 12.021677305167685,
+     "max_deg": 12.06187525549734,
+     "unexpected_samples": 0
+    },
+    "geometry": {
+     "passed": 15,
+     "total": 15,
+     "mae_deg": 0.03090551767294222,
+     "max_deg": 0.06511245857349977,
+     "unexpected_samples": 0
+    },
+    "quarter_only": {
+     "passed": 15,
+     "total": 15,
+     "mae_deg": 1.3901085998664269,
+     "max_deg": 2.8744562461813556,
+     "unexpected_samples": 0
+    },
+    "zero": {
+     "passed": 0,
+     "total": 15,
+     "mae_deg": 95.66999312509842,
+     "max_deg": 179.6876353280725,
+     "unexpected_samples": 0
+    }
+   },
+   "rows": [
+    {
+     "index": 0,
+     "colors": [
+      "green",
+      "yellow"
+     ],
+     "observed_pixels": [
+      590,
+      613
+     ],
+     "read_error_deg": [
+      0.023894357254221177,
+      0.02476087856868503
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6745809738734145,
+       "error_deg": [
+        0.8237462600415175,
+        0.04111394099936249
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6745809738734145,
+       "error_deg": [
+        12.010269597315636,
+        12.03742078629046
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6745809738734145,
+       "error_deg": [
+        0.015459339790164906,
+        0.040707602167923615
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        414,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        2.7185663781994394,
+        0.330098288043485
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425303629026456,
+       "error_deg": [
+        3.3661735197355616,
+        90.54094586741678
+       ]
+      }
+     }
+    },
+    {
+     "index": 1,
+     "colors": [
+      "green",
+      "white"
+     ],
+     "observed_pixels": [
+      615,
+      615
+     ],
+     "read_error_deg": [
+      0.017576959371893963,
+      0.016365922830118507
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665970872899301,
+       "error_deg": [
+        0.8102619355028226,
+        0.016441166557987125
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.874807570081312,
+       "error_deg": [
+        12.006018580544174,
+        11.979661971519867
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887908270346,
+       "error_deg": [
+        0.010908016175132613,
+        0.01690346584140918
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665388790827039,
+       "error_deg": [
+        0.7935361365596484,
+        0.9691871599433342
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942514669585346,
+       "error_deg": [
+        1.3116961675508663,
+        88.48967919617984
+       ]
+      }
+     }
+    },
+    {
+     "index": 2,
+     "colors": [
+      "green",
+      "blue"
+     ],
+     "observed_pixels": [
+      591,
+      585
+     ],
+     "read_error_deg": [
+      0.022735981626226476,
+      0.018612327022083264
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6027449008102543,
+       "error_deg": [
+        0.8214432264148646,
+        0.014665126814514068
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6027449008102543,
+       "error_deg": [
+        12.009492609668763,
+        12.058268174372342
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6027449008102543,
+       "error_deg": [
+        0.014635111081616328,
+        0.06174811566182486
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        413,
+        414
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        2.363517163392645,
+        2.8744562461813556
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425971363986936,
+       "error_deg": [
+        2.989680531661596,
+        176.42107792099827
+       ]
+      }
+     }
+    },
+    {
+     "index": 3,
+     "colors": [
+      "yellow",
+      "green"
+     ],
+     "observed_pixels": [
+      615,
+      635
+     ],
+     "read_error_deg": [
+      0.023041945508936124,
+      0.02264170764757978
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6927521608419138,
+       "error_deg": [
+        0.03285246733762952,
+        0.7970140747609231
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6927521608419138,
+       "error_deg": [
+        12.036714736055133,
+        12.008139771874273
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6927521608419138,
+       "error_deg": [
+        0.0400008932128017,
+        0.012228808873226603
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        1.063772036254114,
+        0.8715850555527176
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425619991618923,
+       "error_deg": [
+        91.5811847936554,
+        1.4124312178476992
+       ]
+      }
+     }
+    },
+    {
+     "index": 4,
+     "colors": [
+      "yellow",
+      "yellow"
+     ],
+     "observed_pixels": [
+      615,
+      616
+     ],
+     "read_error_deg": [
+      0.021669406856858586,
+      0.019066215994371305
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.7026055792466,
+       "error_deg": [
+        0.03693294130895215,
+        0.02676272862461449
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.7026055792466,
+       "error_deg": [
+        12.035726108418809,
+        12.034567591072737
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.7026055792466,
+       "error_deg": [
+        0.039013378117864886,
+        0.03785189781926395
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.41697260073898085,
+        1.5857968782144742
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942504546941043,
+       "error_deg": [
+        90.87620345949166,
+        92.14349783315834
+       ]
+      }
+     }
+    },
+    {
+     "index": 5,
+     "colors": [
+      "yellow",
+      "white"
+     ],
+     "observed_pixels": [
+      636,
+      616
+     ],
+     "read_error_deg": [
+      0.013821379055912075,
+      0.011633930916957524
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6659128175579276,
+       "error_deg": [
+        0.04026956237597692,
+        0.010720850823614656
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075700813127,
+       "error_deg": [
+        12.030883327159687,
+        11.977268022302715
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887908270395,
+       "error_deg": [
+        0.03417235545068067,
+        0.019298077134986734
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        413
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.09567027150937055,
+        2.0858300495874142
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942495462038527,
+       "error_deg": [
+        89.78293118090934,
+        87.29125677495166
+       ]
+      }
+     }
+    },
+    {
+     "index": 6,
+     "colors": [
+      "yellow",
+      "blue"
+     ],
+     "observed_pixels": [
+      610,
+      615
+     ],
+     "read_error_deg": [
+      0.02008689869421687,
+      0.021964614594594423
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6649278774826686,
+       "error_deg": [
+        0.06001524148109988,
+        0.06519759847261998
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.7098610094313627,
+       "error_deg": [
+        12.033939980722247,
+        12.06187525549734
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887908270344,
+       "error_deg": [
+        0.03723218493311689,
+        0.03879420051795521
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        413,
+        413
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        1.6749873720357376,
+        1.9434639326837015
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942497910717316,
+       "error_deg": [
+        87.72162695088473,
+        177.43907794890393
+       ]
+      }
+     }
+    },
+    {
+     "index": 7,
+     "colors": [
+      "white",
+      "green"
+     ],
+     "observed_pixels": [
+      616,
+      615
+     ],
+     "read_error_deg": [
+      0.018854734573210408,
+      0.01818404178695232
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665931134095182,
+       "error_deg": [
+        0.01584161938276194,
+        0.811540623723931
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707762,
+       "error_deg": [
+        11.981340129437658,
+        12.006421204248516
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665388799823563,
+       "error_deg": [
+        0.015226058579381906,
+        0.01134273219654965
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        413,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235661,
+       "error_deg": [
+        1.7358419012115034,
+        0.9607819048181907
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.29425150770706904,
+       "error_deg": [
+        87.67182123223014,
+        1.4859943987103867
+       ]
+      }
+     }
+    },
+    {
+     "index": 8,
+     "colors": [
+      "white",
+      "yellow"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.020959842025490616,
+      0.017118820419568692
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.683661355666663,
+       "error_deg": [
+        0.020435475837431088,
+        0.033011181224464614
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707766,
+       "error_deg": [
+        11.982175176588306,
+        12.033141101378696
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.683661355666663,
+       "error_deg": [
+        0.014390303659900338,
+        0.03642714189405208
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        0.4848332352143812,
+        0.5675575891184437
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942521970532723,
+       "error_deg": [
+        89.00576945875324,
+        91.05684185233568
+       ]
+      }
+     }
+    },
+    {
+     "index": 9,
+     "colors": [
+      "white",
+      "white"
+     ],
+     "observed_pixels": [
+      616,
+      610
+     ],
+     "read_error_deg": [
+      0.020582005988956098,
+      0.01752232296701095
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6661978469183212,
+       "error_deg": [
+        0.015030482255436153,
+        0.02887690992502265
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707762,
+       "error_deg": [
+        11.982554900189735,
+        11.979093231896984
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235668,
+       "error_deg": [
+        0.014011666678567337,
+        0.017469943574741076
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        414,
+        413
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665388799823566,
+       "error_deg": [
+        2.4375247610745294,
+        2.1845829500782137
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942584473797432,
+       "error_deg": [
+        86.92230699234598,
+        92.79899151322624
+       ]
+      }
+     }
+    },
+    {
+     "index": 10,
+     "colors": [
+      "white",
+      "blue"
+     ],
+     "observed_pixels": [
+      590,
+      610
+     ],
+     "read_error_deg": [
+      0.01705597199864428,
+      0.024090820431240445
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6658876312012687,
+       "error_deg": [
+        0.01257331885902418,
+        0.02010354246894249
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075771707762,
+       "error_deg": [
+        11.980564388111699,
+        12.06163267652574
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665388799823563,
+       "error_deg": [
+        0.01600229240039329,
+        0.06511245857349977
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        414,
+        413
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        2.5965515422510546,
+        2.217532823201927
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942585791102394,
+       "error_deg": [
+        86.74859287177581,
+        177.12366929229412
+       ]
+      }
+     }
+    },
+    {
+     "index": 11,
+     "colors": [
+      "blue",
+      "green"
+     ],
+     "observed_pixels": [
+      585,
+      616
+     ],
+     "read_error_deg": [
+      0.01895712484437695,
+      0.022725079832497386
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6036023039529907,
+       "error_deg": [
+        0.015029281556681354,
+        0.8187275580316565
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6036023039529907,
+       "error_deg": [
+        12.058488807288404,
+        12.009309025191653
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6036023039529907,
+       "error_deg": [
+        0.06196887576778429,
+        0.014376024592659343
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        414,
+        413
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        2.8289608118022698,
+        1.8154640470624046
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942500522568152,
+       "error_deg": [
+        176.47040767310048,
+        2.397565379524897
+       ]
+      }
+     }
+    },
+    {
+     "index": 12,
+     "colors": [
+      "blue",
+      "yellow"
+     ],
+     "observed_pixels": [
+      613,
+      615
+     ],
+     "read_error_deg": [
+      0.018145563673471088,
+      0.023966516275436334
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.69792552038467,
+       "error_deg": [
+        0.07593007628665581,
+        0.03138368652389441
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.69792552038467,
+       "error_deg": [
+        12.059083906115527,
+        12.03732991451462
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.69792552038467,
+       "error_deg": [
+        0.04158992490837579,
+        0.04061461657302593
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900230139433,
+       "error_deg": [
+        0.1285098393303654,
+        1.34099264051305
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942508839151327,
+       "error_deg": [
+        179.60566845452044,
+        91.87816098517676
+       ]
+      }
+     }
+    },
+    {
+     "index": 13,
+     "colors": [
+      "blue",
+      "white"
+     ],
+     "observed_pixels": [
+      636,
+      614
+     ],
+     "read_error_deg": [
+      0.017664779846853662,
+      0.016512950125189718
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6659605797365953,
+       "error_deg": [
+        0.02531540401344148,
+        0.01599658932046663
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.8748075700813127,
+       "error_deg": [
+        12.058613729277702,
+        11.979807147965198
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887908270346,
+       "error_deg": [
+        0.06209324681397195,
+        0.016758398513276797
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653900272919224,
+       "error_deg": [
+        0.11631729917598504,
+        1.1644518672639013
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.294251131326518,
+       "error_deg": [
+        179.6876353280725,
+        88.28048555832146
+       ]
+      }
+     }
+    },
+    {
+     "index": 14,
+     "colors": [
+      "blue",
+      "blue"
+     ],
+     "observed_pixels": [
+      614,
+      614
+     ],
+     "read_error_deg": [
+      0.01725997302162341,
+      0.022345920163104438
+     ],
+     "runs": {
+      "growth_shift": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6648399381877148,
+       "error_deg": [
+        0.07332070513911881,
+        0.070444944430544
+       ]
+      },
+      "rigid_shift": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.686276900574467,
+       "error_deg": [
+        12.058791136699519,
+        12.061726166786475
+       ]
+      },
+      "geometry": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.665388799823563,
+       "error_deg": [
+        0.04187919067280013,
+        0.0389492080113188
+       ]
+      },
+      "quarter_only": {
+       "success": true,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 1.6653887998235666,
+       "error_deg": [
+        0.672569976647572,
+        0.6633452383326054
+       ]
+      },
+      "zero": {
+       "success": false,
+       "bilateral_ticks": [
+        412,
+        412
+       ],
+       "unexpected": 0,
+       "peak_speed": 0.2942519798300788,
+       "error_deg": [
+        178.79320381148818,
+        178.80521558772972
+       ]
+      }
+     }
+    }
+   ]
+  }
+ }
+}
